@@ -8,16 +8,16 @@ jobs:
   subscribe:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/upload-artifact@v3
+      - uses: actions/upload-artifact@v7.0.2
         with:
           name: event.json
           path: ${{ github.event_path }}
-      - uses: actions/create-github-app-token@v1
+      - uses: actions/create-github-app-token@v3.4.0
         id: app-token
         with:
-          app_id: ${{ vars.ALL_CONTRIBUTORS_IMPORT_APP_ID }}
-          private_key: ${{ secrets.ALL_CONTRIBUTORS_IMPORT_APP_PRIVATE_KEY }}
-      - uses: actions/github-script@v6
+          app-id: ${{ vars.ALL_CONTRIBUTORS_IMPORT_APP_ID }}
+          private-key: ${{ secrets.ALL_CONTRIBUTORS_IMPORT_APP_PRIVATE_KEY }}
+      - uses: actions/github-script@v9.0.0
         env:
           START_SEQ: ${{ github.event.client_payload.startSeq }}
           END_SEQ: ${{ github.event.client_payload.endSeq }}
