@@ -1,6 +1,6 @@
 # `import`
 
-> data from `.all-contributorsrc` across public GitHub repositories. 
+> data from `.all-contributorsrc` across public GitHub repositories.
 
 This repository is a self-updating data provider of endorsements that are gather automatically across public GitHub repositories.
 
@@ -32,7 +32,7 @@ GITHUB_TOKEN=... npx all-contributors-import | tee .results/import.jsonl | npx p
 
 ## How it works
 
-This repository consists of 
+This repository consists of
 
 1. The import script (entry point: [/bin/cli.js](/bin/cli.js))
 2. The imported data: [/data](/data)
@@ -53,12 +53,6 @@ This repository consists of
 ### The update notification
 
 The [scripts/notify.js](scripts/notify.js) script is [called as part of the daily update workflow](https://github.com/all-contributors/import/blob/4999950a419c25072f5c94aba7dc91ac9ba74fb9/.github/workflows/update.yml#L34-L40). The script is called with the credentials of the [all-contributors-import](https://github.com/apps/all-contributors-import) app. The script iterates through all repositories the app is installed in and creates a repository dispatch event with `event_type` set to `all-contributors-import:update` and `client_payload` set to `{ startSeq, endSeq }`
-
-## Sponsors
-
-[![OpenSauced logo](https://github.com/open-sauced/assets/blob/main/logos/logo-on-dark.png)](https://opensauced.pizza?utm_source=allcontributorss&utm_medium=github&utm_campaign=sponsorship)
-
-[OpenSauced](https://opensauced.pizza?utm_source=allcontributorss&utm_medium=github&utm_campaign=sponsorship) provides insights into open source projects by using data science in git commits. 
 
 ## License
 

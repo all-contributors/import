@@ -1,0 +1,120 @@
+# Development
+
+This guide is for maintainers who want to test the import collector on their own computer. For how the workflow and the data work, see [docs.md](docs.md).
+
+## Running the collector locally
+
+Run the collector on your own computer to test a change before it reaches the daily workflow. Examples: a code change, a Node upgrade, or new app credentials.
+
+A local run is safe. It doesn't push anything or notify anyone. It does change the data files in your copy of the repo, and step 5 shows how to undo that.
+
+### What you need
+
+- **Node.js and npm.** Any current LTS version.
+- **A clone of this repo** with no uncommitted changes. Check with `git status`.
+- **Admin access to the all-contributors-import GitHub App.** You need it to create a private key. If you don't have it, ask an all-contributors org owner.
+
+These are the three values the collector uses to sign in:
+
+| Value | What it is | Where it comes from |
+| ----- | ---------- | ------------------- |
+| App ID | Identifies the GitHub App | `355864`. You can find it on the app's **General** page on GitHub. It's also stored as the `ALL_CONTRIBUTORS_IMPORT_APP_ID` repository variable. |
+| Private key | Proves you are allowed to act as the app | A `.pem` file you create in step 1 |
+| Installation ID | Identifies where the app is installed | `39496318`, hard-coded in `index.js`. Step 4 checks it. |
+
+### Step 1: Create a private key
+
+The app's private key works like a password. Each maintainer creates their own and deletes it when they're done. Never commit it or paste it anywhere.
+
+1. Go to the all-contributors organization on GitHub and open **Settings**.
+2. In the left sidebar, open **Developer settings → GitHub Apps**.
+3. Next to **all-contributors-import**, click **Edit**.
+4. You land on the app's **General** page. Check that the **App ID** near the top is `355864`.
+5. In the left sidebar, click **Credentials**, then open the **Key pairs** tab.
+
+   ![The app's Credentials page, with the Client secrets and Key pairs tabs](images/app-credentials-page.png)
+
+6. Click **New key**. A `.pem` file containing the new key downloads.
+
+   The Key pairs tab may already list other keys. One of them is probably the key the daily workflow uses. Delete only keys you created.
+
+### Step 2: Store the key outside the repo
+
+Move the key into a folder that isn't part of any repository, so it can't be committed by accident.
+
+1. Find the file you just downloaded. Its name ends in `.pem`:
+
+   ```sh
+   ls ~/Downloads/*.pem
+   ```
+
+   If more than one file shows up, pick the one named `all-contributors-import.<today's date>.private-key.pem`. Keys for other apps won't work.
+
+2. Move it to `~/.keys/import.pem` and make it readable only by you. Replace `<file name>` with the name from the previous command:
+
+   ```sh
+   mkdir -p ~/.keys
+   mv ~/Downloads/<file name>.pem ~/.keys/import.pem
+   chmod 600 ~/.keys/import.pem
+   ```
+
+### Step 3: Install dependencies
+
+From the root of this repo:
+
+```sh
+npm ci
+```
+
+### Step 4: Run the collector
+
+From the root of this repo:
+
+```sh
+GITHUB_APP_ID=355864 \
+GITHUB_PRIVATE_KEY="$(cat ~/.keys/import.pem)" \
+GITHUB_OUTPUT=/tmp/import-output.txt \
+node bin/cli.js | npx pino-pretty
+```
+
+What each line does:
+
+- `GITHUB_APP_ID` and `GITHUB_PRIVATE_KEY` let the collector sign in as the app.
+- `GITHUB_OUTPUT` is where the collector writes its results. GitHub Actions sets it automatically. Locally you must set it yourself. Otherwise the collector writes to a file named `undefined` in the repo.
+- `npx pino-pretty` makes the logs readable.
+
+**Check that sign-in worked.** One of the first log lines is `Current rate limit`. If you see it, the key, the app ID, and the installation ID are all correct.
+
+If instead the run stops with an error:
+
+| Error mentions | Likely cause |
+| -------------- | ------------ |
+| `/app/installations/39496318/access_tokens` and `404` | The app was reinstalled, so the installation ID changed. Update the ID in `index.js`. |
+| `401` or `A JSON web token could not be decoded` | The key doesn't match the app, or the `.pem` file is incomplete. Create a new key. |
+
+**Let it run.** The collector checks every file in `data/source-files.csv` (about 7,400) and then searches for new ones. Expect it to take a long time, and to pause when it reaches GitHub's rate limit. You can stop it at any time with `Ctrl+C`.
+
+### Step 5: Check the results and clean up
+
+1. See whether new credits were found:
+
+   ```sh
+   cat /tmp/import-output.txt
+   ```
+
+   If credits were found, the file contains `hasUpdate=1`, `startSeq`, and `endSeq`. The new rows are `startSeq` through `endSeq` in `data/endorsements.csv`. If the file is empty or missing, nothing new was found.
+
+2. Undo the changes to the data files. Don't commit data from a local run, because the daily workflow commits data itself:
+
+   ```sh
+   git checkout data/
+   git status
+   ```
+
+   `git status` should show no changes. The `.results/` debug folder is ignored by git, so you can leave it or delete it.
+
+3. If you're done testing, delete the key. First delete it from the app's **Credentials → Key pairs** page, then on your computer:
+
+   ```sh
+   rm ~/.keys/import.pem
+   ```
