@@ -21,7 +21,8 @@ jobs:
         id: update
         env:
           GITHUB_APP_ID: ${{ vars.ALL_CONTRIBUTORS_IMPORT_APP_ID }}
-          GITHUB_PRIVATE_KEY: ${{ secrets.ALL_CONTRIBUTORS_IMPORT_APP_PRIVATE_KEY }}
+          GITHUB_PRIVATE_KEY:
+            ${{ secrets.ALL_CONTRIBUTORS_IMPORT_APP_PRIVATE_KEY }}
       - if: steps.update.outputs.hasUpdate
         uses: actions/upload-artifact@v7.0.2
         with:
@@ -59,20 +60,23 @@ jobs:
         with:
           name: source-files.csv
           path: data
-      # test integratity of data
+      # test data integrity
       - run: npm run test
       # commit back to main branch
       - uses: stefanzweifel/git-auto-commit-action@v7.2.1
         with:
           commit_user_name: "all-contributors-import[bot]"
           commit_user_email: "138532524+all-contributors-import[bot]@users.noreply.github.com"
-          commit_author: "all-contributors-import[bot] <138532524+all-contributors-import[bot]@users.noreply.github.com>"
+          commit_author:
+            "all-contributors-import[bot]
+            <138532524+all-contributors-import[bot]@users.noreply.github.com>"
           commit_message: "data: update"
           file_pattern: "data/*.csv"
       # push data back to main
       - run: node scripts/notify.js
         env:
           GITHUB_APP_ID: ${{ vars.ALL_CONTRIBUTORS_IMPORT_APP_ID }}
-          GITHUB_APP_PRIVATE_KEY: ${{ secrets.ALL_CONTRIBUTORS_IMPORT_APP_PRIVATE_KEY }}
+          GITHUB_APP_PRIVATE_KEY:
+            ${{ secrets.ALL_CONTRIBUTORS_IMPORT_APP_PRIVATE_KEY }}
           START_SEQ: ${{ needs.update.outputs.startSeq }}
           END_SEQ: ${{ needs.update.outputs.endSeq }}
