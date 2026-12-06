@@ -1,23 +1,31 @@
 # How the import workflow works today
 
-This guide is for maintainers who want to understand how the import workflow works. To test the collector on your own computer, see [DEVELOPMENT.md](DEVELOPMENT.md).
+This guide will help you run the workflows that collect data around all contributor adoption in GitHub.
 
-This describes the `main` branch as of December 2026. The data was last updated on 2024-02-05. Runs since then fail during job setup because of outdated Action versions, which [PR #47](https://github.com/all-contributors/import/pull/47) fixes.
+This describes the `main` branch as of December 2026.
+
+* The data was last updated on 2024-02-05.
+* Runs since then fail during job setup because of outdated Action versions, which [PR #47](https://github.com/all-contributors/import/pull/47) fixes.
 
 ## What it does
 
-The import repo collects credits from `.all-contributorsrc` files in public GitHub repositories and stores them as CSV files in `data/`.
+The import repo collects "credits" which are contribution types added to the `.all-contributorsrc` files in public GitHub repositories. It stores this data as a CSV file in `data/`.
 
-The current workflow is not connected to the all-contributors bot/app. It never sees bot comments or webhooks. It reads `.all-contributorsrc` files and records every contribution type that was added to them, whether this was done using bot, the CLI, or a person manually editing the `.all-contributorsrc` file by hand.
+The current workflow is not connected to the all-contributors bot/app. It never sees bot comments or webhooks. It reads `.all-contributorsrc` files commit history and records every contribution type that was added to them regardless of whether it was added manually, using the bot or the cli.
+
+> ![NOTE]:
+> We can detect whether the bot made the contribution update using the commit author. This will be a feature we will add to this workflow.
 
 ## The data
+
+Currently the data are quite large in this repo and surpass GitHub's 100mb file size. They are organized this way:
 
 | File | One row is |
 | ---- | ---------- |
 | `data/endorsements.csv` | One credit: one person given one contribution type in one repo |
 | `data/source-files.csv` | One `.all-contributorsrc` file the collector knows about, and the last version of it that was read |
 
-"Endorsement" is the code's name for a credit. A bot request such as `@all-contributors please add @jane for code, doc` makes two rows: jane + code, and jane + doc.
+"Endorsement" is the code's name for a contribution type. For instance, a bot request such as `@all-contributors please add @jane for code, doc` adds two rows: jane + code, and jane + doc.
 
 ### `endorsements.csv` columns
 
@@ -34,7 +42,18 @@ The current workflow is not connected to the all-contributors bot/app. It never 
 
 ### `source-files.csv` columns
 
-`owner_id`, `owner_login`, `repo_id`, `repo_name`, `path`, `last_commit_sha`, `last_updated_at`, `last_file_sha`. The collector uses the last three to skip work it has already done.
+| Column | Meaning |
+| ------ | ------- |
+| `owner_id`, `owner_login` | Repo owner |
+| `repo_id`, `repo_name` | Repo |
+| `path` | Path of the file in the repo, usually `.all-contributorsrc` |
+| `last_commit_sha` | The newest commit to the file when the collector first found it. It is not updated on later runs. |
+| `last_updated_at` | Date of the newest commit the collector has read. On the next run it reads only commits after this date. This is the `since` date in the logs. |
+| `last_file_sha` | Git hash of the file's contents when it was last read. If the file's current hash matches, the collector skips it. |
+
+A row is updated only when a run finds new credits in that file.
+
+When a file can't be found, the collector deletes its row. That happens when a repo is deleted, renamed, or made private, or when the file is removed. No record of the removal is kept.
 
 ## The daily workflow: `.github/workflows/update.yml`
 
