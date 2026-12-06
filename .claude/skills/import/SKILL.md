@@ -23,7 +23,7 @@ Read `docs.md` at the repo root first. It explains the workflow, the CSV columns
 | `index.js` | Rechecks known files, searches for new ones, and writes the CSVs. |
 | `lib/get-all-commits-for-file.js` | GraphQL history for one file. Picks the creator and follows renames. |
 | `lib/find-repository-file-endorsements.js` | Compares each version to the one before and builds the rows. |
-| `test.js` | Data check (`npm test`): column count and no gaps in `seq`. |
+| `test.js` | Data check (`pnpm test`): column count and no gaps in `seq`. |
 | `scripts/notify.js` | Sends a dispatch event to every repo with the app installed. Planned for removal. |
 | `.github/workflows/update.yml` | Daily run (12:00 UTC) plus `workflow_dispatch`. |
 | `.github/workflows/actions.lock` | Pinned Action SHAs. Check with `gh actions-lock --verify`. |
@@ -31,11 +31,11 @@ Read `docs.md` at the repo root first. It explains the workflow, the CSV columns
 ## Running the collector locally
 
 ```sh
-npm ci
+pnpm install
 GITHUB_APP_ID=<id> \
 GITHUB_PRIVATE_KEY="$(cat /path/outside/repo/import.pem)" \
 GITHUB_OUTPUT=/tmp/import-output.txt \
-node bin/cli.js | npx pino-pretty
+node bin/cli.js | pnpm exec pino-pretty
 ```
 
 - Always set `GITHUB_OUTPUT`. Without it the collector writes to a file named `undefined` in the repo.

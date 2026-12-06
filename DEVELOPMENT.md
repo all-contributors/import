@@ -10,7 +10,8 @@ A local run is safe. It doesn't push anything or notify anyone. It does change t
 
 ### What you need
 
-- **Node.js and npm.** Any current LTS version.
+- **Node.js** 22.22.0 or newer. The version we develop on is in `.nvmrc`. With nvm, run `nvm use`.
+- **pnpm** 12. Run `corepack enable` once, and the version pinned in `package.json` is used automatically.
 - **A clone of this repo** with no uncommitted changes. Check with `git status`.
 - **Admin access to the all-contributors-import GitHub App.** You need it to create a private key. If you don't have it, ask an all-contributors org owner.
 
@@ -63,7 +64,7 @@ Move the key into a folder that isn't part of any repository, so it can't be com
 From the root of this repo:
 
 ```sh
-npm ci
+pnpm install
 ```
 
 ### Step 4: Run the collector
@@ -74,14 +75,14 @@ From the root of this repo:
 GITHUB_APP_ID=355864 \
 GITHUB_PRIVATE_KEY="$(cat ~/.keys/import.pem)" \
 GITHUB_OUTPUT=/tmp/import-output.txt \
-node bin/cli.js | npx pino-pretty
+node bin/cli.js | pnpm exec pino-pretty
 ```
 
 What each line does:
 
 - `GITHUB_APP_ID` and `GITHUB_PRIVATE_KEY` let the collector sign in as the app.
 - `GITHUB_OUTPUT` is where the collector writes its results. GitHub Actions sets it automatically. Locally you must set it yourself. Otherwise the collector writes to a file named `undefined` in the repo.
-- `npx pino-pretty` makes the logs readable.
+- `pnpm exec pino-pretty` makes the logs readable.
 
 **Check that sign-in worked.** One of the first log lines is `Current rate limit`. If you see it, the key, the app ID, and the installation ID are all correct.
 
