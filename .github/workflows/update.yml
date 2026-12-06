@@ -11,12 +11,7 @@ jobs:
       startSeq: ${{ steps.update.outputs.startSeq }}
       endSeq: ${{ steps.update.outputs.endSeq }}
     steps:
-      - uses: actions/checkout@v7.0.1
-      - uses: actions/setup-node@v7.1.0
-        with:
-          cache: npm
-          node-version: 18
-      - run: npm ci
+      - uses: $/.github/actions/setup
       - run: node bin/cli.js
         id: update
         env:
@@ -46,11 +41,9 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           token: ${{ steps.app-token.outputs.token }}
-      - uses: actions/setup-node@v7.1.0
+      - uses: $/.github/actions/setup
         with:
-          cache: npm
-          node-version: 18
-      - run: npm ci
+          skip-checkout: true
       - run: rm data/*
       - uses: actions/download-artifact@v8.0.2
         with:
@@ -61,7 +54,7 @@ jobs:
           name: source-files.csv
           path: data
       # test data integrity
-      - run: npm run test
+      - run: pnpm test
       # commit back to main branch
       - uses: stefanzweifel/git-auto-commit-action@v7.2.1
         with:

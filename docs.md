@@ -61,7 +61,7 @@ It runs every day at 12:00 UTC, and you can also start it by hand (`workflow_dis
 
 ### Job 1: `update`
 
-1. Check out the repo, set up Node 18, and run `npm ci`.
+1. Run the repo's setup action (`.github/actions/setup`). It checks out the repo, installs pnpm and Node, and runs `pnpm install`.
 2. Run `node bin/cli.js`, the collector, using the app ID (`vars.ALL_CONTRIBUTORS_IMPORT_APP_ID`) and private key (`secrets.ALL_CONTRIBUTORS_IMPORT_APP_PRIVATE_KEY`).
 3. If the collector found new credits, upload `endorsements.csv` and `source-files.csv` as artifacts.
 
@@ -72,9 +72,9 @@ The collector reports results through `GITHUB_OUTPUT`: `hasUpdate=1`, `startSeq`
 Runs only when `hasUpdate` is set.
 
 1. Create an app token and check out the repo with it, so the commit can be pushed.
-2. Set up Node 18 and run `npm ci`.
+2. Run the setup action with `skip-checkout: true`, so it keeps the checkout from step 1, which can push.
 3. Delete `data/*` and replace it with the two CSV artifacts from job 1.
-4. Run `npm test` (`test.js`). It checks that every row has the right number of columns and that `seq` has no gaps. If either check fails, the job stops before committing.
+4. Run `pnpm test` (`test.js`). It checks that every row has the right number of columns and that `seq` has no gaps. If either check fails, the job stops before committing.
 5. Commit `data/*.csv` as `all-contributors-import[bot]` with the message `data: update`.
 6. Run `scripts/notify.js` (see [Notify](#notify) below).
 
