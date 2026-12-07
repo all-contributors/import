@@ -20,7 +20,8 @@
  *    (GET /repositories/{id}). Read-only, public data.
  * 3. In each data/contributions/YYYY.csv, two rows are duplicates when
  *    repo_id, creator, recipient, type, created_at and source_context_url
- *    all match (only seq, owner and repo name may differ). It keeps the copy
+ *    all match (only seq, owner and repo name may differ, including the
+ *    owner and repo name inside source_context_url). It keeps the copy
  *    under the current owner and name. If the repo no longer exists, or no
  *    copy uses the current name, it keeps the copy with the highest seq
  *    (the most recently recorded). Rows keep their order. `seq` is left
@@ -182,8 +183,22 @@ console.log(`GitHub: ${current.size - gone} found, ${gone} no longer exist`);
 
 // ---- 3. credit rows
 
+// source_context_url includes the owner and repo name at the time it was
+// recorded, e.g. github.com/alan-turing-institute/the-turing-way/pull/1 and
+// github.com/the-turing-way/the-turing-way/pull/1 are the same PR. Compare
+// only the part after owner/repo.
+const urlWithoutRepo = (/** @type {string} */ url) =>
+  url.replace(/^https:\/\/github\.com\/[^/]+\/[^/]+\//, "");
+
 const creditKey = (/** @type {string[]} */ r) =>
-  [r[C.repoId], r[C.creator], r[C.recipient], r[C.type], r[C.createdAt], r[C.url]].join(",");
+  [
+    r[C.repoId],
+    r[C.creator],
+    r[C.recipient],
+    r[C.type],
+    r[C.createdAt],
+    urlWithoutRepo(r[C.url]),
+  ].join(",");
 
 const isCurrent = (/** @type {string[]} */ r) => {
   const c = current.get(r[C.repoId]);
