@@ -34,10 +34,10 @@ GITHUB_TOKEN=... npx all-contributors-import | tee .results/import.jsonl | npx p
 
 This repository consists of
 
-1. The import script (entry point: [/bin/cli.js](/bin/cli.js))
+1. An import script (entry point: [/bin/cli.js](/bin/cli.js))
 2. The imported data: [/data](/data)
-3. A workflow to run the import each day: [.github/workflows/update.yml](.github/workflows/update.yml)
-4. A script to notify everyone interested about an update: [scripts/notify.js](scripts/notify.js)
+3. A GitHub action that runs the import daily to find new allcontributorssrc files and new contributions added to existing files: [.github/workflows/update.yml](.github/workflows/update.yml)
+4. TODO: remove this A script to notify everyone interested about an update: [scripts/notify.js](scripts/notify.js)
 
 ### The import script
 

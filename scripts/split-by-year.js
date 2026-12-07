@@ -21,6 +21,7 @@
  *
  * It does not delete data/endorsements.csv. Remove it with `git rm` once
  * the output looks right.
+ * NOTE: the 2024 year is not complete. and there may be an issue with 2023 as the file size is big compared to others
  */
 
 import { createReadStream, createWriteStream, existsSync } from "node:fs";
