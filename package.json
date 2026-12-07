@@ -24,7 +24,8 @@
   "repository": "github:all-contributors/import",
   "scripts": {
     "import": "node ./import.js | pino-pretty",
-    "test": "node test.js"
+    "test": "node test.js",
+    "test:unit": "node --test 'lib/**/*.test.js'"
   },
   "release": {
     "branches": [
