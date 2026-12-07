@@ -701,7 +701,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 4445,32880324,codesandbox,77455983,codesandbox-client,1051509,SaraVieira,205201,sakthivel,code,2019-10-05T09:52:54Z,https://github.com/codesandbox/codesandbox-client/pull/2659
 4446,32880324,codesandbox,77455983,codesandbox-client,1051509,SaraVieira,1397979,vanya829,code,2019-10-08T19:48:19Z,https://github.com/codesandbox/codesandbox-client/pull/2691
 4447,32880324,codesandbox,77455983,codesandbox-client,587016,CompuIves,13877514,hetpatel33,code,2019-10-12T15:11:51Z,https://github.com/codesandbox/codesandbox-client/pull/2748
-4448,32880324,codesandbox,77455983,codesandbox-client,1051509,SaraVieira,9284690,ivandevp,code,2019-12-09T17:10:25Z,https://github.com/codesandbox/codesandbox-client/pull/2860
 4449,32880324,codesandbox,77455983,codesandbox-client,1051509,SaraVieira,6711914,gobinath-manokaran,code,2019-12-09T17:10:25Z,https://github.com/codesandbox/codesandbox-client/pull/2860
 4450,32880324,codesandbox,77455983,codesandbox-client,1051509,SaraVieira,3725386,armujahid,code,2019-12-09T17:10:25Z,https://github.com/codesandbox/codesandbox-client/pull/2860
 4451,32880324,codesandbox,77455983,codesandbox-client,1051509,SaraVieira,3725386,armujahid,doc,2019-12-09T17:10:25Z,https://github.com/codesandbox/codesandbox-client/pull/2860
@@ -15807,7 +15806,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 265250,36857287,KazanExpress,123589166,vue-simple-suggest,6456858,kaskar2008,5094028,rosdi,doc,2019-03-30T20:01:46Z,https://github.com/KazanExpress/vue-simple-suggest/pull/109
 265251,36857287,KazanExpress,123589166,vue-simple-suggest,6456858,kaskar2008,9961462,antoinematyja,ideas,2019-03-30T20:01:46Z,https://github.com/KazanExpress/vue-simple-suggest/pull/109
 265252,36857287,KazanExpress,123589166,vue-simple-suggest,6456858,kaskar2008,24254923,matthiascw,bug,2019-03-30T20:01:46Z,https://github.com/KazanExpress/vue-simple-suggest/pull/109
-265253,36857287,KazanExpress,123589166,vue-simple-suggest,6456858,kaskar2008,10143910,robjbrain,bug,2019-03-30T20:01:46Z,https://github.com/KazanExpress/vue-simple-suggest/pull/109
 265254,36857287,KazanExpress,123589166,vue-simple-suggest,6456858,kaskar2008,10143910,robjbrain,bug,2019-03-30T20:01:46Z,https://github.com/KazanExpress/vue-simple-suggest/pull/109
 265255,36857287,KazanExpress,123589166,vue-simple-suggest,6456858,kaskar2008,20294042,mrwook,bug,2019-03-30T20:01:46Z,https://github.com/KazanExpress/vue-simple-suggest/pull/109
 265256,36857287,KazanExpress,123589166,vue-simple-suggest,6456858,kaskar2008,19463672,nattam,ideas,2019-03-30T20:01:46Z,https://github.com/KazanExpress/vue-simple-suggest/pull/109

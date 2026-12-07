@@ -1809,8 +1809,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 25650,47367113,vuesion,111245305,vuesion,1667598,devCrossNet,497957,hugomn,translation,2018-10-22T17:29:27Z,https://github.com/vuesion/vuesion/commit/6a2c7b9bfd48eaf418f4352e4b6fa8a54f8eaa0a
 25651,47367113,vuesion,111245305,vuesion,1667598,devCrossNet,7151993,glederer,translation,2018-10-22T17:29:27Z,https://github.com/vuesion/vuesion/commit/6a2c7b9bfd48eaf418f4352e4b6fa8a54f8eaa0a
 25652,47367113,vuesion,111245305,vuesion,1667598,devCrossNet,4436327,tamer-mohamed,code,2018-12-08T17:45:15Z,https://github.com/vuesion/vuesion/commit/eb135feddda53d9aa127eeb0a98667a0e599fb9a
-25692,678638,paralect,107425814,ansible-drone,681396,anorsich,681396,anorsich,doc,2018-07-16T16:28:46Z,https://github.com/paralect/ansible-drone/pull/3
-25693,678638,paralect,107425814,ansible-drone,681396,anorsich,681396,anorsich,ideas,2018-07-16T16:28:46Z,https://github.com/paralect/ansible-drone/pull/3
 25694,678638,paralect,107425814,ansible-drone,681396,anorsich,681396,anorsich,code,2018-07-16T16:28:46Z,https://github.com/paralect/ansible-drone/pull/3
 25695,678638,paralect,107425814,ansible-drone,681396,anorsich,681396,anorsich,doc,2018-07-16T16:28:46Z,https://github.com/paralect/ansible-drone/pull/3
 25696,678638,paralect,107425814,ansible-drone,681396,anorsich,681396,anorsich,ideas,2018-07-16T16:28:46Z,https://github.com/paralect/ansible-drone/pull/3
@@ -2758,7 +2756,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 42880,14811840,karrot-dev,63887706,karrot-frontend,4410802,tiltec,31616,nicksellen,infra,2018-07-08T09:45:06Z,https://github.com/karrot-dev/karrot-frontend/commit/1bcea68f237a567c9b08cb5c2a02e8b5217ca8e6
 42881,14811840,karrot-dev,63887706,karrot-frontend,4410802,tiltec,31616,nicksellen,review,2018-07-08T09:45:06Z,https://github.com/karrot-dev/karrot-frontend/commit/1bcea68f237a567c9b08cb5c2a02e8b5217ca8e6
 42882,14811840,karrot-dev,63887706,karrot-frontend,4410802,tiltec,31616,nicksellen,test,2018-07-08T09:45:06Z,https://github.com/karrot-dev/karrot-frontend/commit/1bcea68f237a567c9b08cb5c2a02e8b5217ca8e6
-42883,14811840,karrot-dev,63887706,karrot-frontend,4410802,tiltec,17573771,djahnie,ideas,2018-07-08T09:45:06Z,https://github.com/karrot-dev/karrot-frontend/commit/1bcea68f237a567c9b08cb5c2a02e8b5217ca8e6
 42884,14811840,karrot-dev,63887706,karrot-frontend,4410802,tiltec,17573771,djahnie,bug,2018-07-08T09:45:06Z,https://github.com/karrot-dev/karrot-frontend/commit/1bcea68f237a567c9b08cb5c2a02e8b5217ca8e6
 42885,14811840,karrot-dev,63887706,karrot-frontend,4410802,tiltec,17573771,djahnie,question,2018-07-08T09:45:06Z,https://github.com/karrot-dev/karrot-frontend/commit/1bcea68f237a567c9b08cb5c2a02e8b5217ca8e6
 42886,14811840,karrot-dev,63887706,karrot-frontend,4410802,tiltec,17573771,djahnie,ideas,2018-07-08T09:45:06Z,https://github.com/karrot-dev/karrot-frontend/commit/1bcea68f237a567c9b08cb5c2a02e8b5217ca8e6
@@ -5586,8 +5583,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 100762,43572843,auxilincom,154204332,koa-react-starter,6461311,ezhivitsa,681396,anorsich,doc,2018-10-30T19:20:18Z,https://github.com/auxilincom/koa-react-starter/commit/dccf95fa6bbad244a9b806ed230d257a82c25cf9
 100763,43572843,auxilincom,154204332,koa-react-starter,6461311,ezhivitsa,681396,anorsich,ideas,2018-10-30T19:20:18Z,https://github.com/auxilincom/koa-react-starter/commit/dccf95fa6bbad244a9b806ed230d257a82c25cf9
 100764,43572843,auxilincom,154204332,koa-react-starter,6461311,ezhivitsa,681396,anorsich,review,2018-10-30T19:20:18Z,https://github.com/auxilincom/koa-react-starter/commit/dccf95fa6bbad244a9b806ed230d257a82c25cf9
-100792,43572843,auxilincom,150314716,ansible-drone,6461311,ezhivitsa,681396,anorsich,doc,2018-09-26T19:17:18Z,https://github.com/auxilincom/ansible-drone/commit/b4ddeda611b9c43eb088ba5d943f33866cbfe62a
-100793,43572843,auxilincom,150314716,ansible-drone,6461311,ezhivitsa,681396,anorsich,ideas,2018-09-26T19:17:18Z,https://github.com/auxilincom/ansible-drone/commit/b4ddeda611b9c43eb088ba5d943f33866cbfe62a
 100794,43572843,auxilincom,150314716,ansible-drone,6461311,ezhivitsa,681396,anorsich,code,2018-09-26T19:17:18Z,https://github.com/auxilincom/ansible-drone/commit/b4ddeda611b9c43eb088ba5d943f33866cbfe62a
 100795,43572843,auxilincom,150314716,ansible-drone,6461311,ezhivitsa,681396,anorsich,doc,2018-09-26T19:17:18Z,https://github.com/auxilincom/ansible-drone/commit/b4ddeda611b9c43eb088ba5d943f33866cbfe62a
 100796,43572843,auxilincom,150314716,ansible-drone,6461311,ezhivitsa,681396,anorsich,ideas,2018-09-26T19:17:18Z,https://github.com/auxilincom/ansible-drone/commit/b4ddeda611b9c43eb088ba5d943f33866cbfe62a

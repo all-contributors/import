@@ -3648,7 +3648,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 16313,1617169,processing,8424040,p5.js,5315059,davepagurek,11491479,ecridge,bug,2022-12-14T01:13:54Z,https://github.com/processing/p5.js/pull/5638
 16314,1617169,processing,8424040,p5.js,5315059,davepagurek,11491479,ecridge,review,2022-12-14T01:13:54Z,https://github.com/processing/p5.js/pull/5638
 16315,1617169,processing,8424040,p5.js,5315059,davepagurek,11491479,ecridge,test,2022-12-14T01:13:54Z,https://github.com/processing/p5.js/pull/5638
-16316,1617169,processing,8424040,p5.js,5315059,davepagurek,43041139,sparshg,bug,2022-12-14T01:13:54Z,https://github.com/processing/p5.js/pull/5638
 16317,1617169,processing,8424040,p5.js,5315059,davepagurek,8376256,liz-peng,design,2022-12-14T01:13:54Z,https://github.com/processing/p5.js/pull/5638
 16318,1617169,processing,8424040,p5.js,5315059,davepagurek,8376256,liz-peng,code,2022-12-14T01:13:54Z,https://github.com/processing/p5.js/pull/5638
 16319,1617169,processing,8424040,p5.js,5315059,davepagurek,8376256,liz-peng,tool,2022-12-14T01:13:54Z,https://github.com/processing/p5.js/pull/5638
@@ -6771,7 +6770,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 31575,1159247,OrchardCMS,26884725,OrchardCore,703248,agriffard,5276778,vengi83644,code,2022-12-03T15:25:52Z,https://github.com/OrchardCMS/OrchardCore/commit/78596088c8584c1b6f0a6787a50ca953397113fd
 31587,55774240,Lakhankumawat,331519359,LearnCPP,55774240,Lakhankumawat,60391776,n4i9kita,maintenance,2022-02-25T14:53:49Z,https://github.com/Lakhankumawat/LearnCPP/pull/32
 31588,55774240,Lakhankumawat,331519359,LearnCPP,55774240,Lakhankumawat,60391776,n4i9kita,ideas,2022-02-25T14:53:49Z,https://github.com/Lakhankumawat/LearnCPP/pull/32
-31589,55774240,Lakhankumawat,331519359,LearnCPP,55774240,Lakhankumawat,51720065,ujjwalban,code,2022-02-25T15:08:37Z,https://github.com/Lakhankumawat/LearnCPP/pull/33
 31590,55774240,Lakhankumawat,331519359,LearnCPP,55774240,Lakhankumawat,74641700,lucy2512,code,2022-02-25T15:07:11Z,https://github.com/Lakhankumawat/LearnCPP/pull/36
 31591,55774240,Lakhankumawat,331519359,LearnCPP,55774240,Lakhankumawat,51720065,ujjwalban,code,2022-02-25T15:08:37Z,https://github.com/Lakhankumawat/LearnCPP/pull/33
 31592,55774240,Lakhankumawat,331519359,LearnCPP,55774240,Lakhankumawat,71385306,stareditorboy,code,2022-02-25T15:15:32Z,https://github.com/Lakhankumawat/LearnCPP/pull/40
@@ -6877,7 +6875,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 31825,64813513,danielaltamirano1993,555624175,App-Wails-v2.1.0,64813513,danielaltamirano1993,1943904,leaanthony,blog,2022-10-22T01:04:18Z,https://github.com/danielaltamirano1993/App-Wails-v2.1.0/commit/5b57a07e167ee1b7fb5148b4ee0582438945c1aa
 31826,64813513,danielaltamirano1993,555624175,App-Wails-v2.1.0,64813513,danielaltamirano1993,1943904,leaanthony,maintenance,2022-10-22T01:04:18Z,https://github.com/danielaltamirano1993/App-Wails-v2.1.0/commit/5b57a07e167ee1b7fb5148b4ee0582438945c1aa
 31827,64813513,danielaltamirano1993,555624175,App-Wails-v2.1.0,64813513,danielaltamirano1993,1943904,leaanthony,platform,2022-10-22T01:04:18Z,https://github.com/danielaltamirano1993/App-Wails-v2.1.0/commit/5b57a07e167ee1b7fb5148b4ee0582438945c1aa
-31828,64813513,danielaltamirano1993,555624175,App-Wails-v2.1.0,64813513,danielaltamirano1993,1943904,leaanthony,review,2022-10-22T01:04:18Z,https://github.com/danielaltamirano1993/App-Wails-v2.1.0/commit/5b57a07e167ee1b7fb5148b4ee0582438945c1aa
 31829,64813513,danielaltamirano1993,555624175,App-Wails-v2.1.0,64813513,danielaltamirano1993,1943904,leaanthony,question,2022-10-22T01:04:18Z,https://github.com/danielaltamirano1993/App-Wails-v2.1.0/commit/5b57a07e167ee1b7fb5148b4ee0582438945c1aa
 31830,64813513,danielaltamirano1993,555624175,App-Wails-v2.1.0,64813513,danielaltamirano1993,1943904,leaanthony,research,2022-10-22T01:04:18Z,https://github.com/danielaltamirano1993/App-Wails-v2.1.0/commit/5b57a07e167ee1b7fb5148b4ee0582438945c1aa
 31831,64813513,danielaltamirano1993,555624175,App-Wails-v2.1.0,64813513,danielaltamirano1993,1943904,leaanthony,test,2022-10-22T01:04:18Z,https://github.com/danielaltamirano1993/App-Wails-v2.1.0/commit/5b57a07e167ee1b7fb5148b4ee0582438945c1aa
@@ -6891,7 +6888,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 31839,64813513,danielaltamirano1993,555624175,App-Wails-v2.1.0,64813513,danielaltamirano1993,9464631,stffabi,bug,2022-10-22T01:04:18Z,https://github.com/danielaltamirano1993/App-Wails-v2.1.0/commit/5b57a07e167ee1b7fb5148b4ee0582438945c1aa
 31840,64813513,danielaltamirano1993,555624175,App-Wails-v2.1.0,64813513,danielaltamirano1993,9464631,stffabi,maintenance,2022-10-22T01:04:18Z,https://github.com/danielaltamirano1993/App-Wails-v2.1.0/commit/5b57a07e167ee1b7fb5148b4ee0582438945c1aa
 31841,64813513,danielaltamirano1993,555624175,App-Wails-v2.1.0,64813513,danielaltamirano1993,9464631,stffabi,platform,2022-10-22T01:04:18Z,https://github.com/danielaltamirano1993/App-Wails-v2.1.0/commit/5b57a07e167ee1b7fb5148b4ee0582438945c1aa
-31842,64813513,danielaltamirano1993,555624175,App-Wails-v2.1.0,64813513,danielaltamirano1993,9464631,stffabi,review,2022-10-22T01:04:18Z,https://github.com/danielaltamirano1993/App-Wails-v2.1.0/commit/5b57a07e167ee1b7fb5148b4ee0582438945c1aa
 31843,64813513,danielaltamirano1993,555624175,App-Wails-v2.1.0,64813513,danielaltamirano1993,9464631,stffabi,question,2022-10-22T01:04:18Z,https://github.com/danielaltamirano1993/App-Wails-v2.1.0/commit/5b57a07e167ee1b7fb5148b4ee0582438945c1aa
 31844,64813513,danielaltamirano1993,555624175,App-Wails-v2.1.0,64813513,danielaltamirano1993,9464631,stffabi,research,2022-10-22T01:04:18Z,https://github.com/danielaltamirano1993/App-Wails-v2.1.0/commit/5b57a07e167ee1b7fb5148b4ee0582438945c1aa
 31845,64813513,danielaltamirano1993,555624175,App-Wails-v2.1.0,64813513,danielaltamirano1993,9464631,stffabi,review,2022-10-22T01:04:18Z,https://github.com/danielaltamirano1993/App-Wails-v2.1.0/commit/5b57a07e167ee1b7fb5148b4ee0582438945c1aa
@@ -12744,7 +12740,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 53832,44033052,pouya1900,551536144,snipe-it-jalalian,44033052,pouya1900,94018771,ntbutler-nbcs,code,2022-10-14T15:30:41Z,https://github.com/pouya1900/snipe-it-jalalian/commit/92b60bac6d6e952bb4e680b6e99073fde96387aa
 53833,44033052,pouya1900,551536144,snipe-it-jalalian,44033052,pouya1900,172697,naveensrinivasan,code,2022-10-14T15:30:41Z,https://github.com/pouya1900/snipe-it-jalalian/commit/92b60bac6d6e952bb4e680b6e99073fde96387aa
 53834,44033052,pouya1900,551536144,snipe-it-jalalian,44033052,pouya1900,55674383,mikeroq,code,2022-10-14T15:30:41Z,https://github.com/pouya1900/snipe-it-jalalian/commit/92b60bac6d6e952bb4e680b6e99073fde96387aa
-53835,44033052,pouya1900,551536144,snipe-it-jalalian,44033052,pouya1900,7991086,reederda,translation,2022-10-14T15:30:41Z,https://github.com/pouya1900/snipe-it-jalalian/commit/92b60bac6d6e952bb4e680b6e99073fde96387aa
 53836,44033052,pouya1900,551536144,snipe-it-jalalian,44033052,pouya1900,7991086,reederda,translation,2022-10-14T15:30:41Z,https://github.com/pouya1900/snipe-it-jalalian/commit/92b60bac6d6e952bb4e680b6e99073fde96387aa
 53837,44033052,pouya1900,551536144,snipe-it-jalalian,44033052,pouya1900,7991086,reederda,code,2022-10-14T15:30:41Z,https://github.com/pouya1900/snipe-it-jalalian/commit/92b60bac6d6e952bb4e680b6e99073fde96387aa
 53838,44033052,pouya1900,551536144,snipe-it-jalalian,44033052,pouya1900,109422491,vickyjaura183,code,2022-10-14T15:30:41Z,https://github.com/pouya1900/snipe-it-jalalian/commit/92b60bac6d6e952bb4e680b6e99073fde96387aa
@@ -16409,7 +16404,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 73702,2435748,eyeswideopen,481599563,ferdi,2435748,eyeswideopen,10333196,vantezzen,design,2022-04-14T12:51:22Z,https://github.com/eyeswideopen/ferdi/commit/e5e44c492b64960a6970c9b3c792aa54c9b12163
 73703,2435748,eyeswideopen,481599563,ferdi,2435748,eyeswideopen,10333196,vantezzen,doc,2022-04-14T12:51:22Z,https://github.com/eyeswideopen/ferdi/commit/e5e44c492b64960a6970c9b3c792aa54c9b12163
 73704,2435748,eyeswideopen,481599563,ferdi,2435748,eyeswideopen,10333196,vantezzen,ideas,2022-04-14T12:51:22Z,https://github.com/eyeswideopen/ferdi/commit/e5e44c492b64960a6970c9b3c792aa54c9b12163
-73705,2435748,eyeswideopen,481599563,ferdi,2435748,eyeswideopen,10333196,vantezzen,translation,2022-04-14T12:51:22Z,https://github.com/eyeswideopen/ferdi/commit/e5e44c492b64960a6970c9b3c792aa54c9b12163
 73706,2435748,eyeswideopen,481599563,ferdi,2435748,eyeswideopen,10333196,vantezzen,example,2022-04-14T12:51:22Z,https://github.com/eyeswideopen/ferdi/commit/e5e44c492b64960a6970c9b3c792aa54c9b12163
 73707,2435748,eyeswideopen,481599563,ferdi,2435748,eyeswideopen,10333196,vantezzen,bug,2022-04-14T12:51:22Z,https://github.com/eyeswideopen/ferdi/commit/e5e44c492b64960a6970c9b3c792aa54c9b12163
 73708,2435748,eyeswideopen,481599563,ferdi,2435748,eyeswideopen,10333196,vantezzen,content,2022-04-14T12:51:22Z,https://github.com/eyeswideopen/ferdi/commit/e5e44c492b64960a6970c9b3c792aa54c9b12163
@@ -16446,7 +16440,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 73739,2435748,eyeswideopen,481599563,ferdi,2435748,eyeswideopen,3265004,adlk,translation,2022-04-14T12:51:22Z,https://github.com/eyeswideopen/ferdi/commit/e5e44c492b64960a6970c9b3c792aa54c9b12163
 73740,2435748,eyeswideopen,481599563,ferdi,2435748,eyeswideopen,49844464,makazzz,bug,2022-04-14T12:51:22Z,https://github.com/eyeswideopen/ferdi/commit/e5e44c492b64960a6970c9b3c792aa54c9b12163
 73741,2435748,eyeswideopen,481599563,ferdi,2435748,eyeswideopen,49844464,makazzz,code,2022-04-14T12:51:22Z,https://github.com/eyeswideopen/ferdi/commit/e5e44c492b64960a6970c9b3c792aa54c9b12163
-73742,2435748,eyeswideopen,481599563,ferdi,2435748,eyeswideopen,49844464,makazzz,translation,2022-04-14T12:51:22Z,https://github.com/eyeswideopen/ferdi/commit/e5e44c492b64960a6970c9b3c792aa54c9b12163
 73743,2435748,eyeswideopen,481599563,ferdi,2435748,eyeswideopen,49844464,makazzz,content,2022-04-14T12:51:22Z,https://github.com/eyeswideopen/ferdi/commit/e5e44c492b64960a6970c9b3c792aa54c9b12163
 73744,2435748,eyeswideopen,481599563,ferdi,2435748,eyeswideopen,49844464,makazzz,doc,2022-04-14T12:51:22Z,https://github.com/eyeswideopen/ferdi/commit/e5e44c492b64960a6970c9b3c792aa54c9b12163
 73745,2435748,eyeswideopen,481599563,ferdi,2435748,eyeswideopen,49844464,makazzz,platform,2022-04-14T12:51:22Z,https://github.com/eyeswideopen/ferdi/commit/e5e44c492b64960a6970c9b3c792aa54c9b12163
@@ -16912,7 +16905,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 76667,39746503,wailsapp,161951219,wails,1943904,leaanthony,1943904,leaanthony,blog,2022-07-16T02:25:58Z,https://github.com/wailsapp/wails/commit/6579cc3ce7928977525d1204204124a80b86809e
 76668,39746503,wailsapp,161951219,wails,1943904,leaanthony,1943904,leaanthony,maintenance,2022-07-16T02:25:58Z,https://github.com/wailsapp/wails/commit/6579cc3ce7928977525d1204204124a80b86809e
 76669,39746503,wailsapp,161951219,wails,1943904,leaanthony,1943904,leaanthony,platform,2022-07-16T02:25:58Z,https://github.com/wailsapp/wails/commit/6579cc3ce7928977525d1204204124a80b86809e
-76670,39746503,wailsapp,161951219,wails,1943904,leaanthony,1943904,leaanthony,review,2022-07-16T02:25:58Z,https://github.com/wailsapp/wails/commit/6579cc3ce7928977525d1204204124a80b86809e
 76671,39746503,wailsapp,161951219,wails,1943904,leaanthony,1943904,leaanthony,question,2022-07-16T02:25:58Z,https://github.com/wailsapp/wails/commit/6579cc3ce7928977525d1204204124a80b86809e
 76672,39746503,wailsapp,161951219,wails,1943904,leaanthony,1943904,leaanthony,research,2022-07-16T02:25:58Z,https://github.com/wailsapp/wails/commit/6579cc3ce7928977525d1204204124a80b86809e
 76673,39746503,wailsapp,161951219,wails,1943904,leaanthony,1943904,leaanthony,test,2022-07-16T02:25:58Z,https://github.com/wailsapp/wails/commit/6579cc3ce7928977525d1204204124a80b86809e
@@ -16926,7 +16918,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 76681,39746503,wailsapp,161951219,wails,1943904,leaanthony,9464631,stffabi,bug,2022-07-16T02:25:58Z,https://github.com/wailsapp/wails/commit/6579cc3ce7928977525d1204204124a80b86809e
 76682,39746503,wailsapp,161951219,wails,1943904,leaanthony,9464631,stffabi,maintenance,2022-07-16T02:25:58Z,https://github.com/wailsapp/wails/commit/6579cc3ce7928977525d1204204124a80b86809e
 76683,39746503,wailsapp,161951219,wails,1943904,leaanthony,9464631,stffabi,platform,2022-07-16T02:25:58Z,https://github.com/wailsapp/wails/commit/6579cc3ce7928977525d1204204124a80b86809e
-76684,39746503,wailsapp,161951219,wails,1943904,leaanthony,9464631,stffabi,review,2022-07-16T02:25:58Z,https://github.com/wailsapp/wails/commit/6579cc3ce7928977525d1204204124a80b86809e
 76685,39746503,wailsapp,161951219,wails,1943904,leaanthony,9464631,stffabi,question,2022-07-16T02:25:58Z,https://github.com/wailsapp/wails/commit/6579cc3ce7928977525d1204204124a80b86809e
 76686,39746503,wailsapp,161951219,wails,1943904,leaanthony,9464631,stffabi,research,2022-07-16T02:25:58Z,https://github.com/wailsapp/wails/commit/6579cc3ce7928977525d1204204124a80b86809e
 76687,39746503,wailsapp,161951219,wails,1943904,leaanthony,9464631,stffabi,review,2022-07-16T02:25:58Z,https://github.com/wailsapp/wails/commit/6579cc3ce7928977525d1204204124a80b86809e
@@ -19530,7 +19521,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 82741,78552009,dpkpathak12,542226161,ecs-fargate-deployment-terraform,78552009,dpkpathak12,94018771,ntbutler-nbcs,code,2022-10-03T05:08:21Z,https://github.com/dpkpathak12/ecs-fargate-deployment-terraform/commit/5ae8b0b4a51948527dd0fcbb379a9c2399390cb9
 82742,78552009,dpkpathak12,542226161,ecs-fargate-deployment-terraform,78552009,dpkpathak12,172697,naveensrinivasan,code,2022-10-03T05:08:21Z,https://github.com/dpkpathak12/ecs-fargate-deployment-terraform/commit/5ae8b0b4a51948527dd0fcbb379a9c2399390cb9
 82743,78552009,dpkpathak12,542226161,ecs-fargate-deployment-terraform,78552009,dpkpathak12,55674383,mikeroq,code,2022-10-03T05:08:21Z,https://github.com/dpkpathak12/ecs-fargate-deployment-terraform/commit/5ae8b0b4a51948527dd0fcbb379a9c2399390cb9
-82744,78552009,dpkpathak12,542226161,ecs-fargate-deployment-terraform,78552009,dpkpathak12,7991086,reederda,translation,2022-10-03T05:08:21Z,https://github.com/dpkpathak12/ecs-fargate-deployment-terraform/commit/5ae8b0b4a51948527dd0fcbb379a9c2399390cb9
 82745,78552009,dpkpathak12,542226161,ecs-fargate-deployment-terraform,78552009,dpkpathak12,7991086,reederda,translation,2022-10-03T05:08:21Z,https://github.com/dpkpathak12/ecs-fargate-deployment-terraform/commit/5ae8b0b4a51948527dd0fcbb379a9c2399390cb9
 82746,78552009,dpkpathak12,542226161,ecs-fargate-deployment-terraform,78552009,dpkpathak12,7991086,reederda,code,2022-10-03T05:08:21Z,https://github.com/dpkpathak12/ecs-fargate-deployment-terraform/commit/5ae8b0b4a51948527dd0fcbb379a9c2399390cb9
 82747,78552009,dpkpathak12,542226161,ecs-fargate-deployment-terraform,78552009,dpkpathak12,109422491,vickyjaura183,code,2022-10-03T05:08:21Z,https://github.com/dpkpathak12/ecs-fargate-deployment-terraform/commit/5ae8b0b4a51948527dd0fcbb379a9c2399390cb9
@@ -34848,7 +34838,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 174217,69868710,Dhru205,557172580,snipe-it-ecs,69868710,Dhru205,94018771,ntbutler-nbcs,code,2022-10-25T08:01:32Z,https://github.com/Dhru205/snipe-it-ecs/commit/9962f34e15d53910b1b6f4a411f2df1aff4e85fe
 174218,69868710,Dhru205,557172580,snipe-it-ecs,69868710,Dhru205,172697,naveensrinivasan,code,2022-10-25T08:01:32Z,https://github.com/Dhru205/snipe-it-ecs/commit/9962f34e15d53910b1b6f4a411f2df1aff4e85fe
 174219,69868710,Dhru205,557172580,snipe-it-ecs,69868710,Dhru205,55674383,mikeroq,code,2022-10-25T08:01:32Z,https://github.com/Dhru205/snipe-it-ecs/commit/9962f34e15d53910b1b6f4a411f2df1aff4e85fe
-174220,69868710,Dhru205,557172580,snipe-it-ecs,69868710,Dhru205,7991086,reederda,translation,2022-10-25T08:01:32Z,https://github.com/Dhru205/snipe-it-ecs/commit/9962f34e15d53910b1b6f4a411f2df1aff4e85fe
 174221,69868710,Dhru205,557172580,snipe-it-ecs,69868710,Dhru205,7991086,reederda,translation,2022-10-25T08:01:32Z,https://github.com/Dhru205/snipe-it-ecs/commit/9962f34e15d53910b1b6f4a411f2df1aff4e85fe
 174222,69868710,Dhru205,557172580,snipe-it-ecs,69868710,Dhru205,7991086,reederda,code,2022-10-25T08:01:32Z,https://github.com/Dhru205/snipe-it-ecs/commit/9962f34e15d53910b1b6f4a411f2df1aff4e85fe
 174223,69868710,Dhru205,557172580,snipe-it-ecs,69868710,Dhru205,109422491,vickyjaura183,code,2022-10-25T08:01:32Z,https://github.com/Dhru205/snipe-it-ecs/commit/9962f34e15d53910b1b6f4a411f2df1aff4e85fe
@@ -36489,7 +36478,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 217096,112573051,Energy-Price-News-API,479399618,energy-prices-api,90829439,MizouziE,79809121,takanome-dev,infra,2022-10-09T20:34:09Z,https://github.com/Energy-Price-News-API/energy-prices-api/commit/60c996cbd2e0d4f97a43606744a69e8a3caf89c8
 217097,112573051,Energy-Price-News-API,479399618,energy-prices-api,90829439,MizouziE,79809121,takanome-dev,tool,2022-10-09T20:34:09Z,https://github.com/Energy-Price-News-API/energy-prices-api/commit/60c996cbd2e0d4f97a43606744a69e8a3caf89c8
 217098,112573051,Energy-Price-News-API,479399618,energy-prices-api,90829439,MizouziE,79809121,takanome-dev,research,2022-10-09T20:34:09Z,https://github.com/Energy-Price-News-API/energy-prices-api/commit/60c996cbd2e0d4f97a43606744a69e8a3caf89c8
-217099,112573051,Energy-Price-News-API,479399618,energy-prices-api,90829439,MizouziE,79809121,takanome-dev,review,2022-10-09T20:34:09Z,https://github.com/Energy-Price-News-API/energy-prices-api/commit/60c996cbd2e0d4f97a43606744a69e8a3caf89c8
 217100,112573051,Energy-Price-News-API,479399618,energy-prices-api,90829439,MizouziE,79809121,takanome-dev,question,2022-10-09T20:34:09Z,https://github.com/Energy-Price-News-API/energy-prices-api/commit/60c996cbd2e0d4f97a43606744a69e8a3caf89c8
 217101,112573051,Energy-Price-News-API,479399618,energy-prices-api,90829439,MizouziE,79809121,takanome-dev,maintenance,2022-10-09T20:34:09Z,https://github.com/Energy-Price-News-API/energy-prices-api/commit/60c996cbd2e0d4f97a43606744a69e8a3caf89c8
 217102,112573051,Energy-Price-News-API,479399618,energy-prices-api,90829439,MizouziE,79809121,takanome-dev,projectmanagement,2022-10-09T20:34:09Z,https://github.com/Energy-Price-News-API/energy-prices-api/commit/60c996cbd2e0d4f97a43606744a69e8a3caf89c8
@@ -45476,9 +45464,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 390384,74286884,wil-gerard,422742615,git-connected,74286884,wil-gerard,90424167,kenakafrosty,infra,2022-05-14T03:09:55Z,https://github.com/wil-gerard/git-connected/commit/b78cc4af95e1c73610f06fb21d69c58ef83bebd5
 390385,74286884,wil-gerard,422742615,git-connected,74286884,wil-gerard,90424167,kenakafrosty,ideas,2022-05-14T03:09:55Z,https://github.com/wil-gerard/git-connected/commit/b78cc4af95e1c73610f06fb21d69c58ef83bebd5
 390386,74286884,wil-gerard,422742615,git-connected,74286884,wil-gerard,90424167,kenakafrosty,maintenance,2022-05-14T03:09:55Z,https://github.com/wil-gerard/git-connected/commit/b78cc4af95e1c73610f06fb21d69c58ef83bebd5
-390387,74286884,wil-gerard,422742615,git-connected,74286884,wil-gerard,90424167,kenakafrosty,review,2022-05-14T03:09:55Z,https://github.com/wil-gerard/git-connected/commit/b78cc4af95e1c73610f06fb21d69c58ef83bebd5
-390388,74286884,wil-gerard,422742615,git-connected,74286884,wil-gerard,90424167,kenakafrosty,mentoring,2022-05-14T03:09:55Z,https://github.com/wil-gerard/git-connected/commit/b78cc4af95e1c73610f06fb21d69c58ef83bebd5
-390389,74286884,wil-gerard,422742615,git-connected,74286884,wil-gerard,90424167,kenakafrosty,bug,2022-05-14T03:09:55Z,https://github.com/wil-gerard/git-connected/commit/b78cc4af95e1c73610f06fb21d69c58ef83bebd5
 390390,74286884,wil-gerard,422742615,git-connected,74286884,wil-gerard,90424167,kenakafrosty,review,2022-05-14T03:09:55Z,https://github.com/wil-gerard/git-connected/commit/b78cc4af95e1c73610f06fb21d69c58ef83bebd5
 390391,74286884,wil-gerard,422742615,git-connected,74286884,wil-gerard,90424167,kenakafrosty,mentoring,2022-05-14T03:09:55Z,https://github.com/wil-gerard/git-connected/commit/b78cc4af95e1c73610f06fb21d69c58ef83bebd5
 390392,74286884,wil-gerard,422742615,git-connected,74286884,wil-gerard,90424167,kenakafrosty,bug,2022-05-14T03:09:55Z,https://github.com/wil-gerard/git-connected/commit/b78cc4af95e1c73610f06fb21d69c58ef83bebd5

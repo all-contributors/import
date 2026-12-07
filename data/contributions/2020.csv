@@ -168,7 +168,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 392,8571500,goldbergyoni,103633984,nodebestpractices,8571500,goldbergyoni,16976677,vinayasathyanarayana,content,2020-03-08T15:47:38Z,https://github.com/goldbergyoni/nodebestpractices/pull/647
 393,8571500,goldbergyoni,103633984,nodebestpractices,4941215,kevynb,2671139,kiwikern,content,2020-03-24T17:15:25Z,https://github.com/goldbergyoni/nodebestpractices/pull/656
 394,8571500,goldbergyoni,103633984,nodebestpractices,4941215,kevynb,55669043,kennethfreitas,content,2020-03-24T17:19:59Z,https://github.com/goldbergyoni/nodebestpractices/pull/657
-395,8571500,goldbergyoni,103633984,nodebestpractices,8571500,goldbergyoni,1531561,songe,content,2020-03-30T07:02:39Z,https://github.com/goldbergyoni/nodebestpractices/pull/659
 396,8571500,goldbergyoni,103633984,nodebestpractices,8571500,goldbergyoni,18367606,mbiesiad,translation,2020-03-30T06:56:49Z,https://github.com/goldbergyoni/nodebestpractices/pull/661
 397,8571500,goldbergyoni,103633984,nodebestpractices,8571500,goldbergyoni,18367606,mbiesiad,content,2020-03-30T06:56:49Z,https://github.com/goldbergyoni/nodebestpractices/pull/661
 398,8571500,goldbergyoni,103633984,nodebestpractices,8571500,goldbergyoni,1531561,songe,content,2020-03-30T07:02:39Z,https://github.com/goldbergyoni/nodebestpractices/pull/659
@@ -5831,7 +5830,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 25840,20798260,ucfopen,147383744,Obojobo,73480,iturgeon,5448785,gitnix,maintenance,2020-07-17T21:46:25Z,https://github.com/ucfopen/Obojobo/commit/0a2f27fd6e04a9ff4b5eb98b5fec9fe3c2862960
 25841,20798260,ucfopen,147383744,Obojobo,73480,iturgeon,5448785,gitnix,platform,2020-07-17T21:46:25Z,https://github.com/ucfopen/Obojobo/commit/0a2f27fd6e04a9ff4b5eb98b5fec9fe3c2862960
 25842,20798260,ucfopen,147383744,Obojobo,73480,iturgeon,5448785,gitnix,question,2020-07-17T21:46:25Z,https://github.com/ucfopen/Obojobo/commit/0a2f27fd6e04a9ff4b5eb98b5fec9fe3c2862960
-25843,20798260,ucfopen,147383744,Obojobo,73480,iturgeon,5448785,gitnix,review,2020-07-17T21:46:25Z,https://github.com/ucfopen/Obojobo/commit/0a2f27fd6e04a9ff4b5eb98b5fec9fe3c2862960
 25844,20798260,ucfopen,147383744,Obojobo,73480,iturgeon,5448785,gitnix,tool,2020-07-17T21:46:25Z,https://github.com/ucfopen/Obojobo/commit/0a2f27fd6e04a9ff4b5eb98b5fec9fe3c2862960
 25845,20798260,ucfopen,147383744,Obojobo,73480,iturgeon,5448785,gitnix,review,2020-07-17T21:46:25Z,https://github.com/ucfopen/Obojobo/commit/0a2f27fd6e04a9ff4b5eb98b5fec9fe3c2862960
 25846,20798260,ucfopen,147383744,Obojobo,73480,iturgeon,36134301,qwertynerd97,a11y,2020-07-17T21:46:25Z,https://github.com/ucfopen/Obojobo/commit/0a2f27fd6e04a9ff4b5eb98b5fec9fe3c2862960
@@ -5918,7 +5916,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 25927,20798260,ucfopen,147383744,Obojobo,73480,iturgeon,5448785,gitnix,maintenance,2020-08-19T23:25:05Z,https://github.com/ucfopen/Obojobo/commit/5ad3cd2d8316e013a7bf4383882aa395ad56ee4e
 25928,20798260,ucfopen,147383744,Obojobo,73480,iturgeon,5448785,gitnix,platform,2020-08-19T23:25:05Z,https://github.com/ucfopen/Obojobo/commit/5ad3cd2d8316e013a7bf4383882aa395ad56ee4e
 25929,20798260,ucfopen,147383744,Obojobo,73480,iturgeon,5448785,gitnix,question,2020-08-19T23:25:05Z,https://github.com/ucfopen/Obojobo/commit/5ad3cd2d8316e013a7bf4383882aa395ad56ee4e
-25930,20798260,ucfopen,147383744,Obojobo,73480,iturgeon,5448785,gitnix,review,2020-08-19T23:25:05Z,https://github.com/ucfopen/Obojobo/commit/5ad3cd2d8316e013a7bf4383882aa395ad56ee4e
 25931,20798260,ucfopen,147383744,Obojobo,73480,iturgeon,5448785,gitnix,tool,2020-08-19T23:25:05Z,https://github.com/ucfopen/Obojobo/commit/5ad3cd2d8316e013a7bf4383882aa395ad56ee4e
 25932,20798260,ucfopen,147383744,Obojobo,73480,iturgeon,5448785,gitnix,review,2020-08-19T23:25:05Z,https://github.com/ucfopen/Obojobo/commit/5ad3cd2d8316e013a7bf4383882aa395ad56ee4e
 25933,20798260,ucfopen,147383744,Obojobo,73480,iturgeon,36134301,qwertynerd97,a11y,2020-08-19T23:25:05Z,https://github.com/ucfopen/Obojobo/commit/5ad3cd2d8316e013a7bf4383882aa395ad56ee4e
@@ -14880,11 +14877,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 62932,6863130,prittt,56051877,YACCLAB,46447321,allcontributors[bot],22983812,michelecancilla,code,2020-04-16T17:37:24Z,https://github.com/prittt/YACCLAB/commit/b6c501728bfad622edd086dbaf2df0cb481a4e35
 62933,6863130,prittt,56051877,YACCLAB,46447321,allcontributors[bot],22983812,michelecancilla,platform,2020-04-16T17:37:24Z,https://github.com/prittt/YACCLAB/commit/b6c501728bfad622edd086dbaf2df0cb481a4e35
 62934,6863130,prittt,56051877,YACCLAB,46447321,allcontributors[bot],22983812,michelecancilla,maintenance,2020-04-16T17:37:24Z,https://github.com/prittt/YACCLAB/commit/b6c501728bfad622edd086dbaf2df0cb481a4e35
-62935,6863130,prittt,56051877,YACCLAB,6863130,prittt,6863130,prittt,code,2020-04-17T13:29:57Z,https://github.com/prittt/YACCLAB/pull/16
-62936,6863130,prittt,56051877,YACCLAB,6863130,prittt,6863130,prittt,projectmanagement,2020-04-17T13:29:57Z,https://github.com/prittt/YACCLAB/pull/16
-62937,6863130,prittt,56051877,YACCLAB,6863130,prittt,6863130,prittt,maintenance,2020-04-17T13:29:57Z,https://github.com/prittt/YACCLAB/pull/16
-62938,6863130,prittt,56051877,YACCLAB,6863130,prittt,6863130,prittt,infra,2020-04-17T13:29:57Z,https://github.com/prittt/YACCLAB/pull/16
-62939,6863130,prittt,56051877,YACCLAB,6863130,prittt,6863130,prittt,ideas,2020-04-17T13:29:57Z,https://github.com/prittt/YACCLAB/pull/16
 62940,6863130,prittt,56051877,YACCLAB,6863130,prittt,6863130,prittt,code,2020-04-17T13:29:57Z,https://github.com/prittt/YACCLAB/pull/16
 62941,6863130,prittt,56051877,YACCLAB,6863130,prittt,6863130,prittt,projectmanagement,2020-04-17T13:29:57Z,https://github.com/prittt/YACCLAB/pull/16
 62942,6863130,prittt,56051877,YACCLAB,6863130,prittt,6863130,prittt,maintenance,2020-04-17T13:29:57Z,https://github.com/prittt/YACCLAB/pull/16
@@ -17766,10 +17758,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 73660,1160934,ifiokjr,231960473,gatsby-plugin-next-seo,1160934,ifiokjr,1160934,ifiokjr,code,2020-01-07T00:13:01Z,https://github.com/ifiokjr/gatsby-plugin-next-seo/pull/7
 73661,1160934,ifiokjr,231960473,gatsby-plugin-next-seo,1160934,ifiokjr,1160934,ifiokjr,doc,2020-01-07T00:13:01Z,https://github.com/ifiokjr/gatsby-plugin-next-seo/pull/7
 73662,1160934,ifiokjr,231960473,gatsby-plugin-next-seo,1160934,ifiokjr,52423,harlley,bug,2020-01-07T00:26:13Z,https://github.com/ifiokjr/gatsby-plugin-next-seo/pull/6
-73666,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,7113395,bsene,code,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
-73667,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,7113395,bsene,question,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
-73668,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,7113395,bsene,review,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
-73669,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,7113395,bsene,test,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
 73670,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,14142630,ouphix,content,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
 73671,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,14142630,ouphix,doc,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
 73672,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,14142630,ouphix,eventorganizing,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
@@ -17780,16 +17768,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 73677,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,14142630,ouphix,talk,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
 73678,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,14142630,ouphix,usertesting,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
 73679,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,14142630,ouphix,video,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
-73680,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,14142630,ouphix,video,2020-05-20T11:57:36Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/26
-73681,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,7113395,bsene,code,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
-73682,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,7113395,bsene,question,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
-73683,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,7113395,bsene,review,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
-73684,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,7113395,bsene,test,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
-73685,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,14142630,ouphix,video,2020-05-20T11:57:36Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/26
-73686,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,7113395,bsene,code,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
-73687,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,7113395,bsene,question,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
-73688,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,7113395,bsene,review,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
-73689,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,7113395,bsene,test,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
 73690,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,14142630,ouphix,video,2020-05-20T11:57:36Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/26
 73691,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,7113395,bsene,code,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
 73692,65650378,Trauma-Prevent,255558209,proto-trauma-prevent,12534077,guillaumefe,7113395,bsene,question,2020-05-20T11:59:51Z,https://github.com/Trauma-Prevent/proto-trauma-prevent/pull/25
@@ -21387,7 +21365,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 91620,1156093,Khaledgarbaya,256450963,gatsby-tailwindcss-recipe,1156093,Khaledgarbaya,1156093,khaledgarbaya,doc,2020-04-17T09:05:59Z,https://github.com/Khaledgarbaya/gatsby-tailwindcss-recipe/commit/46f236a2a3395851843b8097d5b8805160cc9a21
 91652,58280920,hackthehack,245037463,hack-zero-v2-backend,33140495,HuangStanley050,24267716,josephgarner,code,2020-04-01T06:18:14Z,https://github.com/hackthehack/hack-zero-v2-backend/pull/21
 91653,58280920,hackthehack,245037463,hack-zero-v2-backend,33140495,HuangStanley050,6560018,jpeyper,code,2020-04-01T06:24:00Z,https://github.com/hackthehack/hack-zero-v2-backend/pull/22
-91654,58280920,hackthehack,245037463,hack-zero-v2-backend,33140495,HuangStanley050,33140495,huangstanley050,code,2020-04-01T06:43:47Z,https://github.com/hackthehack/hack-zero-v2-backend/pull/23
 91655,58280920,hackthehack,245037463,hack-zero-v2-backend,33140495,HuangStanley050,1935231,danieltongaus,code,2020-04-01T06:40:08Z,https://github.com/hackthehack/hack-zero-v2-backend/pull/24
 91656,58280920,hackthehack,245037463,hack-zero-v2-backend,33140495,HuangStanley050,33140495,huangstanley050,code,2020-04-01T06:43:47Z,https://github.com/hackthehack/hack-zero-v2-backend/pull/23
 91688,39977793,FEMessage,283643498,update-popup,9384365,levy9527,27952659,gd4ark,doc,2020-09-30T08:24:55Z,https://github.com/FEMessage/update-popup/pull/26
@@ -23384,7 +23361,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 100069,65751056,Nextjs-ja-translation,266058537,Nextjs-ja-translation-docs,42742053,Shinyaigeek,14102616,ogugu9,translation,2020-07-23T03:44:14Z,https://github.com/Nextjs-ja-translation/Nextjs-ja-translation-docs/pull/102
 100070,65751056,Nextjs-ja-translation,266058537,Nextjs-ja-translation-docs,19779874,yokinist,7007253,mottox2,translation,2020-07-23T07:02:39Z,https://github.com/Nextjs-ja-translation/Nextjs-ja-translation-docs/pull/105
 100071,65751056,Nextjs-ja-translation,266058537,Nextjs-ja-translation-docs,39504660,hiro08gh,12475586,resqnet,translation,2020-07-23T10:50:29Z,https://github.com/Nextjs-ja-translation/Nextjs-ja-translation-docs/pull/107
-100072,65751056,Nextjs-ja-translation,266058537,Nextjs-ja-translation-docs,19779874,yokinist,2215105,ossan-engineer,translation,2020-07-23T13:17:16Z,https://github.com/Nextjs-ja-translation/Nextjs-ja-translation-docs/pull/108
 100073,65751056,Nextjs-ja-translation,266058537,Nextjs-ja-translation-docs,46447321,allcontributors[bot],36080801,kushibikimashu,translation,2020-07-23T11:08:59Z,https://github.com/Nextjs-ja-translation/Nextjs-ja-translation-docs/commit/43e8935998d19b857626189504e59cb67ea5867a
 100074,65751056,Nextjs-ja-translation,266058537,Nextjs-ja-translation-docs,19779874,yokinist,2215105,ossan-engineer,translation,2020-07-23T13:17:16Z,https://github.com/Nextjs-ja-translation/Nextjs-ja-translation-docs/pull/108
 100075,65751056,Nextjs-ja-translation,266058537,Nextjs-ja-translation-docs,39504660,hiro08gh,36080801,kushibikimashu,translation,2020-07-23T13:29:04Z,https://github.com/Nextjs-ja-translation/Nextjs-ja-translation-docs/commit/89f122457120dcfb8da2f973cc38059d24a423bb

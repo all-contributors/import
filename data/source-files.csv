@@ -17,7 +17,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 45050444,redwoodjs,191051391,redwood,tasks/all-contributors/archive/.crwa.all-contributorsrc,0a1eb212d2058d12533229eb9381500e2c23d1f6,2022-04-01T04:50:40Z,a4425e92fc59e963975eaf1837db9a622dbe552e
 16959,ushahidi,6126775,platform,.all-contributorsrc,900d28a221d46dada5f7928367d01596153ed627,2020-12-02T18:23:56Z,2512dbda16f52d2c5fb277f25db4f267cdfe7cf2
 73504361,qdrant,268163609,qdrant,.all-contributorsrc,4b03cf66ab365b82b3a76212d7fb10809b43317d,2023-04-12T15:40:35Z,b92baf1e9c361ebeb3cecd64e768819b63406de4
-4064333,fullstackio,162760365,30-days-of-vue,.all-contributorsrc,dd1479bbb637cb68a4c2c814857ccb147bd554e4,2018-12-12T01:28:16Z,9bbad02867a56f5138d9de0c501c299a524ae742
 21141811,ardatumay,430771212,atumay-personal-portfolio,.all-contributorsrc,1f5bc13b86e86542950029b6c679d2e905552e07,2021-11-22T15:53:46Z,8ff516802d6047883edeb301ea836737506d5b48
 17488457,Pryaxis,1841284,TShock,.all-contributorsrc,80cc7ba93e796afc519d3b1ad66783a191574921,2020-05-21T02:32:31Z,0c5fe2b1d09239acfa1a069ff3d8634d22a5d7b1
 194609,bcoe,48332249,awesome-cross-platform-nodejs,.all-contributorsrc,0aa4fba0cbfec96ecea384f21d3bfc95765ad364,2019-04-18T10:15:16Z,617ccfa32c2e411874833202a241e948e53e6848
@@ -69,7 +68,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 4984562,openml,17939040,openml-python,.all-contributorsrc,51eaff62dfaeea67927375e3f1dd3211244248e1,2020-11-02T16:57:58Z,3e16fe0846d3fe70a989707c6919864a6e24310e
 16416929,prevwong,190254698,craft.js,.all-contributorsrc,f3546cceeb33d8e0087eb524836fce2db93ac7b0,2020-07-21T04:23:21Z,2b9d6b43aa0029626db09a97309054cfcbaa0a4b
 1866496,pgrimaud,116390404,instagram-user-feed,.all-contributorsrc,03762f186804ce5d20cfc0649e5c99b693225e4f,2023-12-31T00:37:58Z,c9a15f7222761f8f28777223657c22c2c3ac3dd7
-70953556,nzaih1999,573303723,advanced-hooks,.all-contributorsrc,0dba45357318a2694cf648d2c1f509e98694d05d,2022-10-11T23:21:47Z,1a6ec8636769a6884e3a5866de75a485a1a79473
 25237201,donaldzou,305026947,WGDashboard,.all-contributorsrc,3b478bcc2d306e5e101ddc5cdf2ce1f549ad7c88,2022-02-05T02:36:46Z,eb8b2ff4f0f8318b8f5d699098f8c1f6c8515f03
 103289708,fvzy,605879321,carbon,.all-contributorsrc,e08fe740fa3877c28e58fea23e3fd0b017efae0a,2023-02-24T05:02:41Z,f9b142a5ee9fd906be0d0711b3b4c54df06dc8d8
 7391111,Boamorte8,571579224,react-erd-react-fundamentals,.all-contributorsrc,1234eb7a30bba4df06f9ed954a0e2f05ca4a9dab,2022-10-29T20:45:28Z,d1caf55ffe525d18c5764efa4c60d8de7082ecc2
@@ -204,7 +202,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 114118865,briltec,554375046,Vue.js_inkline,.all-contributorsrc,dfad1c04a65486778b83ab63546a53bb0b170416,2022-07-24T06:27:34Z,00e072b7ea7f45c83a6abf6b6c2f777cd4a000d7
 78713468,stevebot-project,252153337,steve,.all-contributorsrc,838a8d750d1fa992dbd1426fafdf7f37b069d426,2020-12-19T23:17:12Z,1007ea8c31418db8b3dc7071a3f69fa7a4e93ffd
 22274672,hackstarsj,351773973,best-free-admin-theme-css,stisla-master/.all-contributorsrc,4108710ad388b51b152016101c79cbdb54e2b898,2021-03-28T07:29:56Z,0b4c3c6a3ec12cb9a9d49b6019d2e79a30d64608
-32297579,AndcultureCode,338080981,AndcultureCode.CSharp.Sitefinity.Conductors,.all-contributorsrc,3ce39fc0f8b9bf49f47946cee1ca05e0b0f6b9e1,2021-05-17T12:18:32Z,180e8975e0f06451d809984e3948af198a2f65b9
 13072231,myConsciousness,610732742,atproto.dart,.all-contributorsrc,de07241c41e6a48a6afadd9ea86c53d230416629,2023-09-02T03:19:01Z,24510fec1da66b71820592d877734489084c4f1e
 59115480,kordamp,53218672,jsilhouette,.all-contributorsrc,c6cc59e4bdf0f14e8a1aa77924725ef4bb3b5b7c,2022-02-21T20:22:24Z,18816176ebb2596255d2c02244f3716ef89a9ff1
 1500684,kentcdodds,249001711,concurrent-react,.all-contributorsrc,40b71dd4b623c02d3b98caa1f1f092aa38f9d5af,2019-10-30T23:35:19Z,0b9b7dea71744687eeba86e9b04fdf3b985b9b03
@@ -217,7 +214,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 86306284,parca-dev,159351868,parca,.all-contributorsrc,1e26ad7bbeee2f52f1b81e8a3b4fb0cf912b8c7d,2023-10-30T07:49:16Z,18abef219d8a1c3b161b435862de831fdebc75d4
 8149519,phiilu,299413556,gatsby-plugin-umami,.all-contributorsrc,25d5503503a7bf450ce09ef5863abade3835cdde,2022-07-25T21:27:42Z,1887f6de116d30a2bb6245899d79ef0fa8b7d54d
 13295221,con,275440041,tributors,.all-contributorsrc,66760ff97effa66ff7f95fba85da82b223b232a1,2023-06-07T12:47:41Z,0d3b5748961dfdab4f82482a637e2a816d63b074
-61180760,tiki,285713237,tiki-dx,.all-contributorsrc,bf5e04b8e83242784c7ff4448319c62a44d52c4c,2023-06-28T01:35:47Z,088f21195ca172a5fc00e8c3639874ed52326dfd
 566280,edygar,110177591,react-async-effect,.all-contributorsrc,d01f6388c12da889dca2115aeab5462e84ff0876,2017-11-23T03:05:22Z,1040584f097cd5e6f0e2824f109f02a71f8b254c
 48348500,o15y,265026630,myeiva.com,.all-contributorsrc,def4633d2beeb002c8404109d76713be0249c3fa,2020-05-18T18:30:32Z,194669910963fb71172eccffa3e7844cd1512872
 4438263,fraxken,408221789,ebook_nodejs,.all-contributorsrc,4db725afc449d26d27add845b979910551f60321,2022-11-20T20:12:42Z,033f3d69b58fec3f56d5f85eb4b972ddcf30d8cc
@@ -228,7 +224,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 98266331,TickNet-Hnust,466672220,ticknet-docs,.all-contributorsrc,98e02f60cc304bfbf3d14fd74a7b4ef38e854f99,2022-07-25T03:44:57Z,17fa30a5cf8259d8c63cd4e4e2d7cd2d7545c249
 86153190,D-ENCODER,515446263,KONGKNITEC,.all-contributorsrc,56bdb07900e410e1f011372f993f461ff97c3b55,2023-05-22T03:53:39Z,158806fb947f8559885235042f73a82ea74f14b8
 65933340,seanpm2001,385465012,URLL-Specification,.github/All-ContributorSrc/JSON/1/1-100/V9.all-contributorsrc.json,923c571b4dcedd0ffbc9dcc82db51de77a6fb438,2022-04-26T00:46:08Z,0e8a5d9f158e6f5c70a9806128b809a5b4f41287
-4064333,fullstackio,137802969,awesome-fullstack-tutorials,.all-contributorsrc,5135f0cb4ffd609b5734e80578e9f2493167e11a,2018-11-08T22:08:39Z,156be037c5358206fb8a491eda77baafe1e49013
 49996085,testing-library,182330374,testcafe-testing-library,.all-contributorsrc,18d0485fab0d5e86647b51fd25916303160c405c,2020-11-20T15:07:06Z,016722915dc08ce5a5ee330c7833e291b5889e2d
 67495678,virejdasani,350623387,LuminousNewTab,.all-contributorsrc,d4c83a698e2b58931667e2c79d924d3f06bb68ab,2021-10-18T13:14:42Z,0fee018a84d9a8982f8d86cc0617594721c902a6
 1760904,adorsys,149760588,jwe-codec,.all-contributorsrc,0e046ad0fb665116a9c5a77864db835b0c955e49,2020-11-07T16:47:19Z,08bf533468da0d460f22139ef020bbab5c349cad
@@ -356,8 +351,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 110238829,dodev26,653038670,rkz,.all-contributorsrc,b41a3d9c9d6b1320f1c19a1fa7450158f8dc9277,2023-06-13T09:42:25Z,14509efe3fa74ac7505e52e0ea43d0be0f0fe763
 26180197,bharat-dussa,632945128,open-tools,client/.all-contributorsrc,8a09f3433648d9a259da48f921e21fd5d9d9f8ac,2023-04-26T13:04:06Z,14509efe3fa74ac7505e52e0ea43d0be0f0fe763
 20359402,Freedombase,398772712,meteor-flashnews,.all-contributorsrc,d230d4f4ebcb84cb4e8eda9730eec5a7a913894d,2022-05-03T08:28:40Z,08ed7964f8c4132f8535a2800e309d5201073285
-19725091,kw214,225626042,generator-vango,app/templates/vango-loader/.all-contributorsrc,40b6699acd810fc209ece50b648919fb97408488,2019-12-11T14:37:49Z,14818e45f131309ce9994c13888e63c6047add28
-19725091,kw214,226603727,generator-lerna-generator,app/templates/lerna-quickstart/.all-contributorsrc,d52002e29e1527c4787603c007a4b3feff7c4948,2019-12-08T06:10:31Z,14818e45f131309ce9994c13888e63c6047add28
 108879134,RoyalDevGit,512255148,TakeNote,.all-contributorsrc,152865c03dba3d9317b8b2191a7682e82e69a432,2021-08-20T02:49:11Z,0102ecb6b779df913d21ecdfb8ea6da975ec10f6
 67077693,huntr-co,528175284,takenote-bug-squash,.all-contributorsrc,ac3ea828cf56eb082ce5e089a2fe8e666c1dd666,2022-08-23T21:55:43Z,0102ecb6b779df913d21ecdfb8ea6da975ec10f6
 88749643,Uvacoder,541042071,aaa-notes-md-collect4,gatsby-theme-authoring/.all-contributorsrc,ec8749c64ba5c0c568630df02b6f8803ce2c2027,2021-12-04T01:06:38Z,0a197c37a6b09114e29517848bd36b77b5a0b28b
@@ -415,7 +408,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 42517092,ts-task,145887449,task,.all-contributorsrc,02578ce1b15a0784786959774b325774d1cbb106,2018-08-23T18:16:30Z,24078b7ca3361b0c605fc6743f80e20135f6b55d
 65933340,seanpm2001,474519519,AquariOS,.github/All-ContributorSrc/JSON/1/1-100/V15.all-contributorsrc.json,8bf286ac31814302d11d665046b8682a0543d0ec,2022-04-15T22:42:14Z,1b337c6e8f7d53daa47244f704ab7bd51e0a5d85
 922348,aganglada,234888619,use-head,.all-contributorsrc,a6c98d65f54d5f2ae1db8da44f5555a679700d6a,2020-12-30T10:33:28Z,311ed70d11bd69d6f54ed49f62324d9b223c82a9
-61180760,tiki,548924130,tiki-sdk-ios,.all-contributorsrc,8da437ac2a1847b4a9a3538ab66223f48c8bcf79,2023-04-08T04:04:28Z,2821c80c32032291aaef54a62042467d3b9706d1
 1505101,dkundel,124673683,porgjs,.all-contributorsrc,0749f258a81dcfd08185dac95a2a0852a318fe13,2018-03-11T22:30:34Z,1b1f8eff3a79ed39700e122e5d2a645e264e4bed
 51302284,ShatteredSoftware,263221103,ShatteredCore,.all-contributorsrc,13a5bd2ff37028281eb9fcb16f8418ee5e1508ed,2021-10-16T18:28:33Z,2ff97dfa11c26501c852e07bb0d05e9a3f8f7e1e
 76772354,devpandaz,383482769,pathfinder,.all-contributorsrc,07ffe3b5c13e212eced421820b103ac4ec3ee898,2022-03-11T09:03:28Z,22fdacc7446fa711bcc5bcdd16dabd872e009105
@@ -508,7 +500,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 5353151,DJTB,131674101,react-furi,.all-contributorsrc,f80c88244c0b747107bf28bdb4d48bdd428753e0,2023-09-30T08:57:46Z,0ea469c36f41686ebeeb11b872c67a9a651f3f3f
 7592161,ViacomInc,104899694,data-point,.all-contributorsrc,ac8668ed2b9a81c2df17a40d42c62e71eed4ff3e,2019-05-01T19:20:38Z,19a430005c39df88f3d2864331814f222f37e2d7
 431808,uetchy,38152335,gst,.all-contributorsrc,c01abe8ebb483b00071725536b7d8fac85a84893,2019-10-16T14:43:44Z,2315fc1422ce933518897e640dd5ba814e86f30b
-93707722,JDFED,432035932,drip-form,.all-contributorsrc,ef4b327bf98e076cc88680ca0ac6d005f7acf03e,2023-06-09T06:47:42Z,2d1f679f26cdca52c9a0edb67eab6654f4bcbef1
 71120780,elynous,294623844,mentor,.all-contributorsrc,d486c69dd2465f219d2599eb2d29550de18f5dfd,2020-10-13T09:39:47Z,1d7b8923b80090b7a54c7f94e79751173352f5d4
 8618687,gtkatakura,97772086,remram,.all-contributorsrc,c639f96a6e20bbe21f61dbaf9516f621d2baba05,2017-07-26T21:46:52Z,2d8bf3be3a787b760be0ee735c99df4d9e95bf0d
 19906349,tunglt1810,247251629,viewer-core,.all-contributorsrc,78732033fd492c11e9ce705814a1561c47dbb168,2020-04-23T16:25:29Z,1a0ccec580ff313effb2a8ca5d3221dbe3144425
@@ -519,7 +510,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 63451628,typeofweb,328751115,schema,.all-contributorsrc,9dcd6bfa0e89bcae53b42855b88674772caaffe8,2021-03-23T23:25:01Z,32466f3180fd402727928a0dab771c6bda71e7d1
 40460447,eadortsu,565498313,alc-MMSystem-admin-backend,.all-contributorsrc,99e5a0b50b9641f56e9e94437ac7d84e8c8ffb00,2022-11-13T17:10:56Z,27076e38b67a2844625e05ebbdf2cbe6df7be0f7
 67420604,aida-solat,376777501,Node-JS-Practices,.all-contributorsrc,882e930813a6f3de40b5dd46b4f632e3c1e8dcc3,2021-06-10T17:27:23Z,1f11d20e9a5419dbfc377c53515ef24f1c4519a2
-23438803,zetechnomancer,654224644,rustlings-solutions,.all-contributorsrc,ab61a0d5c7efb8cc4856587f5354fb2f9024a40a,2023-05-17T14:14:44Z,1b9678e0e0091e57717c6b3d9b2bc84646be9123
 54479676,JayantGoel001,282886231,STL,.all-contributorsrc,89af9b451f524c7d4518f720fb63bfed715a7724,2021-07-30T15:02:25Z,1ff7d236b97f0128305eabb198f0d94fbd32bbb9
 3901898,AlexRogalskiy,338949889,github-action-screenshots,.all-contributorsrc,d144562b1edc314ebce5c7525f008d1975c4a22a,2021-02-16T20:59:09Z,2674b32d88c1fa84f691b167a38793cfcb6fb85e
 65933340,seanpm2001,339571041,Degoogle-your-life,.github/All-ContributorSrc/JSON/V36.all-contributorsrc.json,6d4ede9423154f0aba66ce409fb33bdb6dde0c78,2022-04-06T02:35:36Z,2db374115893598aa9fe02755232ba6e71ba3ab0
@@ -568,7 +558,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 72354773,persian-tools,137736003,persian-tools,.all-contributorsrc,f51d4c4bb05587347e56889a4636e271dfe755d7,2022-03-13T08:38:07Z,329e9e5396b5aacf2151563de5868c8b9b670f3e
 4002137,akameco,137655012,symphogear,.all-contributorsrc,50b498783c55f749bd689dbc4c7989a8b22fe485,2018-06-17T12:55:26Z,2307311b999b1d0c86f48b09b51cf02588558ddb
 49996085,testing-library,125863507,react-testing-library,.all-contributorsrc,bca9bf8bca1dfb9655980801838fb851d0ef8763,2024-02-01T19:49:43Z,c3b860642531e1bae1a78936ffaf522323bc1c09
-53627053,blockmatic,193982563,eosio-hooks,.all-contributorsrc,be2d524f95dcfb161e8c7a6bfab75d85499597c4,2019-11-10T18:01:50Z,1f5e9d95b2779146a6c7b91761b0a97ba59488a6
 71697446,isabella232,459659167,bigcommerce,.all-contributorsrc,dc305b1928574169c534153c5f2d723bae1def08,2021-10-06T06:57:15Z,2f8b0fba0235c17ef73f544dc2e354998567fd66
 112583732,actions-marketplace-validations,570415620,ngworker_angular-versions-action,.all-contributorsrc,c5e395b2c3648eed0b0d2717d887da91e8d3cb6d,2021-10-21T20:16:48Z,1f41a22f057123921603bc946f107d2e0e2d8fc2
 11678456,Flo-Slv,502957916,ReactJS-bootcamp,react-hooks/.all-contributorsrc,18d4bced03962aaf7bb75dfb7d8d13a48c265497,2022-06-27T09:02:55Z,1b6733ee47c2ed7b3c3fd998d8aa3bd0790ddaff
@@ -728,7 +717,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 81185534,nx-dotnet,348044538,nx-dotnet,.all-contributorsrc,da066792eff5a3c465c59885f0ba37d73814af10,2023-09-21T04:18:51Z,f2185205055b25272294adbc7affb0bdaf4d6377
 47870548,anitab-org,260313286,anitab-forms-backend,.all-contributorsrc,9e375a9f3a3d08e1cf8b501eeefe1a6f7eb1d8b4,2021-04-03T15:10:03Z,4400ca577799694594de823dbecf8871d4885850
 64972512,devoxa,380800837,renovate-config,.all-contributorsrc,e2b82a811c1943355da00df7144bcd37d949f5c2,2021-06-27T18:02:11Z,3a00526e1d13e2a4a6da2242d595f6b59c26ca46
-88522467,GemunIon,351086362,cross-env,.all-contributorsrc,c08a40f305b1bf8361f055b0563d2f6e12ab0e45,2021-03-24T13:20:34Z,337eb7ca15fd14304982c06b574166a7be6139a4
 12748913,csivitu,312051220,bl0b,.all-contributorsrc,a21af61270f3589b0fc992c57b0bb366d32be824,2020-11-27T09:27:47Z,402bfa3847a9167e494af8ff29d54780fc17f4a4
 70150300,tobias-z,353313839,form-assist,.all-contributorsrc,b4521c9a57368c176946a1722efbb2d3f27d0473,2021-04-01T12:21:51Z,4a9fc76a72dd17d8a493148cff8b65838bb74c60
 16427728,jvanbuel,409105382,rustlings-solutions,.all-contributorsrc,ecb9319d7df4669bcbba9dda233219c1e535e8d4,2021-09-22T07:29:09Z,44d24396b45324e959d84c0c7aaabf346d474cd1
@@ -952,7 +940,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 47504957,cloudspout,258925272,cloudspout-button-panel,.all-contributorsrc,ad7fa20460a44a859899bd26ecde3441dd0f9deb,2021-02-20T17:17:29Z,5bc0bbf58341b4ec47cade2bea8d73d362e129a3
 84259266,LearningTypeScript,494658272,projects,.all-contributorsrc,4f8b65ff2bf5204c88b5ada860b0fe134feee53a,2022-10-20T21:59:55Z,648c90151a1e8c4df991555d257819235eabff04
 924915,cabify,419272289,eslint-config,.all-contributorsrc,8dd25d2b55b2f180e68f0c0a99c14676de1095ef,2023-08-11T10:39:01Z,d8bd4095be75010a921ec7e5f8623a2355ef7afc
-100512943,APECS-Earth-Observation,464095318,Polar-EO-Database,.all-contributorsrc,31e3e28439f6b094231d1419c3c4f0f425a107a1,2022-04-13T06:32:05Z,590fdf7feb0123cb12b66c01d4af491f7e92bafa
 38882631,quackduck,280218915,WarpDrive,.all-contributorsrc,67fa484150fa84645178de3361cfee10fada4be3,2020-09-19T08:21:33Z,5359d257251ab948ffcfa43f8733ff414beb8d61
 15107524,uktrade,290735669,trade-remedies-public,.all-contributorsrc,ed1f8a9ecd0b9f764e25cfb1f71b373691486fac,2020-08-27T09:53:58Z,56610deb64c62615c8d4b177872dc4b3bf5bb5db
 6154722,microsoft,269112925,TinyBlazorAdmin,.all-contributorsrc,63c0e7f7569d30498248677200638253c2e5c994,2022-12-09T20:27:00Z,5130eaca84d5dfe61b21fae3478440732430df3f
@@ -1070,7 +1057,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 35334230,compneuro-da,63754592,rsHRF,.all-contributorsrc,8471f757f52ca65bb47a6cd167ae07fdcce7e99b,2020-02-12T13:03:10Z,1833d4e41f73d541539def867c8e7d520495792f
 2284908,elzup,138532384,peeler,.all-contributorsrc,e3305df30ba10c75e22a80a57c6260ea233359a1,2018-06-26T02:51:47Z,05481f2f0045b163876e14e14555e32a3af07327
 65301915,FurkanEdizkan,531496358,Git-Version-Control-Tutorial,.all-contributorsrc,db3cc92870aa1d7bb860cf90e30cf1011c31f5dd,2022-09-20T11:50:27Z,074e1b04ff396bdf426a1ff61aa402151bef37e5
-69775648,builders-club,186319296,devtoolbox,.all-contributorsrc,01cb0b25c780ba497f8b4ddf4c7aefc7179cd1dc,2020-01-02T19:16:05Z,16eb4438e6a0ca49252f234bd7beee7577ec7d0b
 65933340,seanpm2001,474507509,SNU_2D_ProgrammingTools_IDE_OpenQASM,.all-contributorsrc,8e99bd95b791ea7b547c15d059b9e2ead3394379,2022-03-27T02:05:28Z,042b1e189e169cf70b710f09fd72662f65c686b1
 298055,atareao,45696614,simple-wallpaper-randomizer,.all-contributorsrc,c51516571643dd71cc51754945140b6a141b8102,2019-12-22T12:16:39Z,08213ffe6d0e2288f5f4005e9c61965b8c5ec0c9
 65933340,seanpm2001,289382429,seanpm2001,.github/AllContributorsrc/JSON/V4.all-contributorsrc.json,662a60fac15d2768372ce0a93043ca3e85f776b3,2022-01-03T02:05:12Z,0bf6a3566676c50e58f57c7842325753978851f3
@@ -1126,7 +1112,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 15941583,qamine-test,302375056,gh-checks-test,.all-contributorsrc,1c8a9eefc001a92eb44a51206a582074d7f79f48,2020-01-18T01:16:57Z,185b9e085405ae8b1d9ea3fddd77d269c7fabe6c
 28189000,Vitaminvp,238035188,advanced-react-patterns,.all-contributorsrc,eadeaafff2612e5793915a6599885aa20f005408,2019-09-26T22:00:40Z,17758d3cfc1eecb3f75a233cfbaa7b1c5961f094
 65933340,seanpm2001,382478758,SeansLifeArchive_Images_ModernSmurfsVillage,.github/All-ContributorsSRC/JSON/V1.all-contributorsrc.json,5501d86e1875e013e2b2c5651b5e690f74e87fd5,2021-12-31T05:02:37Z,0a81fe1ddbdc8a97b67c8e30955bc90814a7d1f8
-103138833,placeAtlas,476860603,atlas,.all-contributorsrc,0cba6daaa1aff7134e85ee0fc4aba6c673e6fc7f,2023-07-29T17:07:56Z,67b96586d838947376c6464a924bc175d3e31e54
 43116659,alexherlanda,270494840,db8-events,.all-contributorsrc,228ce8264371a67e3c48287dde68f9655af06b81,2020-07-27T02:16:44Z,030e9ba8877da553553abc605fe9c1ccfff4de59
 8136211,ehmicky,205151884,big-cartesian,.all-contributorsrc,83b034d16a628ee2531d5fab95518946f53897f9,2022-12-04T15:02:26Z,1809e1666a4ab3f5bcde4317ac72d92d2611113a
 19285461,hylerrix,255276237,awesome-deno-cn,.all-contributorsrc,c764906667ab6feacfb179014c58bbe7ae681be0,2020-11-10T02:31:50Z,1846fdd238e0290295fef540b08e4e64d8291a3d
@@ -1178,7 +1163,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 9074112,nat236919,239294007,covid19-api,.all-contributorsrc,bd46b1015fc726f8f58c749db255ac11886938e7,2021-07-05T07:36:19Z,08f73edccc8559f54493a4b08fcd341e30b18a76
 95864159,TheIoLang,433053880,io,.all-contributorsrc,e0b4edb197ef46cb462934ad352110265edb7199,2021-12-20T19:57:53Z,1752b74ecf96c9b33c224cd95142abd435ed9c12
 7477825,yolopunk,95624701,alipay-sdk-node,.all-contributorsrc,e97b761d373ad9661fa1bbb15325311bb4aa7d1b,2020-01-02T08:35:35Z,003ca6a7d2c24f14e70ede0aa6255d776fcd370c
-5501268,ryota-murakami,125725943,redux-middleware-less-architecture,.all-contributorsrc,31ec0ce3d5e918c841b093816b72df8699a87c1d,2018-04-02T07:17:51Z,158f56bae3c8d926378e7385868045cbfd10a69b
 116655770,hackariens,306921587,react,.all-contributorsrc,a30d1c7d253677d7e6f5e5bf4f270f3f7dc60d59,2023-01-19T11:15:59Z,0c94ac8d972ec953d76338c53a8d6788f1c45a89
 49641338,preons,329439391,preons-laravel-mix,.all-contributorsrc,9cfb72c1347ae0680d9e4e6c4ff18a9397f2bf90,2021-01-13T22:24:50Z,06bee1d173281960d4d4666f196258755dfd9bc4
 65933340,seanpm2001,388659985,Slick-LM,.github/All-Contributorsrc/JSON/1/1-100/V6.all-contributorsrc.json,bda73c0a9b9f6b9ee8196321c566f3ebbc434315,2022-04-28T02:24:00Z,14973711c1fdd52ca1055b6b0d8630a5a99dfad1
@@ -1288,7 +1272,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 114375783,thach0106,650890078,angular-ngrx-material-starter,.all-contributorsrc,f212e0a527a8543d9c10ffdd04926d31f2ce476d,2023-06-08T03:15:05Z,085c8fa705c576c4cb8b6feb965879a53fdc8b06
 66276446,jeanmbt,366014085,react_fudamentals,.all-contributorsrc,4c67c2df4c6099f770bee2d2f58bbfc07245f8d5,2021-05-10T12:46:57Z,8ed2036dd473e1afc54af5d3fef86389c76b03d3
 17459422,kevin-kabore,348164602,epic-react,react-fundamentals/.all-contributorsrc,6b593f03607bfeeb0cdd05522c1e3db792e1ff2b,2021-03-16T00:55:02Z,8ed2036dd473e1afc54af5d3fef86389c76b03d3
-49292621,patternina,352086706,epic-react,react-fundamentals/.all-contributorsrc,fcd16d950b0e15233bbc3dd5f576b0573d31c8b1,2021-03-27T17:25:53Z,8ed2036dd473e1afc54af5d3fef86389c76b03d3
 1299052,idmo,425961642,next-wordpress-starter-colby,.all-contributorsrc,96f2fb2c08e43319c3dafa9fe2521e9c06ba257c,2021-11-08T19:08:02Z,321d32100ce03120082d0b4a1b85ec62858ae2fd
 54554557,2lambda123,658462464,Transform-to-Open-Science,.all-contributorsrc,692c780a30836e1e6d7fa57fcacb6eef8aa49f12,2023-03-20T18:44:56Z,2563d21900d5badfb7a07d44685bbdb903e7396a
 65933340,seanpm2001,475780467,Phoneticut,.github/All-ContributorSrc/JSON/1/1-100/V18.all-contributorsrc.json,dd505b258f9feb6da5428cf664a197942b404ef3,2022-04-11T03:12:54Z,04c8261e944fe18097d82010abe0d87cdbf1042c
@@ -1328,7 +1311,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 10093992,kokororin,67383053,pixiv.moe,.all-contributorsrc,80d26deef6588709e7bacba753f88cc400addde7,2021-03-16T04:59:33Z,0e679052e2a4b99a734b7f996f7eab10ab4af795
 598945,firegento,12053303,firegento-magesetup,.all-contributorsrc,5d5a28dbeb2d692ae303087ee5ba88f31e0a7e06,2020-06-28T11:57:17Z,1089e530f53473075af1665384cf8bc33edcfa53
 10697674,WetHat,96871869,OnenoteTaggingKit,.all-contributorsrc,d79cfebb268b745be8c3eecd99b7f9e739fee800,2020-11-01T07:46:49Z,0c3453d239d66c4ba62ab8555fe8b14056ca13ce
-32297579,AndcultureCode,310622641,AndcultureCode.CSharp.Data.PostgreSQL,.all-contributorsrc,cff0c1c4218318be29ddc61a73c736b4bfa9f6ee,2021-05-17T12:23:50Z,06bd1fbbbad29fbae44186a566862432cf2c25dc
 651077,mtimkovich,368424252,slippi-db,.all-contributorsrc,efad771ec3c14a2d3c0c884585b1c4efd49763b6,2021-05-20T04:17:24Z,09d82d223534bcd31b605f7ab9a8534838802dfd
 10043882,codsen,331415235,codsen,packages/stristri/.all-contributorsrc,4f9af82fdaf23cd815dc854a815363f529350089,2022-01-22T20:45:29Z,05c15f47a970de56568663abd62834c097e12fe9
 68212401,withfig,299482335,autocomplete,.all-contributorsrc,4684bd9c483d23888b4b7670c380e11a4ad3941f,2023-09-28T23:11:05Z,383888779e59fb6a71a232dbde2ec9516f5551a4
@@ -1344,7 +1326,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 116539523,neordinary,617938823,mz-lang,.all-contributorsrc,5ca4572e16b46af683d03aff87e12b48eec0e87a,2023-04-27T12:44:58Z,0f77905f2864af13aa26d93470feb93ef820ac02
 12614072,vtex-apps,342026922,login,.all-contributorsrc,8c8691d1040f4b4b8ea7002d95b00419283fb224,2021-02-24T20:59:04Z,0b663d96c3d8de18b3a43b2eccff24f842940e6d
 1505101,dkundel,136487246,emoji-rating,.all-contributorsrc,23168d6eb0929c17f38abc66122a9acc7cfba9a6,2019-04-21T20:37:00Z,13d6d92ec72ee089026c6be466af016312a90abe
-28938222,pyOpenSci,607914961,update-web-metadata,.all-contributorsrc,f69389f6a4553890a4ef15be711fc801888ffb9b,2023-12-20T19:59:38Z,4f93d5305844f487dbef36d287f55dca1618570f
 47088442,code-for-chapel-hill,248320946,NC-COVID-Support,.all-contributorsrc,b8be4988dd430636f481eb31421846e755a7652d,2020-07-10T19:38:53Z,10b634b40e244a682829e1d9ad2de5bb017d6254
 4002137,akameco,137660813,sana-voice,.all-contributorsrc,d2b6a24632f8774b5ec99d52db6690c4ca59fbdb,2018-06-17T14:24:15Z,169d4e2b262c7911297361e8feb6de52352fe30b
 11258286,darshkpatel,314966802,MVTouchbar,.all-contributorsrc,07acdf7fe60ecf16da38938d0faab796033394fc,2020-12-04T09:34:55Z,17c2fe4c9468ef6a299e5fcafede3455550bde75
@@ -1353,7 +1334,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 16735002,rjdmacedo,402769118,federated-nexus-prisma-subgraph-template,.all-contributorsrc,0fd3ae262e1a1781c861655962a450d76d1b04b7,2021-09-04T21:33:36Z,077c8f745c6c2014534580d9437d5000263d68f7
 3108160,Raathigesh,183912457,fabulous,.all-contributorsrc,a014bd356b9c3a78e98cc3ccb4d7f2de4f779f40,2019-09-25T03:37:43Z,0d69fc16dca9bfc9373e6abeffc514cbac16440e
 4746479,paoloboni,214862726,binance-scala-client,.all-contributorsrc,352ee5f740488211e7d93ad3ce3a067045fb1dd3,2021-08-25T08:10:21Z,0cd757bd183f8654ae9bfaffa84ff1eb8100ded3
-32297579,AndcultureCode,271578338,AndcultureCode.DotnetReact.Boilerplate,.all-contributorsrc,fadd1dfb3616f9f1bd85fe4a03d3b2e41a8ce453,2021-05-18T17:40:43Z,001cfaf9d5947840f3205917a27413ba9bbc14c7
 3901898,AlexRogalskiy,341363749,github-action-wotd,.all-contributorsrc,ed7ef22b48ae4bec68d05119650911d2580478e6,2021-02-22T23:10:07Z,025c36bda9b83e5ba568c434959e22ba77824e7b
 21288464,asynkron,77786107,protoactor-dotnet,.all-contributorsrc,dd29237a137eb5e01c2ba59380431f2d508e407c,2022-02-21T11:49:21Z,0d150edcd606cc4deeebdbbf6f14f887687c49e2
 1020430,credfeto,581209475,credfeto-extensions-linq,.all-contributorsrc,04a777f14e1c31853a099d64e83429b2c2b6bf2e,2023-05-16T23:41:10Z,00b7f0eb0a83cb77f0ba62b7fa0cb5f7d183a2f9
@@ -1459,7 +1439,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 21335782,pagesource,129710087,xt-techradar,.all-contributorsrc,5cd8e04f41f1b7e03e5631b47c0f18b182372794,2018-04-24T04:03:20Z,288e826740aa4d10c3354daa9148808b1a6ef290
 6257436,taskcluster,161867312,taskcluster,.all-contributorsrc,abd1cce21e75ea8919601ea59ace02ae69953563,2023-03-02T14:40:22Z,225b6a4481b2687b58a98addfb44d804df00f514
 173663,NoriSte,214450544,nprr,.all-contributorsrc,76b73a0f2e444cd4cce2804e6bdf3756200bc530,2019-10-14T10:19:13Z,1d98bd49fa2f8b201f54a1713a60309ee65c5066
-61180760,tiki,545642634,tiki-sdk-flutter,.all-contributorsrc,b58523aaa460fc15852287d55445fa539ec7aeb6,2023-04-23T23:14:05Z,32c7d1b865332a48358a2ffc1294e828938e3314
 77975145,es-worker,332765303,esworker,.all-contributorsrc,ad42a4e43b47b2ff7383fc459bf3ff9e0d10cea6,2021-01-27T13:59:52Z,25b6cc6add3122b3d03f94bc49b8a12667b2acc5
 39977793,FEMessage,278293779,v-gantt,.all-contributorsrc,180bbd30241de9cb713f146ca60eac4f18bcf423,2020-09-30T07:42:00Z,1ad5c38412b55fd4bba521a1115a64c8bc51aef2
 85851937,Discord4Spring,376503918,Discord4Spring,.all-contributorsrc,339c234a467a8ed7cc42c2e36d56fa6acca302d9,2021-06-20T22:48:16Z,321390e087f55f1bde018db7441bc6dc2bc29edc
@@ -1469,7 +1448,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 87227914,BentBrains,474865841,TypesafeAPI,.all-contributorsrc,a61520934a0203af12e260eb4df4f91668d878f2,2022-03-26T00:37:08Z,29799a784a6d4ddae921d33f8144a94cce9087a8
 29953269,Qeepsake,339188049,react-native-subset-navigator,.all-contributorsrc,1d647fea9fc3a439a4834508ebf975c0693cd5f6,2021-02-15T20:30:29Z,2404d7517b760c0cfa18ded52336689eb193802e
 81868344,viracall,417978213,nocodb,.all-contributorsrc,e675e4b8b42883c27794d70a51ef77764789baf8,2021-10-16T06:55:11Z,22e6ef6fe53c8d84ce2a02558854467bcd8678c1
-22775536,Norgate-AV-Solutions-Ltd,483402305,markdown-playground,.all-contributorsrc,65173414dc0a6d540f512d19ebb6c38d42be54d1,2022-04-19T20:37:54Z,1a643ba18c740b83e3e314fd74c1ef206fa05a6a
 23279926,nateshmbhat,348946395,tap-rpc,.all-contributorsrc,40ce6ddbe61e7389c569ac78ab533cb0063afd8f,2021-05-08T07:18:17Z,311bc59f036da12ddc1afc9a0d15600c20138401
 70395832,biosimulators,371722755,Biosimulators_pyNeuroML,.all-contributorsrc,ff24ccbc471fab36809715fa4265b4f3d0e66dd5,2021-10-16T21:59:28Z,2e32116c4d732bf4dabf01fb901bee2ef595e314
 13876624,MichaelHettmer,240121795,docker-gatsby,.all-contributorsrc,5c16f8ddd92c8131d8d81de256582740e3d2c606,2020-02-12T21:45:16Z,2c0a97f17389a900b8ab2fda5dd64188ae3f24e8
@@ -1522,9 +1500,7 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 17860556,GlitchMasta47,166710586,MiniMe,.all-contributorsrc,aafe04abe89a3c49a7c3407eec2799884e1247b4,2018-12-15T00:01:01Z,2f9d78626691fe59fc1ddc7e672af663ba038447
 21685097,oxarbitrage,402797216,test-all-contributors-bot,.all-contributorsrc,f67e4796891f17241949c3e3bb5aa89ad808c8cf,2021-09-04T20:44:08Z,2b92364689e66588f5288501c207d538dbf2fbc4
 170244,Denvar,339465575,jackwall.co.uk,.all-contributorsrc,59a4d87ef14dfb189f09f2d84b81e0ebcfe1493f,2021-02-16T16:48:44Z,20edbcc65fc1ef1735027297cea1f6371ff93896
-45982888,Wabi-Studios,642439945,Cosmo,.all-contributorsrc,301999d1a408e33f3aa16fb0063edee7d0945f98,2023-05-18T15:10:35Z,1fc48a5a8583cd6ab8f21c71c7df549869585971
 97938747,react-easier,449207879,spreado,.all-contributorsrc,1973a1821973c12e8529959d705c9862a45ec74f,2022-07-01T06:49:51Z,2e2b52bc1e142dd14162e610b45ed4db2f07cb4f
-65213008,TokenScript,235492952,TokenScript-Examples,.all-contributorsrc,13c6ba8c1e09e69a0e1cb0773574749f0139a756,2020-06-28T01:46:11Z,3071417f286c32ec8917f43ab8f136fc5e36d149
 39191,paulirish,106063708,commitlintbot,.all-contributorsrc,9efe361523953cb95e6839ab1c0b6c2d28b472a9,2017-10-07T01:38:19Z,1e87590b7617256bbd02ddc81924576c284f5b1d
 8754356,KristjanTammekivi,606476218,Geoguess,.all-contributorsrc,235399c67c97bbc491e6c25a9919d041074e1698,2023-10-02T15:38:27Z,5ec0d986399f6651a3dc38ba57377f49340abc3d
 3899761,tomastauer,618056044,Geoguess2,.all-contributorsrc,235399c67c97bbc491e6c25a9919d041074e1698,2023-01-28T14:31:41Z,2c946961e00496ca92512152bfc395335c4fe066
@@ -1584,7 +1560,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 15168,glejeune,886087,node-graphviz,.all-contributorsrc,1783207bffd3853a71dcdc462eaef261b913f138,2019-04-03T14:25:25Z,41576b49a0a161f6bb1ecce84c5a60894447deb7
 65933340,seanpm2001,289382429,seanpm2001,.github/AllContributorsrc/JSON/V34.all-contributorsrc.json,d9df1dc374296c765c674f6400b687e5f2862681,2023-01-21T23:27:35Z,4b20a8c707193c9649fa688acdeb0fda752942e2
 65933340,seanpm2001,289382429,seanpm2001,.github/AllContributorsrc/JSON/V15.all-contributorsrc.json,6c4f1e260cbdd9dba2ab19c410a6492a9f6f78df,2022-01-03T02:09:49Z,3c94835ea5442ca4e877241c5aae4c40a935e456
-1581674,kayteh,368555516,worker-toolbox,.all-contributorsrc,348b472a8b0da97057bfc530df92cc9aaa829f93,2021-05-31T19:20:18Z,36503522949ef91de82a57e35278827591194f6c
 65933340,seanpm2001,270846188,Engineer_Superdesk,.github/All-ContributorSrc/JSON/1/1-100/V9.all-contributorsrc.json,7fae730b880056e6efe1cf779f79323a5ff13418,2022-04-07T01:44:24Z,39970ce404df48a96d285e98951e42bf305f49e5
 65933340,seanpm2001,462573029,AZWS_Encryption,.github/All-ContributorSrc/JSON/1/1-100/V26.all-contributorsrc.json,8f9418d569d882571d86afbfe53be9f3ee8ebcdb,2022-04-09T01:13:22Z,40f274628f7a752984241a9e2950cc81cf4fedd4
 34791673,wangguangyou,237871346,vue-horizontal-timeline-component,.all-contributorsrc,8323d493602c248aa6309cf5beb5ad3076d20052,2020-02-03T02:48:27Z,481674fb2071bf2a2c83883677379a11490d523b
@@ -1714,7 +1689,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 34253653,aplbrain,124595600,colocar,breadcrumbs/.all-contributorsrc,5fabaaa60efd7c8e099c36017e94d4d921cab2d3,2018-06-07T17:50:41Z,3fda3d2db0e561be331fa62f426a4a4c5ab70a84
 118360418,bisdevzzs,566841257,PowerPlatform-ALM-With-GitHub-Template,.all-contributorsrc,59be166d8eb0bd88507750e7bc5129593d95497b,2022-11-16T14:34:17Z,42a76047cf7f9da4acb51d96cd3f880ca74b4088
 104639309,clickvisual,442716595,clickvisual,.all-contributorsrc,b23722b4542e574ed39695402f46bd36bb3f4e80,2023-02-22T03:47:49Z,5e210fa936170a3501b16af4f158dd7a5d10dccf
-5501268,ryota-murakami,122924828,redux-vanilla,.all-contributorsrc,341322008398b364dd863473229751d0408353c3,2018-03-31T23:58:22Z,56b91af516342f51f31928874e2975ae1cabc79e
 12107969,jwu910,120538435,check-it-out,.all-contributorsrc,aa9aecda7e0821f6e63e3e84550b39731ec9524e,2023-12-07T21:05:15Z,9b830502cafb7036013dc226ef232480aac73029
 64972512,devoxa,273036595,prisma-relay-cursor-connection,.all-contributorsrc,9ca7411d0c0e4467d3f382a275d325b1b5463bbc,2023-11-20T16:54:14Z,331cfaac205dc48e57c4c5ef84a2058a74000af3
 12614072,vtex-apps,132036739,product-details,.all-contributorsrc,e87b67b2167ec4ed60f37807cdd617f362a6d862,2020-03-11T18:14:43Z,5f54b215288a11d1c67d9a24b3575ed16abf535c
@@ -1756,7 +1730,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 12736734,igeligel,295507550,react-in-out-textarea,.all-contributorsrc,824de5f698eda0a30e2a0ce0f2ce268e5584a62b,2021-10-03T19:43:29Z,54a542cc16c42a9024fe4056be54a7237666baaa
 12280365,solarwinds,375381131,pull-request,.all-contributorsrc,8c53cf0c09d9ee4dd5f0e90b70e705f81a37eadb,2021-02-17T21:07:03Z,5f7200cf0288f80c7df6ab6e3c26f509a65830b9
 69191779,quarkiverse,474085064,quarkus-quinoa,.all-contributorsrc,c4f4ed196829b54bf2e6bf755b4b6dab1b783039,2024-01-20T12:53:39Z,236c1187d063b43717fda1267b05db7cd7121da7
-31018683,devedmonton,303483047,devedmonton.com,.all-contributorsrc,96be325f0cfa799157ee270896a91271694933e2,2024-01-13T01:36:59Z,b46876aee433f69f92bdd01a3e5d85a91da51e38
 48323961,JustWhit3,417898328,osmanip,.all-contributorsrc,ed40d25c43562086054ca15c097e191a839f444f,2023-03-08T08:04:13Z,4e9158f98baa233bbf2fab0771b33cd5f3cee137
 39992,gr2m,435786293,github-project,.all-contributorsrc,5ac4a5ee2d99fe45853051c6842a554eb280c323,2023-10-30T19:28:53Z,6fe59f9a050b3ed2fc82a52fe97bf0d3299ad1f5
 7845921,manjula-dube,144827926,react-advanced-patterns,.all-contributorsrc,288d59e0fce6b2260115608e53eae12709bad5ab,2018-10-31T10:56:38Z,55851ddfb724afe4fa5ca90e857a7520e9cf50e0
@@ -1853,7 +1826,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 71794630,wreedb,522846854,wbr-linux,config/zsh/plugins/typewritten/.all-contributorsrc,e39e3d051a2a9b2368ba814117ba0027c9a3b325,2022-08-09T07:39:52Z,c1e72807eee919c6bc3f43f0d8abc3b3e31c9fb0
 40045101,scammi,472121360,epic-react-advance-hooks,.all-contributorsrc,f8c3eaffd998b7c9e567999371494800884211e6,2022-03-14T20:48:05Z,ef25e4d9f3568de4fc1bf98ee046409668d16212
 630230,Zenika,99355097,alpine-chrome,.all-contributorsrc,8c9e5217db6ea718a76d4824c96cc97d70c676b6,2020-12-05T12:08:20Z,5e996b949c6b9ee9164cd18edf290eb99c400ae8
-97411194,fluttertools,172011048,fvm,.all-contributorsrc,cbc7b96e349c9cb115fcbfdd88b4da54948d2680,2023-07-17T01:29:43Z,e0cf84be79dba3243fe847efa7ce9e50b3023ba3
 48462548,darukjs,175118348,daruk,.all-contributorsrc,35260748221af5fa4c0bdf7e2eb7b2eb795c5c67,2022-07-14T09:56:27Z,b1261b50fbd8669fb85c05c4bd5d8e65fe09f1e5
 52716203,yezz123,399171157,authx,.all-contributorsrc,cfd11f7c10deba29d8a21cad83210e589d9bd7c2,2023-01-21T12:06:16Z,a26e12f1e71ed26e7bcef298e7a7436da29af699
 103526715,warp-tech,455878073,warpgate,.all-contributorsrc,1ed386cd57d3cc6eb8d5cac751bf1850bd56a3a3,2022-11-02T18:36:50Z,4d0197e3f6fbc6c69adcbc80d825d50c4a4b3653
@@ -1990,14 +1962,12 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 52492082,comunidad-tecnologica,196218316,Asturias,.all-contributorsrc,f544d9242e20a028b1b87e9403271bb3432159a5,2020-07-07T18:02:24Z,2d7cd34f8b1eb33cc3cf64eb79b5312e86136593
 76649234,Bonfida,636547862,sns-manager,.all-contributorsrc,ef161ff3c49b44e7b1be18432d35d0dc94225607,2023-06-26T02:15:47Z,2c4c085e61b2187a48463b23f30604f4b231c9cf
 22866285,WormieCorp,297473828,CCVARN,.all-contributorsrc,7ff684a0db81709d3c55974a04c48d2cb135e192,2020-10-04T10:46:43Z,1a0849d7b08d8d43c3e06e7b9a09b48aabffc6a6
-32297579,AndcultureCode,271546075,AndcultureCode.CSharp.Cli,.all-contributorsrc,9a183789b41c495beb42252b50c94b03d5681dfb,2021-04-12T12:09:58Z,1cd0a2ab9fd0e25dc27359afbfc4a465b6605a39
 122532909,rubberduck-ai,593550728,rubberduck-vscode,.all-contributorsrc,2ad245b6cc0f54ffab6019607abda470a6c79b69,2024-02-04T14:56:40Z,590bf72809596a62d39d8d44a4e2ab018e737686
 10043882,codsen,331415235,codsen,packages/easy-replace/.all-contributorsrc,4f9af82fdaf23cd815dc854a815363f529350089,2022-01-22T20:45:29Z,22dfbfca1bbcb8be49815a292d84e94a70005ff5
 8136211,ehmicky,473356570,wild-wild-path,.all-contributorsrc,1584b5fac4bb0a17e92f0146855efa5da46166aa,2022-12-04T15:03:49Z,22504491ed464d308910e6df5e48f68bb4ee474b
 64477810,tcarac,308598212,flag-poles,.all-contributorsrc,1d4186856be6e227b3a662a4bdc94a4a50b48e17,2020-10-31T11:30:12Z,33249c5df0eb1c98ba067d3770356452f89a83a8
 78703162,react-querybuilder,61404796,react-querybuilder,.all-contributorsrc,5b3958e485e3c2601a77b0c6e129fbfeb7d3bc71,2024-01-24T20:08:57Z,443aa30e2e8b616f93b8ed62b208573c155645db
 59452778,sanidhya711,333331367,text-on-gif,.all-contributorsrc,0143d5b33c855cfcdc1a584b14fd8dcd565fc5db,2022-03-19T19:06:00Z,1bf5076d6f09460767457f7ba76cd4ff9ac85ef8
-79877152,dialetus,145943191,dialetus-service,.all-contributorsrc,87917aa50adf00ddf44152d7514e7cd379cf010c,2019-03-20T19:36:43Z,1da8fecfcfb178dacb42fd2cdc0002972df13c93
 55796944,avinashkranjan,302862587,Friday,.all-contributorsrc,52dcc2afa0cd797f4faf0383529c4483861bf379,2021-03-14T21:13:52Z,3141fe9ccb0373271fcd116d5c6b710b678128df
 76407473,LunchDevCommunity,323468547,community-calendar,.all-contributorsrc,1c8383951c273a8dd1baf459c16ad66820d737d5,2021-09-10T15:19:37Z,2343285348aa6994ccb3059bafafb66fcc7d4e74
 91034225,soton-dsoc,408265710,soton-dsoc-old-web,.all-contributorsrc,c775f403d31d1582aef21fe6ecd866479d920856,2021-09-28T22:08:50Z,2d249257217afa08c000744d27a3ea128f93aebb
@@ -2076,7 +2046,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 100419123,PassionFriend,479070726,Best-Web-Development-Resources,.all-contributorsrc,53a82d97bbc739ddd23173252af3409b9da0111a,2021-10-30T16:05:36Z,2a1a574e614483279afb61988802608c4ad97484
 70188095,WeBankBlockchain,577654904,WeIdentity-Blockchain,.all-contributorsrc,f81f0497053c39a6bdec7eae8620f733c4d6916a,2022-12-15T07:15:13Z,1db0cf8c15965954dfd36395b2f17542c846248c
 70188095,WeBankBlockchain,577654494,WeIdentity-Kit,.all-contributorsrc,52568c6c53b176d6d1ff66a95fbd38d1484f96b2,2022-12-15T11:53:34Z,1db0cf8c15965954dfd36395b2f17542c846248c
-13204332,youngjuning,395961007,vscode-api-cn,.all-contributorsrc,8374d258e19b76669caa214a6aecd450cbac6c7a,2023-03-04T05:56:21Z,37492bb9533007acc06217ffcfedc124dfff78cb
 34394719,mikr13,379193290,javascript-explorer,.all-contributorsrc,3db5ceb5b0d92ba2c3d5b9a501da6d4dcadcec10,2021-07-27T18:09:56Z,3cdf1301df0098f743a8a6ae981d175bff9dc7ad
 112583732,actions-marketplace-validations,568590040,scala-steward-org_scala-steward-action,.all-contributorsrc,3c28ce9659a1ecbc87e5de7e9e202a0849feb541,2022-09-09T12:42:54Z,45c1de0c238c01da164467f398055399deffbf94
 57910670,physiopy,248637849,physutils,.all-contributorsrc,ab4f1e5b54f1e3775ea2d5eb75e1baa6a859bacf,2020-03-21T20:45:47Z,4abc918db654f9cb1013df2f489f77bb9fa648c5
@@ -2127,7 +2096,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 73993166,opendevtools,45057481,clearingnummer,.all-contributorsrc,0626e4c48b2bde49c3235e0afea584ac0eeae8a5,2023-09-13T06:49:26Z,a1f8cb8989d22ac0839b6979ea0a82209ee0a573
 78288488,metrowallet,362970353,metro-wallet-android,.all-contributorsrc,275f496162d45b1c8458d04d1aa3884977981fe5,2021-04-30T01:26:04Z,4b6ee32e018ec8121bfde9f155ba72661ec56b6e
 10043882,codsen,331415235,codsen,packages/detect-templating-language/.all-contributorsrc,4f9af82fdaf23cd815dc854a815363f529350089,2022-01-22T20:45:29Z,43fecb18c545b282ede0602e3491251b270a8150
-450495,ajtorres9,246391196,forge,.all-contributorsrc,ae3fb3ebf54835e1c35a0e54247d8fb4ad3606f0,2020-03-10T19:35:31Z,3af71768d52c724af02e02f1f4d4f0a2c7787978
 5697227,ayush987goyal,219274607,js-testing,testing-node-apps/.all-contributorsrc,d1c872e35f6e0f76facfa8f7a5e51533abdc8560,2019-12-04T16:51:38Z,4418695c8048e4b629a4b1d28d94c8769b5cfd26
 48357542,openclimatefix,197233143,pvoutput,.all-contributorsrc,2a68deb901c386a5c96bb4029def614dd080f1b9,2022-12-07T10:48:19Z,4b1c3120b4220f400fb13053512f775e291eb810
 1500684,kentcdodds,63635802,webpack-config-utils,.all-contributorsrc,0d15eee71882de458ed0d0ab5280e42b66e96087,2020-07-17T18:17:44Z,3cdbdad75170a004d45f35f6e485a28a18335866
@@ -2170,7 +2138,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 51153443,dscnitrourkela,552333690,project-raisin,.all-contributorsrc,3e4218a8dd4a85e71edfbc845b777e5543308870,2023-09-27T12:40:18Z,89f061537a3385380b23e4f3d1b0498edb3347ff
 25516557,nartc,404191094,notion-stuff,.all-contributorsrc,4edea81349b9dfc5a92a3f5207f194153613cf2a,2022-04-01T04:44:02Z,3750cb39c4628eaff5e383a7ffdb3afc5755cdc9
 102278842,deepin-community,552796087,python-pyproj,.all-contributorsrc,eabc0e27e6fc5e392f3bf837e68716e426debb04,2023-11-13T06:29:26Z,3736d819467fcf47934efa2ba19913e662de2304
-22775536,Norgate-AV-Solutions-Ltd,529221552,genlinx,.all-contributorsrc,8e2e06d5c240585dfc9f21fcf6b809f99e8fcc97,2022-09-05T21:59:30Z,3f9d8d11008864191395a8ace61cd7b03e57a34c
 14297860,augustbleeds,618601320,quaireaux,.all-contributorsrc,249871e0c4bd05adc5659e474f16a3fbe3fa7349,2023-03-24T20:44:53Z,361ae5fad99aee565181d413ab03b106a5558d1f
 97538113,next-page-tester,293352915,next-page-tester,.all-contributorsrc,e582377b5cad8a0b87fdc9d143ca5590333d9d2e,2021-10-26T07:02:24Z,4172939308fed8ac028e134c996abd9784713806
 54663702,atharvjairath,362525262,Resources-for-python,.all-contributorsrc,d5737222e7d225cda86a89a4004b9748249a5f2d,2021-05-03T15:47:33Z,498d9c5217f4bf54e2bfbe68d54c1d5513b56728
@@ -2196,7 +2163,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 678638,paralect,135574670,email-service,.all-contributorsrc,476b6c78e0db826fc25d885695b6a091199d6e7c,2018-06-08T07:59:17Z,56ebefdcdcb3ecad4798f429bbd486e14afcb0e1
 22987951,pawk3k,393917768,configs,react-performance/.all-contributorsrc,70f64e78ba54be467bb8766e4f2a45a7253f60d6,2021-08-14T11:46:24Z,5665f942ecb53579986b81447a7937c92c7e2ca7
 27290320,artalar,335070152,stylerun,.all-contributorsrc,2176c8dd608c37ca93046b4e524dba61363b0d93,2021-02-09T06:55:54Z,5b2d85f877694a815b143894d5eb730a00a1df58
-38152917,magical-liebe,229229481,pyzaim,.all-contributorsrc,37522d20f954176084e78d8df20c52e49540ec2c,2022-09-07T03:09:33Z,5998873361f32c95837109eaaaea5b270e9579af
 39977793,FEMessage,199406552,log-viewer,.all-contributorsrc,7f023f5f134960efa0b992192c9431000cb088dd,2019-09-20T06:32:00Z,62678dcb95737530919a41b9f4b795e879f51eae
 30846211,dh-tech,562931672,undate-python,.all-contributorsrc,f5550ba9bcf4f77b332c8d3f690bef63a59fb376,2023-03-03T20:58:42Z,5164f9ea7b93b95e82eb87e597f0c4f23b82e6bf
 62017953,ufersa,245287788,plataforma-sabia,.all-contributorsrc,1c56ab1c24c572557bb851e9f50fc58f4272bf86,2020-09-12T02:00:53Z,5b776211bc333ed8b653ce3ebb9142515524345d
@@ -2469,11 +2435,9 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 10600157,okandavut,266727580,reposlib,.all-contributorsrc,482800d9c73b46afbc25693a79946e17a5686639,2020-09-23T09:27:21Z,2ecd22104a6ecf0f8a7bc25dbd69f6701de267bf
 91791985,rse-asia,415191235,RSE_Asia,.all-contributorsrc,d9c3d74441e0bbe50b416babdb9701f26126a2f9,2023-05-22T23:01:11Z,2f96a94887688b43437c873bdc45951d10a3db0d
 34389409,harrytran103,181111134,vietnamese,.all-contributorsrc,db273481c06417a5f7ea49dabc4f3bc9d14c1194,2019-04-21T17:32:37Z,2e95d20df40b662e98a7ce09eccfa8048758c551
-5608948,unhappychoice,49353429,circleci-cli,.all-contributorsrc,5c47b2d8970b93769b8f21a0baedc9b8fe9fef1f,2020-08-27T06:17:23Z,265d201f0dd42c507dbf17fee35e91363deca5fb
 4754339,wilsson,170594731,papyrum,.all-contributorsrc,666233bd9e3e7a74bbbf947560817ee9c6f7c300,2020-01-10T19:20:04Z,1a49077bffb0778cce416cd6c3513ddef1cd8ff6
 55451173,sakshamsingh01,300118787,First-Projects,.all-contributorsrc,1c6cfe1c02db906607257db08292fdf8cc5ae419,2020-10-03T16:56:50Z,31dbdc8b7e5a591f7c32b858ae70f02844835903
 3664960,tawilkinson,340496878,boardgamebot,.all-contributorsrc,4ab302e1426fd93b1542f92e6df1a9211ccc5f90,2021-02-19T22:34:26Z,2c24afc34aee2abdd38fa63816f169e1604f1d5a
-32297579,AndcultureCode,310039426,AndcultureCode.JavaScript.Quill,.all-contributorsrc,7a074261289070304138eb5e79adaf0f5a479be5,2021-05-17T12:27:20Z,2b1d75971cbd36e501a479afbebab30fe9e7ab79
 67180945,egargo,439835458,study,rustlings/.all-contributorsrc,1912710043c9d69cfaea6441fdf451439f0e9fcc,2023-07-12T12:34:09Z,37b86693ee9e9708dbcf5371c53a665515f8437b
 28616659,PhenoApps,19924747,Field-Book,.all-contributorsrc,3eee31cafcf8c66081d4578b8dbb0ef9479d5076,2023-10-27T11:22:26Z,7ede2cc3b5dd81fc3cc55d0409dc1e0c1d51aaa6
 15613549,IvanWoo,91136239,subjpop.github.io,.all-contributorsrc,04eb3913ca4112408b22aeb1ee6236c6a7b3c35d,2021-09-11T20:01:27Z,1e400476e70c8d360b3504b87b29a1e4b8eef751
@@ -2499,7 +2463,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 1010525,johnnyreilly,573884427,easyauth-deeplink,.all-contributorsrc,8a2b64573f3264bc3fa59bb34cfc4b3e98b0a529,2022-12-04T06:38:52Z,1cc2b93a4b11c8154d0c9632683c7b28721d4ff0
 396545,thomashagstrom,471933864,npm-github-react-native,.all-contributorsrc,7c585417ea825683ae44a9c27b471a54b30a7538,2022-03-23T17:47:02Z,19cf979e13fc62a8373fc12234f3a93a755d7531
 27729351,stumpycr,68649330,stumpy_core,.all-contributorsrc,6ced6ec7bf30be755ddbe85d0bbd81e3892e8add,2018-04-15T08:55:57Z,1a6ea7835fab5bc5a687e72181dbb16fcaa1ede8
-32297579,AndcultureCode,277622595,AndcultureCode.JavaScript.React.Components,.all-contributorsrc,1493f2a360a079183d04688a0135becdf7d88be7,2021-05-27T20:44:42Z,224e8664c15cdcf26fefd4c36ee3b7f57e6bed8e
 64482069,toworld-dev,259657450,scrum-poker-online,.all-contributorsrc,37165e317b68b9ea19e20a8612e8f396f1ff6081,2020-05-25T21:49:17Z,28d148ad9e80f24e4ede316cbcd0bacfbd14f319
 14899175,nauvalazhar,583738217,code-design,.all-contributorsrc,d3aaa9789eadb7ee18956450ee4b313577101459,2023-03-13T10:24:17Z,2a5cc2cdcbacd133f1c6edd0d02f9c3e93c5f4d4
 39543515,corteva,355672401,msal-requests-auth,.all-contributorsrc,83a3d26fe8c7e6a2772019ab914d733947d753f2,2021-04-07T20:53:53Z,3159091767a3ca1e74bb544b128516357391518a
@@ -2584,13 +2547,10 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 15720498,avpalmeira,492504301,react-fundamentals,.all-contributorsrc,ef59d8f8585bb1ea5e3658458918ca55284900aa,2022-05-11T17:35:10Z,43d397233f0dce772d983c1eb4177e3a850e8b30
 2759340,vogelino,486161880,stadtpuls-test-utils,.all-contributorsrc,5c26dc897b22a706fff2b30c574a1897565010ce,2022-04-27T12:06:44Z,37b5a2285095e50309d683ecdc85138713f206ea
 51884140,overtrack-gg,212943671,overtrack-web-2,.all-contributorsrc,40f0472798b5caf886478d19dac200c1bd5e8416,2020-09-17T06:31:04Z,3cf9f1371b381f48a655d11aeaab65263fbbad27
-61180760,tiki,595639940,tiki-sdk-js,.all-contributorsrc,93edce56cec17ec5d45958eccd447a94a42adda3,2023-04-04T19:44:44Z,355a282746051f5fcf78f751913f8a8be5b6a8d2
-3071208,kanekotic,81684388,endomondo-unofficial-api,.all-contributorsrc,15c1c159c324cb29d5e03ead1a16887de4279350,2022-07-28T01:40:57Z,47e01b8c883f92eab529852ff25b522af582c050
 27947066,deep5050,258571945,cppcheck-action,.all-contributorsrc,b96eaf8d6d84ea0c45d81ae30700c2a4de1b9453,2020-12-29T07:28:03Z,34d66be856e682cc5ecd24bde0be03a647f00cd9
 24552884,singularityhub,120543174,singularity-cli,.all-contributorsrc,eba357caaec5ae02e665c21458229ffc1aee0417,2023-12-12T21:45:12Z,09e7d72cfea566ed1717779d2c87509752c953f0
 16773014,Brigad,120736197,redux-rest-easy,.all-contributorsrc,8382a33cedc357a192928f68528f28239e1832c6,2018-04-12T14:07:40Z,4a67f59266c96f6297b6df4de1b808cae69bb996
 103602318,ferdium,481433419,ferdium-server,.all-contributorsrc,c0fe20bef5087edd17539c10aa0286d1c9fe1eaf,2022-08-28T10:41:52Z,3588b80ecf5d7a8e6bcbb4c97523fbeeae4234c6
-49292621,patternina,352086706,epic-react,react-hooks/.all-contributorsrc,d371046c87b37f40bcc8133707f60eda1550416f,2021-05-11T12:46:50Z,4154c7f1776bc5dc839b9205bf164659457b145f
 1176495,alexcanessa,247491847,typescript-coverage-report,.all-contributorsrc,38189366d6f0b0e80287d268cf70b71848654772,2023-07-25T14:15:47Z,f255ef9c87e0bc9fade872ff8a58072479c80412
 5457059,Xyroh,266562511,WorstUrlShortener,.all-contributorsrc,b30dc8f7ce70e17c8d489e67decb8afeff7f11bd,2020-05-24T15:43:31Z,4c06cfce19a2f8533a8668f876d89561ce9d3313
 61243378,blitz-js,510651729,legacy-framework,.all-contributorsrc,e1fc695d24f6dd85eba8ffce9f88e357edfb562d,2022-06-30T09:05:37Z,420f98fb4a3b83a7f03fb88a0c283cbdb593c531
@@ -2615,11 +2575,9 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 44218289,Qful,359387114,check-action,.all-contributorsrc,fd0df0c53df425b0ca220f8f5b2ff721a54b8e54,2021-04-19T08:46:42Z,34d66be856e682cc5ecd24bde0be03a647f00cd9
 38419084,tuist,93763457,XcodeProj,.all-contributorsrc,5187ec552e688eb3c0ebd024e6a18ef935dd0c45,2024-01-31T17:37:02Z,71295006441d33ca4296c072e78351db7fbba79a
 51070104,app-generator,193558103,gatsbyjs-starter-tailwindplay,.all-contributorsrc,9590e191a9fa5b99f03402f05bb427dcf40728ea,2019-06-25T14:38:16Z,599ad8838c35894450beb86f61d47b8fcc6a27c3
-43615932,BastienArcelin,387752163,debvader,.all-contributorsrc,9deac719304d3901371b71709b22267b3e895ac4,2022-02-13T19:15:03Z,56644008d4972bf6e8ce2cd89a666467f1379b56
 7048439,hpi-swa-teaching,360462381,Liquid,.all-contributorsrc,e62930561b245a596d4a541d56e5001b25ed2bb2,2021-07-30T17:30:47Z,4ceae5fde371db732a71596834f29f14f818c2d8
 7591767,adriankremer,171852079,pulsar-ui,.all-contributorsrc,0badc671f800cdf73c21709ca6450a5c11b8601f,2019-03-04T11:16:57Z,5fdd99459dfa13fc3333040598587a020008c819
 10043882,codsen,331415235,codsen,packages/string-apostrophes/.all-contributorsrc,4f9af82fdaf23cd815dc854a815363f529350089,2022-01-22T20:45:29Z,536ee6ec29f4eb88b310834a4c33910857e89835
-16638949,nrdlab,304621613,rustlings-solutions,.all-contributorsrc,cc5b9b772a219cc114a31e762bdf0eaa63cb3221,2020-10-10T15:08:22Z,56e4d53fe0875133194f1296b1a305dffbbc9043
 32283997,Wendydesigner,229743804,DLwithjs---chinese,.all-contributorsrc,a45c89f88c4441668b8490ae02a0e58278e02893,2019-12-25T05:49:45Z,6242efa09f501e95753f5412319ae574b61b99c7
 11336745,bradgarropy,463748140,next-todo,.all-contributorsrc,97c1bf9cc2aeeca1fb826738e7bfcead4ae1d567,2022-03-08T20:47:03Z,5a09939f0b970837d6c0d3c9df00344839a7199a
 116655770,hackariens,450500445,prestashop,.all-contributorsrc,8936ab0f8d6f5262caba67429898f0479f10aff3,2023-01-19T11:15:56Z,56f292fcef1c6e82c794515d6b4138cbba0bab64
@@ -2669,7 +2627,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 101493,justindujardin,38652284,angular-rpg,.all-contributorsrc,2f85d4921aed0e27c84592e6e5d60c0cc6692008,2022-10-24T15:46:23Z,543c9549402ac4802e72dd96d4f038e898f9bfce
 6886509,acamica,88377403,typescript-node-starter,.all-contributorsrc,9c4018a810a620e771a3f72798ad973d57262955,2017-11-30T13:25:45Z,5466bca0d23a03778e388af2f06921ef523592f0
 63735538,capacitor-community,195756577,date-picker,.all-contributorsrc,5fc464914e79f095fee15b423a21949cc3f983a5,2020-09-22T00:29:41Z,592ee580fc693d3a35413b202d17069cd23d8887
-4064333,fullstackio,194187735,30-days-of-web-development,.all-contributorsrc,c78d1b2cff52ccc73170e1ffebbaa74351369feb,2019-06-28T01:52:57Z,564c8b1d81d65a245bcc7b46753c120a44f4ae91
 44212923,isontheline,282729939,pro.webssh.net,documentation/.all-contributorsrc,b1acf8cccba1fd114e25b9bc774efc02a5223f99,2022-11-25T20:42:39Z,5f1d2f35907d4222802e0302b6b346b21d19cbe0
 15435678,Addono,81029595,LISA,.all-contributorsrc,9b71e92edb788ae5ed7d4fc68cb7b5042e37af43,2022-11-08T08:45:47Z,58462b464a19d7843fb692f71e76bc2a60363c47
 48357542,openclimatefix,472664260,GSPConsumer,.all-contributorsrc,f74cc34961c3510ea033a43525dd4ca24265ee6b,2022-09-06T14:49:53Z,55e35772be43a569746ba2152fa571433b82ec5a
@@ -2725,7 +2682,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 77763299,andikaodb,350635855,magento-react-native,.all-contributorsrc,001ec3b40c179fbc43cb858fc9274079a2689673,2020-11-29T19:52:39Z,e549c8c2caecd0b57683a2fc87af73232e7ac8e5
 42930642,adijha,507400826,mini-projects,magento-react-native/.all-contributorsrc,137ec07c7ff0d4ac6371edb0a221db8df3ec92b3,2022-07-17T19:47:00Z,e549c8c2caecd0b57683a2fc87af73232e7ac8e5
 93627487,AWS-BugBust-01,424267191,java_repos,aws-sdk-java-v2-master/.all-contributorsrc,9bd274bf2d547a6050672e2e879c1cdbf4126b1d,2021-11-03T15:26:24Z,d8dc2bd44dc3cffe8ea73e244e09ebb5ffb955fa
-128571844,fulldev410,618767623,React-js-Native,.all-contributorsrc,c6bfdafc80bd001c26a73f28330bbf9b4ca953ff,2023-01-09T16:17:53Z,c8d10e48033244f66008d2727c4413933bbdd1e4
 7391111,Boamorte8,577374710,react-erd-performance,.all-contributorsrc,d7081fa425cf4d28c8a8d7b9f6f1e0ecc67fc23a,2022-10-02T16:32:36Z,f19169a14ddec5bdfb9ea086231eb71f3f4d22da
 43788969,AntonioDelgadoMadrona,640896057,Epic-React-Pro_Course,05-react-performance/.all-contributorsrc,9cf2024aa6bf2273803deebc8b9bd70ca9f2ce67,2023-06-14T05:22:46Z,f19169a14ddec5bdfb9ea086231eb71f3f4d22da
 12214486,BraisC,564710914,epic-react,react-performance/.all-contributorsrc,47925314a6a9b2c850cd90c87aa0bed07fecb304,2022-11-11T10:10:50Z,f19169a14ddec5bdfb9ea086231eb71f3f4d22da
@@ -2746,7 +2702,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 65933340,seanpm2001,296433519,Linux_Defender,.github/All-ContributorSrc/JSON/V1.all-contributorsrc.json,776d6d365e0db142b01e6e4fba42cce9f62b27ca,2022-02-21T04:05:11Z,115172aa4aeea7535464f46f1ca96417ec968285
 128823714,taskipy,229631551,taskipy,.all-contributorsrc,624815687660b497dcf81b6af9d672b3c1f3e721,2023-07-30T10:47:06Z,e358ad68990c175dcf4a2a229633e749214387b5
 34956967,monash-human-power,175560496,dashboard,.all-contributorsrc,27d879f1b1df5932d5f96d8dd730e4006ba32f34,2020-01-25T12:27:38Z,09aa21ea09e8384aa06b31406c4374212d79c788
-104756205,kiqr-archives,539387238,node-workspace,.all-contributorsrc,6db480e024a11859acb59a88d2f2ca5b7f456705,2022-10-04T09:23:35Z,12b4c1ff516955f8dde14a43091c7572f17e46f2
 4666186,ekozynin,396602954,asyncapi-kafka-template,.all-contributorsrc,d1ea37ae02259b3daf1e9f64e9f7e826769d44c2,2021-08-16T03:46:15Z,013f7ad84e4ff7991ec5d1faa7244100087a108e
 65933340,seanpm2001,388659985,Slick-LM,.github/All-Contributorsrc/JSON/1/1-100/V11.all-contributorsrc.json,c0e5b709912f3177df348ebff4f7159e6c08f8ba,2022-04-28T02:40:13Z,0ab35020ed1f2e9154cab0580201a22d8ba7455c
 84311025,The-4th-Hokage,314767619,yondaime-hokage,.all-contributorsrc,e5aac2311b6a482507b419398ca895e6094f8d30,2022-03-16T18:45:01Z,094811c4696fce8d8db965a34693d389a7c4ab09
@@ -2870,7 +2825,7 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 40391306,tophat,157268275,jenkins-timeline-plugin,.all-contributorsrc,8d5c3b1652a32e16260ce262874e96fd45ea1939,2021-03-07T07:12:04Z,4ae1ab7a1f962ee7aa8ba5ddb93232557d48ef6a
 24965610,OpenBeta,450335860,sandbag,.all-contributorsrc,514fbe68ad2842ab8d77aebb86f79447816c1047,2023-11-09T22:46:44Z,bd2db9f33e59b61702dd08ff42f084a70bf14b73
 10986861,junkboy0315,150372663,vue-compare-image,.all-contributorsrc,6625359f9427aa3865a10889d94be8b522b27b00,2019-10-23T01:27:34Z,40e3b74acd6f5aa0b057d80bc58135e57646c140
-1045274,colbyfayock,500512735,cloudinary-examples,.all-contributorsrc,84867bd90f22c6880021088f7222bab767d75eb3,2023-12-11T20:37:52Z,97aed66c034a6e80c7bf889ea8026beebbabe34d
+132098791,cloudinary-community,500512735,cloudinary-examples,.all-contributorsrc,84867bd90f22c6880021088f7222bab767d75eb3,2023-12-11T20:37:52Z,97aed66c034a6e80c7bf889ea8026beebbabe34d
 1160934,ifiokjr,231960473,gatsby-plugin-next-seo,.all-contributorsrc,87a8f0e81128de7b2bac2878258b27934ef67b59,2022-01-24T08:38:06Z,47680973750cb76eff8eb81ff5d466f7a118c02a
 65650378,Trauma-Prevent,255558209,proto-trauma-prevent,.all-contributorsrc,10a38f925277d10d3b6e7bc77e8ca3bafdaf0bcf,2020-05-26T17:06:36Z,49c77121b79225d5656046b6928b208f432aafdb
 38191932,iamngoni,324869763,localregex,.all-contributorsrc,fdb670065eb3646252ed1e12b59adbbb3d83f3a8,2022-11-17T14:04:54Z,4867a61319d929c62c3700f908155d62e27272bd
@@ -3147,7 +3102,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 27433820,QSolutionsLLC,162630190,cornerstone-tool-image-statistics,.all-contributorsrc,621d12682f578d8df6317ad618ac72f95837b193,2019-01-03T20:39:09Z,23fc85dbf133f3b77e3e934445f3c510d4257f2c
 40042098,your-digital-rights,133559983,yourdigitalrights.org,.all-contributorsrc,a367323da2f42f1f540c76bc9ad139e026eeaf8d,2021-04-08T11:08:19Z,2212552407b1f39276ef061f0e8f15cc82d31d9e
 3901898,AlexRogalskiy,331076596,gradle-kotlin-sample,.all-contributorsrc,8a5d871bb933d9baf5b376dcfaa033bf75b4b878,2021-01-25T00:01:30Z,2bc7b4ddd4f2a10af574655845fd754c28e63426
-61180760,tiki,548923983,tiki-sdk-android,.all-contributorsrc,4bb1ab54ea6e03e4cd9efd0d7ee59ed0d36a6565,2023-04-13T02:45:37Z,25b85a0ced33dd55aa7e7116b46995a4495494e4
 12673605,z0al,107100923,gfmc,.all-contributorsrc,cf43cf2562b9bd460cb91c94ee46a50b7ca377a0,2017-10-21T17:41:02Z,2cdec75d1a85884db9767300e60c4111d0c85935
 104449813,managed-components,604215065,ziprecruiter,.all-contributorsrc,1a291bcbf8dcf5075020346b137ac49f0c6796ba,2023-02-23T13:35:42Z,29af26ecdb57d74cb626aae030aaae20bd7870f2
 167966,bluelovers,233536829,ws-react,packages/react-use-localstorage/.all-contributorsrc,ab0b5840b7402232edec26af00fc084a6151b626,2020-02-26T09:32:34Z,3314fde87fe583eb1072d15355f3c8e9bf2b24a5
@@ -3173,7 +3127,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 28659384,timdeschryver,200535588,eslint-plugin-ngrx,.all-contributorsrc,722e38fa3f0d06de98b94631ddf02315ad10904f,2021-12-10T16:54:42Z,405c3b51089e6571f94befff33f7ffab33358b51
 78050538,serilog-contrib,193156848,Serilog.Sinks.Telegram.Alternative,.all-contributorsrc,2a04dcab1406aa5df8fa5dc23a7649b1cfbe80ad,2023-04-07T14:41:53Z,3d15cd96474e829e8898f0b746d6d2aa20dbbac5
 38127956,xs2tariqrasheed,251090158,redux-saga-wizard,.all-contributorsrc,807aae415617773d4b02b86eb5df3cefe0dca991,2020-03-29T18:10:04Z,403422606a01328a39a596b94f277c0352d54159
-51957438,XiaoDaiGua-Ray,522137330,ray-template,.all-contributorsrc,3eda36374eed7a1cd111a3cc84676aa13bab760b,2023-02-03T17:37:19Z,4c0cdf3fcd07b562e8d8a80e4d2bdad9a5462a2c
 10263296,ondata,163318307,guidaVisiData,.all-contributorsrc,738f925789fe52b56deb24756798ad82c5417cbb,2022-02-21T18:46:23Z,4a140f66a4ae543599601cc991b1307467b432d2
 4248944,durancristhian,120311181,tapa-ole,.all-contributorsrc,ad7b79662bbe7eb0cad8bc8ceb7940378e7ba277,2018-02-06T21:52:23Z,4cd609582000506f245caad091bb43279321d231
 8136211,ehmicky,473357135,wild-wild-parser,.all-contributorsrc,c677537d81c6bb131bbc0e3a9e1967e291e3a12c,2022-12-04T15:03:48Z,45333b77097d7711922f4709351e34a215e2eebb
@@ -3217,7 +3170,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 3482199,gparlakov,187455102,scuri,.all-contributorsrc,cd08a222a9761b244db8bdf1698633579e61f646,2022-08-07T15:36:42Z,3ac51f234081be867d059fce968c10805558602c
 99457481,EdsonACortese,565350710,codesandbox-cliente,.all-contributorsrc,d8705eaf00e54c7f1acce2e9df09286294be9a6a,2022-08-24T14:58:56Z,46df60a97168719babc515cd01e9e379b4f566f7
 95657182,vuestorefront-community,479097544,shopizer,.all-contributorsrc,c184e388445b0e1adf4fbd4cb44a8376895a522b,2022-04-07T18:25:28Z,47880bfe26b5743c13a359f1c2fcfcc04bc58466
-57939959,vuvuvu997,585217913,clone-spotify,.all-contributorsrc,ec7749d2af2d2927cb41a759155d6e4dc5d5b05b,2022-02-12T21:03:07Z,4dd0d25fd409c0df322981ddca1ca7c29408e464
 989042,JamesMcGuigan,158638296,ecosystem-research,webapps/vite-react-rtk/.all-contributorsrc,41af3b9e371f8135a6be1d5ebbeb39523b06f526,2022-05-23T03:59:23Z,4dd0d25fd409c0df322981ddca1ca7c29408e464
 924251,wladioh,538621130,estudos-svelte,.all-contributorsrc,73d5cc48edad59a41f372ca9c57e4c7aa61415b5,2022-09-19T17:35:04Z,4aec2b9a0ac4f31128969a12dc5033fb580a6432
 2672971,StevenLove,99237281,stevenlove.github.io,swift/.all-contributorsrc,d983ab6103cf6e2b890c2f5555a3da8eb7d59b95,2022-05-10T14:39:59Z,4aec2b9a0ac4f31128969a12dc5033fb580a6432
@@ -3320,7 +3272,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 48733734,conversayShawn,503598238,cypress-rwa-v6,.all-contributorsrc,1117eab9a670f839166a3c2463485f1a5cacb4f2,2020-05-19T15:53:13Z,dcafefb68ebf5c790434b8a318296f69ba1de123
 17222905,hackages,346684753,bank-app-cypress,.all-contributorsrc,55a5d9b414b85034818b29ded7f880fce85a3287,2021-03-11T11:45:57Z,dcafefb68ebf5c790434b8a318296f69ba1de123
 21967,kevinold,338451060,cypress-realworld-app-kevinold-staging,.all-contributorsrc,1117eab9a670f839166a3c2463485f1a5cacb4f2,2020-05-19T15:53:13Z,dcafefb68ebf5c790434b8a318296f69ba1de123
-136061549,sammyfilly,659111760,gatsby,.all-contributorsrc,a40b5667eae52bef200fc49c2afac22e9e62f12c,2023-06-08T11:39:58Z,6f0a5e54b7db31005e220bc13a0530408d14f237
 136061549,sammyfilly,659538114,webidentity,.all-contributorsrc,a40b5667eae52bef200fc49c2afac22e9e62f12c,2023-06-08T11:39:58Z,6f0a5e54b7db31005e220bc13a0530408d14f237
 136061549,sammyfilly,659576537,Storyjs,.all-contributorsrc,a40b5667eae52bef200fc49c2afac22e9e62f12c,2023-06-08T11:39:58Z,6f0a5e54b7db31005e220bc13a0530408d14f237
 88753624,RespoTeam,450684226,react-datepicker,.all-contributorsrc,af8ac00de75d3819f944f0e0dfbfd3aa75ba752f,2020-01-03T10:03:12Z,514c0824acc563cf01559acd6bbe5c90dcf36876
@@ -3446,7 +3397,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 78854796,Web-Dev-Collaborative,437075831,WEB_DEV_COLLABORATIVE,Lambda-Final-Backup/2-resources/_GENERAL-RESOURCES/Skills-Quiz/.all-contributorsrc,e28ca9aafc64845e2e6cb01a69906bcc749a8855,2021-12-10T22:28:44Z,48239cd97077546461a69b06c00ccc76ed207476
 112583732,actions-marketplace-validations,571443206,AlexRogalskiy_github-action-user-contribution,.all-contributorsrc,e91d27c50380f17471453aa27221bd1af2bb01ee,2021-05-04T11:57:21Z,403428532d89d7faaf843631bbfe3051fd86273f
 16887772,tianhaoz95,238614897,photochat,.all-contributorsrc,9d1f3c5103c61daa64abe59aaa780afdf7b7dec1,2020-04-02T01:33:28Z,66a96ea048e7090cc3aa8a542c6cdc1f00d5dc5a
-33985187,techhiveIO,208252911,nextjs-blog-starter-kit,.all-contributorsrc,88d1f71e04dd9e19be1baef55409f703a069358f,2019-09-23T19:53:44Z,65fe3e662453557b01af16e09a6d3d6f1e387d19
 65269574,fzdwx,585153719,rustlings,.all-contributorsrc,b985b1d6eaa3b0e696cf1d7c378abf47c37098fb,2023-01-03T13:19:33Z,66056aa77b7a4bcc53d62b31e479090fa017183e
 65933340,seanpm2001,468124284,ReStructuredText_Sandbox,.all-contributorsrc,6e55ecb76291d41ea97a7806150e5e294a4ed2d0,2022-03-10T01:00:32Z,5b75990cc27e9532ebb0df0d6902c4f19cc4f47f
 57394964,LearnWeb-Taiwan,273158116,Collaborative-Writing,.all-contributorsrc,0deb474e74e645f385306531e2bed4e13316df4f,2020-07-03T02:59:09Z,694f3030a300187f17207ef9259883bd420423b3
@@ -3466,14 +3416,12 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 75252176,IDuxFE,392865874,weekly,.all-contributorsrc,ee6e7e62a8952292e89c57869b8405357ebd72cd,2022-02-09T03:33:39Z,5599637cf84544c4f829a1a988f0be088d6ab96a
 4352208,julianrubisch,384897483,cubism,.all-contributorsrc,68226e110ad630bfc1464f38ed51c07c14f63647,2021-12-15T10:03:55Z,68c6a1c059a7b170c019de78824236c61dcde542
 12748913,csivitu,273963256,ctf-challenges,.all-contributorsrc,9468aa21ceb68c3c3f5a98e08fd03fe1c8f3f66d,2020-07-28T15:56:00Z,58597a70cf11356eec78a931da645c3211321f55
-79382808,forceoranj,417669777,intranet,.all-contributorsrc,ebdd8dccdd35bd10e820fbfbef0ecd00e4510c82,2021-10-15T23:53:56Z,6883a25ac97b22ecc8c3c93af61df78552582ce2
 8503391,nynnejc,73006035,rijks-bot,.all-contributorsrc,afb9324db34d12e1a9ece7d53f6a6294117ccb22,2022-01-08T15:18:23Z,55160f02d9c12bdd849d9cb8a1aa4d9c9cf6b649
 27443880,Bahamut731lp,545400872,OPS,.all-contributorsrc,a507efe8185e59d0799914fd3881847cd0d59d6e,2022-11-29T10:49:19Z,63c45e0d6c247c76c41667c45eb71e45c3db6a3a
 22870355,hubhack,176501279,hubhack.github.io,themes/next/.all-contributorsrc,a9fea727dfec245caeceeef11792560d9faf0f74,2019-06-23T14:14:42Z,5336be36216da8db630b9c73a06a5a28f54c56d2
 17125876,JoviDeCroock,157902592,Hooked-Form,.all-contributorsrc,c427c0dcad375b0f3d15bd95f1c91e62124534dc,2020-03-15T15:44:52Z,68ad4813eabfce5eead8c6d677200ab9b027275d
 17069118,co-IT,248054497,ngrx-vis,.all-contributorsrc,c8f7a1d2cace06d32f073739313aa301e09afcbe,2020-04-08T05:33:38Z,66cb89194a7094640c34dcc21ce195792930b2bd
 80724967,achievements-app,416011727,psn-api,.all-contributorsrc,a8a4b2f8bf05cda6205a182d6e013e7c577708fa,2023-10-29T16:32:57Z,32945dd2588afa2c307e3c7bcfd2d3193d3dd369
-17909924,PNKBizz,91804293,vue-yandex-map,.all-contributorsrc,3fd8044374b27385a849e85e23febc91a71ece05,2022-01-31T11:13:49Z,53264ead6103ad8384429be1c085e2df62100f61
 25239977,Ice-Hazymoon,173327259,MikuTools,.all-contributorsrc,dc3f4d4d77f7152f2c62f01a2eb59b830c4f2c04,2019-07-25T10:04:15Z,5e1816cc00f2243aeb192300b99539dbe00fda92
 20192033,ElreyB,191073371,sharp-dance,.all-contributorsrc,57975e45e5745483b8b175235a387d1078e94ebc,2019-06-15T03:45:42Z,64a49b03f7b65990a221b308239966aadcd8f702
 598945,firegento,1324890,firegento-debug,.all-contributorsrc,57217c2c1339f8e72962bdf62ae191a7849b33a6,2020-06-28T08:50:12Z,5fc5c9a81e217f133aab6d9e5bc90d511f97e188
@@ -3513,7 +3461,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 106878155,Ancient-China-Books,499860501,guwenguanzhi,.all-contributorsrc,866c4b66848b7bc82207db2ee1f911bfee4a0afb,2022-06-16T03:20:54Z,217e719d333f82844a2ca056658ce26c2250cb02
 14274940,Kibibit,69249326,achievibit,.all-contributorsrc,a26a02807ecb06fb8000d24fcb2f18824d71e60a,2021-04-18T16:35:20Z,2bac2b43df3adaddc0924103b67683763024528b
 106312060,aim-rsf,513281712,training,.all-contributorsrc,6483b6168f2db5ca08e2d4806b159f818b11c43b,2023-06-22T16:42:50Z,1e00f12a808a195885961721adc4f633b423fbef
-69775648,builders-club,343891771,onlythemes,.all-contributorsrc,b4212fe6cd56a7c8ab30c8adc70ac42efb746063,2021-05-17T01:04:15Z,2758334519422d2ae94192054bf90bfb523ee280
 12748913,csivitu,313121820,Admin-Panel,.all-contributorsrc,5a5b53e63ef0d25a94491ad56202677e88353f7b,2020-11-27T09:26:30Z,2188d78a83b4e98503ea7e3f29fb8e2ab04aa1d8
 4002137,akameco,89073535,babel-plugin-react-intl-auto,.all-contributorsrc,40e080ccf6a5147022b2d51fd26b998c39132491,2019-11-28T17:18:35Z,2a4b210cf0cda84ff0fd6d49a5e0a99419676d19
 88413275,C3ETH,395889404,c3eth-fund6,.all-contributorsrc,7903b62bbad32a44a47e8609ccb55ee6e22a36eb,2021-08-17T00:16:51Z,2f109a2d7e6a591b7fde05e13cd2d7db932927ca
@@ -3526,14 +3473,12 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 60327615,ngspot,236387806,rxjs,.all-contributorsrc,d21862702f38cba13e2490490b9a0200e0a27dbc,2020-01-27T09:21:54Z,2be39cc6ed3a1b82e5e78754ec56b044e6c151fb
 48357542,openclimatefix,404381644,nowcasting_utils,.all-contributorsrc,8fcda7eb7039e3a95191717c0471002b4d412c9a,2021-09-16T10:37:22Z,2cd71341cf59085b9cb5017ccbb50da047bbf1c7
 44552176,DockerSecurityPlayground,104040182,DSP,.all-contributorsrc,0922fb91b7c83a6bc9f27fba722fa9cd29f603c1,2020-09-01T11:40:22Z,1cbb0278b0ab2dd0179278e07c042f5261d44b8e
-80003468,divance-cryptos,410776733,divance-talks,.all-contributorsrc,2838ae2ef5f9b76c794ff95a54ceb034d6e06173,2022-06-09T21:46:45Z,2b03647a74525620c997a17f54173e5cc2d51f19
 52228309,unoplatform,203299421,talks,.all-contributorsrc,7833d6a0ece6448ee6764299770c679abdfa1447,2020-06-11T15:05:36Z,236567a34283fafdb9adc58fe324a0335571e421
 52492082,comunidad-tecnologica,195078589,comunidad-tecnologica.github.io,.all-contributorsrc,b6b4dbcaae5208256276c928792a1ae1ff90b197,2021-02-09T18:21:48Z,21d42b1079ca04d4cc99b17ab55da43e68e10de0
 4160387,sbaerlocher,233302288,ansible.windows,.all-contributorsrc,104e6e274962dff8a0df3dbdbaaea046407188b2,2020-01-11T21:54:20Z,1ad9a75521279618bd6b68b686421478224776af
 14912971,pepitoenpeligro,302051291,cloudbanking,.all-contributorsrc,921bbb624b534abf995a0cad88b5bb47a4f8e5bc,2020-12-11T22:07:59Z,1a939bb0376f4dce9505e77aea6d0024744aa8ed
 17249136,nimibahar,382248588,advanced-react-patterns,.all-contributorsrc,b7e3c1a7634f10ed6c1d293f1f8cd5251a4158e6,2020-12-12T14:53:45Z,2122107bb582a660ddd6ce8bca6995cb24338f11
 84325077,formancehq,371644903,ledger,.all-contributorsrc,28d9463af2bd44b5e35c043bbb43fcffab2a067f,2023-01-25T12:41:59Z,255ca97e8c7904bb8cf4907e6c6c6e6ce6c5a853
-5608948,unhappychoice,98287933,bitflyer,.all-contributorsrc,415eabeb92f5b0bf6d01259c27af4cf37d26d901,2021-05-23T19:55:46Z,2954492cd1a65fbbd73522872e0dd1c80cdeece4
 81536127,FLIP-Digital-Technologies,579000758,Cardvest-v2,.all-contributorsrc,64745ab4b237453f9d28caf5b664968f59ac61e7,2022-12-16T12:27:40Z,24c25e301cd146c7cfff32f340ae3550c6819358
 37938090,danieljpgo,324666430,epicreact,advanced-react-patterns/.all-contributorsrc,2b2e58d1c49d3c1f300d983e8215357eb1fdbcf9,2021-02-14T01:40:17Z,2122107bb582a660ddd6ce8bca6995cb24338f11
 10833481,chapmanio,504144200,epicreact,advanced-react-patterns/.all-contributorsrc,f884ba64296b8ae2a34db23e4280534c8621e081,2022-06-16T12:39:42Z,2122107bb582a660ddd6ce8bca6995cb24338f11
@@ -3599,7 +3544,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 10043882,codsen,331415235,codsen,packages/ranges-merge/.all-contributorsrc,4f9af82fdaf23cd815dc854a815363f529350089,2022-01-22T20:45:29Z,1ea4195c21522ae259b6609d5f93531af0574eb0
 52492082,comunidad-tecnologica,197756107,alicante,.all-contributorsrc,68401db4a1d903196e9618c0842b22c57c43ccc1,2019-07-22T09:54:07Z,25007e1bfd2602b0458cd4df543f42b07009ac53
 49706662,zotbins,413216356,Waste_Watcher_Adafruit_IO,.all-contributorsrc,c5d6e70db240cec366495847c7a003ac852fff19,2021-12-31T06:47:04Z,2decba8456714064a42ec776d4f8929c6be90e23
-32297579,AndcultureCode,297396910,AndcultureCode.CSharp.Sitefinity.Testing,.all-contributorsrc,13be3bfe2c6301b73ca3cd154c37a2f5e10b7d28,2021-04-29T11:46:59Z,22795aaf435eee5c8da53649256f831b9cd4c781
 9687849,spencersmb,302477583,epic-react,react-hooks/.all-contributorsrc,80715c913bdcd7dcb588ec83c8e809a510d5b20c,2020-10-08T15:32:05Z,26ca16c157e7bf1df444dac9894b279d9861c52a
 6831283,shhdharmen,344103510,github-link,.all-contributorsrc,9fdca6b2e38cc0cb4c68bb28540db4f8dce23fbe,2021-03-03T13:28:10Z,28aaae402db81494a2cd1d9bf909313e1a88dc33
 55805435,brainhack-princeton,221723445,handbook,.all-contributorsrc,618c34213dfbc80662752848a2aa9ee7dd7024aa,2019-11-13T12:31:28Z,28b90eccc24e22ff9731b2ea7cc7090eb6dfae1a
@@ -3621,7 +3565,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 8538115,Polyhistor,351367796,AST-Babel-Eslint,.all-contributorsrc,13be17f7fffdee525f50ac51c3ef8b8697cb14f6,2021-03-25T08:53:47Z,2ef90f1f2cbe338ab8fc0fd4dc1658b7c7edbaa0
 7874664,mg901,131664710,styled-breakpoints,.all-contributorsrc,879458052f52b511208723d76cf9d5f1ea0b1ab8,2023-06-09T08:35:44Z,417b7b5370df81a7316ee9f983437444afdae432
 74637789,starlightknown,330124283,Edbeepbot,.all-contributorsrc,f8de3230ea557139039a85b8e49badb499a5203b,2021-02-24T04:48:11Z,47db60329381b0b3f59a12e072a1131c927e41d8
-70807500,CodingSpecies,405367607,EnhanceYourProfile,.all-contributorsrc,af9487c1ce379a1a38d9e6df61632849d1011b50,2021-10-27T19:56:29Z,469f280be46826f5c8e8a3b4222c96f134b94344
 6948318,dreambo8563,183141405,vue-particle-effect-buttons,.all-contributorsrc,8ecb16f918057756d0faf17e47fe0cd17cfdd51f,2019-04-26T04:55:36Z,495822211ae62c188644747fe19324a9d6f7445b
 18229627,piyush97,106941549,PiyushMehta.com,.all-contributorsrc,70702edfb6ff6218d7532bdb9b04fd1a26f5bd03,2020-10-02T02:47:27Z,3fff5f6e1d239d06e95847f0f2f1522aea82704b
 8995024,thegreenwebfoundation,197451720,lighthouse-plugin-greenhouse,.all-contributorsrc,3ccfa896b0adb6c07d168122d8cd48639d7d7859,2019-08-12T19:52:52Z,4f1aa2986524bb3d40bd3802b06a1a4f0cfe3afe
@@ -3638,7 +3581,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 442844,ptkdev,597862541,sveltekit-electron-adapter,.all-contributorsrc,770dea9257e124183788c26492712e6622d4667f,2023-02-11T00:11:16Z,4ea527afe0e579ac3bd23161768c3ae1c0339200
 60413733,JustinDPerkins,397804250,pygoat-tm,.all-contributorsrc,3800184db0ff88fe1a8bae0614ebaf492bf1b7e9,2021-08-19T03:36:59Z,40e62ff755b2eb768fb3661bb67d4cb8831b7398
 65933340,seanpm2001,388659985,Slick-LM,.github/All-Contributorsrc/JSON/1/1-100/V7.all-contributorsrc.json,0abba9821f817b28b658914fe560cbce9dcefe04,2022-04-28T02:26:41Z,4589da61db2f3e1095e92c04c8feef6bb22fa60b
-112098027,Lightning-AI-Dev,524378402,Awesome-Lightning,.all-contributorsrc,93b356979af47e4ff0e2644714686d0feaf71b86,2022-10-31T09:22:18Z,384eacc5234bbda1c9133c758025b6634d817424
 20843596,ashutosh1919,458226873,react-awesome-shapes,.all-contributorsrc,70e51861736aeb3cb29120067606c9825d29d887,2022-05-07T21:13:59Z,4ee30827c11061013c84749a0647d63c603fbfbb
 69191779,quarkiverse,600037562,quarkus-embedded-postgresql,.all-contributorsrc,d094da98428c5b66fea2723e427af7a13ca49f16,2023-02-10T19:23:50Z,4dc839de70a80748e61fb2664405a18971d5b1aa
 14274940,Kibibit,329364192,consologo,.all-contributorsrc,25e288efdbb267771d4a0608d5128f5b48eba3e7,2021-01-13T17:53:36Z,4f1ee19dd4c7fd85d5270bd5d77687789cae3631
@@ -3649,7 +3591,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 30869823,anubra266,330226609,choc-ui,.all-contributorsrc,9bacc50d449e725e0c723535dda3ad198e21b7ca,2022-12-05T11:59:11Z,4ed176aa0ccbb06db11265da68c4d67277b2e420
 59669957,navn-r,503934635,drawhub,.all-contributorsrc,14a7be1af0b77d327505dd6d3b28503c3e786cfc,2022-08-18T23:17:50Z,414b50f23349e458aa395fe389f390ba134b3370
 3040839,dkhd,413032693,winterly-tab,.all-contributorsrc,f8c9eb00253e6f19e7bccb14d247fcd206eee20e,2021-10-18T09:50:30Z,3affc2c8960c8e0219f6618dde600f544bf50edf
-22775536,Norgate-AV-Solutions-Ltd,478367740,react-crestron-ch5-hooks,.all-contributorsrc,391d4c200b72b03f99aabd473f5229493e2fcbd6,2022-04-21T22:42:53Z,47510b5a1792fcea6e5c454da24b47baa159a442
 74767485,php-flasher,317664140,php-flasher,.all-contributorsrc,fd147fd7deedc5cfb6ca68a7769682f3d64fe723,2023-06-06T22:39:10Z,417b7b5370df81a7316ee9f983437444afdae432
 117472980,gnn-tracking,516883615,gnn_tracking,.all-contributorsrc,8bc21f6443798f0f80708f9b50908bdf0b07486d,2023-12-12T16:33:32Z,a4ba9c874964939ee924ed02d7f29a95c36c6f93
 13420283,Fredx87,235065719,cypress-keycloak-commands,.all-contributorsrc,9e72e45d55c79264758c664815145ba401649fac,2020-02-28T21:44:14Z,698f850dd087897eb6d1264cb8b96377002b7157
@@ -3659,7 +3600,7 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 8575113,tanimon,405388391,rustlings,.all-contributorsrc,7806dade09f2216a7eed8eabd5db540bc65a6b76,2021-09-11T13:42:49Z,5a932d941e42b08151bb6c2f440baca79d4c6ca1
 16401334,asyncapi,244036821,studio,.all-contributorsrc,9f38db3e61da70b78592629f0ab5dd85733f76b3,2022-10-20T07:36:38Z,5ebb2e7f6641e97f3b853e18921c8287199cc2ad
 25959096,brionmario,153786908,jquery-mobile-starter,.all-contributorsrc,6c8e2ff3b070a6b69784bb7a0912f1f3703d4a34,2019-07-12T09:11:27Z,55974d15f1800b83fe48db39df40ee2c1248f149
-126652719,PrivateUploader,587785906,PrivateUploader,.all-contributorsrc,f7542b1e738d8b4c816957efa7efdb1f7632d114,2023-05-21T09:49:16Z,551210be06eea4bbfb9c08c53c5b333ffc65f772
+126652719,Flowinity,587785906,Flowinity,.all-contributorsrc,f7542b1e738d8b4c816957efa7efdb1f7632d114,2023-05-21T09:49:16Z,551210be06eea4bbfb9c08c53c5b333ffc65f772
 9098977,leoxs22,484773611,num_calculator,.all-contributorsrc,ce7dcd85b8692c042ac3dabd125935376cb0c4dc,2022-04-23T22:45:54Z,68712afe3938465b9fd6f76e1c136506e2ffbf99
 13132614,corbecker,302009460,er-advanced-patterns,.all-contributorsrc,8e06664b6926c37fe975fec1bc7478bb9e84c026,2020-10-04T02:50:40Z,636911fcb282d11d073c7352160f56ad9afe425d
 8321541,shiftcode,99894900,dynamo-easy,.all-contributorsrc,68cdb13b0d33590b93d875cf218059cd0e672135,2019-02-12T14:28:56Z,64ead7a016dc6e668a015103364d4eb899c73a61
@@ -3687,7 +3628,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 10043882,codsen,331415235,codsen,packages/array-includes-with-glob/.all-contributorsrc,4f9af82fdaf23cd815dc854a815363f529350089,2022-01-22T20:45:29Z,68f42590f0e2426b36467f1b4ccd38e0ff9e72ff
 14643446,hirezio,288498414,given,packages/jasmine-given/.all-contributorsrc,ee04ed5ad8eb6a91f2d5aff34571962a84a02fb2,2022-03-13T13:46:23Z,521ea579a2530c487d284bf2dad1321108b8221c
 48357542,openclimatefix,516721349,ocf_datapipes,.all-contributorsrc,3db76a0467c2c77843b39dc9fc8d0ec6b57bd0be,2023-12-06T09:09:05Z,9bab4905e23171fe4ce8db61a3a5044f3c254708
-61180760,tiki,522569674,tiki-trail,.all-contributorsrc,acf769349fbd066faf163c85907eb3205d03a764,2023-06-12T00:23:11Z,501e254e751e1647df3c139687c7e2ce906050a0
 25597854,nebrelbug,248606716,npm-to-yarn,.all-contributorsrc,ad07d44ff1c31116a77166053e437a44f46162ce,2020-03-19T22:33:17Z,67f00854be7a145dd893208211edfb9960aad844
 12614072,vtex-apps,210428891,pickup-availability,.all-contributorsrc,e68b92ebda43799ec557901ba4e873cd92153497,2020-05-06T20:30:00Z,503d0417bcd6bcd0b7269f694d426eb1db1e7362
 74606353,iXORTech,471163396,RemoteMC-Core,.all-contributorsrc,b7c40390ea647408188cf551276f8d25f2b206da,2023-05-22T19:43:12Z,673e951101dbb75a9a1bd860f76b09a5109f58bc
@@ -3707,7 +3647,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 8260834,Berkmann18,154337871,nclr,.all-contributorsrc,50a0edd1b09267bbd0797544d3d86ae1a5ec34c2,2019-01-08T16:35:46Z,4e68ccdd4912ded31a8f92d4682bb8d32861a9a3
 60120589,caliwyr,580849060,Software,.all-contributorsrc,ea88d9eae2a4d5219ada5710125dcd72da4ac84d,2022-12-21T17:10:50Z,48053fb3d935326458606435e0650a472784a1ec
 8136211,ehmicky,523436346,guess-json-indent,.all-contributorsrc,027133a13bca37558e4b9244ce9e3bc128d3249d,2022-12-04T15:03:05Z,407b457c2ee9196d666a530941b47cce20f6b92d
-16606790,technologiestiftung,473292651,template-default,.all-contributorsrc,44eb6096ec4065c1e2657ce89721d609f093ee35,2022-12-07T15:08:17Z,38bd0ab4d3f2e97cc667e91bbd09b2cf9cd25acc
 17422037,campvanilla,311256881,ditto,.all-contributorsrc,b3853b2bc687d1dd30c8848c15410fca2e381f0b,2020-11-14T20:13:27Z,4cb17157778d66a2ab0e196cc1ccb29244e2ed0c
 69746706,ACM-Thapar,300551372,CS_COURSE_GUIDE,.all-contributorsrc,6b1c19f05a4fea917d54213527770124401acae6,2022-08-17T19:59:11Z,4da55990d6908ed7614c5411c2bef8bcc634183f
 35570939,amannirala13,386428832,BulkPDF-Gen,.all-contributorsrc,c2b54fb3021971c3cd17c5e8f9fb123315813d37,2021-07-17T18:51:07Z,3fb5822e4d298552faee6e4571dd95a045bed32d
@@ -3773,7 +3712,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 65720654,akbaraffaruk,662423945,akbaraffaruk.github.io,.all-contributorsrc,473f4c5bb011493edd9ff1c3806aeaf358aceb47,2023-05-26T18:20:12Z,7b49a6159c19140122898fd574df72d6e17b1b51
 94852478,dance-team,430755252,typescript-cheatsheets-react-zh,.all-contributorsrc,40c397904d2f013a886c19c2f9b45a409d4cc726,2021-11-22T15:13:00Z,6f8010f6e0f3408b89b0835f4cdd85c7c1762c40
 88749643,Uvacoder,537311227,react-full-stack-developer-collect,.all-contributorsrc,4f89b4e98fa7ff882f8211a25d815747442968e5,2020-11-11T06:30:53Z,6f8010f6e0f3408b89b0835f4cdd85c7c1762c40
-126373867,GiftedEngr,607317376,chart,.all-contributorsrc,187469bea29e8370c61147e4495578416be10618,2020-11-11T06:30:53Z,6f8010f6e0f3408b89b0835f4cdd85c7c1762c40
 115800085,Hi-Windom,583765823,Sillot,affine/.all-contributorsrc,8ff45b65ea1bcaca30da971b9b1a08460e49157c,2023-04-26T17:15:56Z,e3b564ce55948ec8280592037683a9009bed66bc
 7300673,vyakymenko,186981723,angular-express,.all-contributorsrc,04591f6e5e49b28713249bf4c3aaf0cd52e301c5,2019-05-23T10:45:04Z,0c34b570f5e7192942ccd7c52c9ea33a71332d04
 65933340,seanpm2001,278196373,Talla-Browser,.github/All-Contributorsrc/JSON/1/1-100/V16.all-contributorsrc.json,ec212ff74f71d3ea3583e79ed53d2cf51d4c5a5a,2022-04-28T04:01:07Z,1856347a5c43a5c063d57f04d30aee446c497c29
@@ -3991,7 +3929,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 7093793,tjwds,253004732,dashboard-test,.all-contributorsrc,59d46c0090f88f1fefd5d84c41a6ac49de27822e,2020-04-03T15:20:12Z,0a218a5a911e301e165eed7349c3895ed7cbb560
 11031642,JQuezada0,157100809,EOSSanFrancisco,.all-contributorsrc,30ced0fe155d7e579d57c6276d8b8d1ef019a8e8,2018-11-10T19:07:38Z,1127d96a7d65bb17cb5f2e0691567df7f6d26381
 10043882,codsen,331415235,codsen,packages/email-homey/.all-contributorsrc,4f9af82fdaf23cd815dc854a815363f529350089,2022-01-22T20:45:29Z,0d3786e860db842138bb6528227892217f276abf
-19725091,kw214,226857181,generator-webpack-generator,app/templates/webpack-plugin/.all-contributorsrc,1fde77179e3a875325577f42b43862e0dfff3e60,2019-12-09T12:01:16Z,14818e45f131309ce9994c13888e63c6047add28
 8572321,coderitual,201799949,rebound,.all-contributorsrc,6f385f28692ef7f4ece6ec6e0cc51076205fdd34,2019-09-07T22:40:22Z,3200630c0be2852bb304a40077579049c258e24f
 38597612,Jayshah6699,320315156,datascience-mashup,.all-contributorsrc,37843f9da58472617a4db84e892f00f48fca73d9,2021-01-03T20:04:56Z,2e1416395994f0b26d4323c58992da415923a5f4
 10043882,codsen,331415235,codsen,packages/json-comb-core/.all-contributorsrc,4f9af82fdaf23cd815dc854a815363f529350089,2022-01-22T20:45:29Z,3411ca2fcd8b809d7f2a24633d56dae0ea665a19
@@ -4106,7 +4043,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 2573537,roniemartinez,459162171,dude,.all-contributorsrc,90ceb5396490493512c8e6ecc6c68437f26f2946,2022-03-30T00:37:14Z,ba4ff894a9553dd62c27e4f84e603d784b620e1a
 14145407,CaiJingLong,174318970,flutter_ijkplayer,.all-contributorsrc,85abf2d245ae7501c8d28065c470121a7ff09b87,2019-11-19T09:02:53Z,9ca8706f156620df6bd4324f6b93933a2fddb9e9
 1587005,sid88in,115604958,serverless-appsync-plugin,.all-contributorsrc,e0089ca01335969379ed7fa35eb7c8209d357edc,2021-08-19T18:43:16Z,e76869e7b3ef19371f832401fa28b4515d95ea33
-62761379,ansforge,554235154,DIM_OHIF,platform/viewer/.all-contributorsrc,08ff214ea69a67aae995c393162b532bfacf62da,2019-08-13T19:36:46Z,ea8f6c9fdc259d5e3772edcdc19838bdc3c8c64f
 42310747,Zamiko,329477960,DeepLiverSegmentation,webapp/Viewers/platform/viewer/.all-contributorsrc,babf06957ff4f37de74cf45a398c394dbc4a4d52,2021-02-04T04:03:37Z,ea8f6c9fdc259d5e3772edcdc19838bdc3c8c64f
 115742401,B2Bbamir,560913028,OHIF-Viewer,platform/viewer/.all-contributorsrc,08ff214ea69a67aae995c393162b532bfacf62da,2019-08-13T19:36:46Z,ea8f6c9fdc259d5e3772edcdc19838bdc3c8c64f
 6943596,prattvaidya,370802030,epic-react-fundamentals,.all-contributorsrc,89431e2a1a82cf97804ee4d86c59a95cadd9ab07,2021-04-19T13:38:48Z,ab026c022d4278cc41435a922ce8cf722f72f43b
@@ -4141,7 +4077,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 663432,bdraco,515310606,sensor-data,.all-contributorsrc,3ca56310838265d048ceeb2472a203b1a9a18e1d,2022-07-18T19:11:47Z,694c9531db1fff870bf6e981d262aef5595390b2
 65933340,seanpm2001,462573029,AZWS_Encryption,.github/All-ContributorSrc/JSON/1/1-100/V21.all-contributorsrc.json,f1468b39b99ac884485e7d2250538cb916576960,2022-04-09T00:55:13Z,682eb6adfbc816bdc27cd1edb07999a9759f3d40
 43341228,meghatiku,283593667,dotfiles,.all-contributorsrc,be04fdc07aa090bc4458e531e507c34b37653325,2020-07-29T20:14:50Z,68cd614a200e2ceef96b9dfb843fb4bfe228b660
-35115112,oscafrica,244732547,Design,.all-contributorsrc,669229c5bba888031752f40e0b8c1909e1c1e272,2020-09-13T22:19:04Z,562ad8a903c98891de1eb22da47e4186fef18dec
 86118136,Team-TAU,378246626,tau-client-js,.all-contributorsrc,dea1b5aef7f69a4ac0446e67835b436d1da318a1,2021-06-22T03:21:52Z,525305ee948ea83cc573beff95173bfd54018990
 328805,theodesp,150794096,go-heaps,.all-contributorsrc,88e35354fe0ad2ddbbed73cf4b738e1bb829a3d0,2019-05-20T12:10:38Z,67693c1cc27f3611a5dc4843a2ebf39e195563cd
 63855941,notangelmario,508632201,paquet,.all-contributorsrc,660c055870ece97362615dee03bdc1bb182ac45d,2023-01-18T17:46:44Z,5d6b514b00bf64e0053bdbc6de6dc53678f1c7f7
@@ -4161,7 +4096,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 72402032,vimcolorschemes,262663319,vimcolorschemes,.all-contributorsrc,dd5fa09539a6637dde812f39e1de3fd89f90fcc5,2022-12-06T14:36:17Z,71ca4dee63b3b83e9cda3b15c5bafd250c52981d
 94962377,academic-resources,405329363,stared-repos,masterPortfolio/.all-contributorsrc,56baed58c7f867931420ad1d0450cdc1d8aa9edc,2021-09-11T17:39:34Z,bd277a4f083bb9623add8e2a0c1c5dea6b0f557c
 2132348,shawndempsey,360183752,advanced-react-hooks,.all-contributorsrc,861b42b18ce47ce627fa4aeb12e9805817f4138e,2021-04-03T04:51:13Z,a8d8bed05288018bc67341f023fda046f3e1e034
-47644445,meienberger,474384591,runtipi,.all-contributorsrc,3b159e223512d99b8a0227677a1f1d2f6fd6bb36,2024-01-24T12:45:01Z,ebda7480fa460107392d9414217ca71bed38f82e
 8648891,mrjones2014,428288206,rustlings-solutions,.all-contributorsrc,cb661896a21aa00d46b894cdc4a7632f7569479c,2021-10-31T16:25:36Z,cda03778c8b04c091e103f9212ccb2951897e110
 911198,danielgek,431043832,rustlings-solution,.all-contributorsrc,cb661896a21aa00d46b894cdc4a7632f7569479c,2021-10-31T16:25:36Z,cda03778c8b04c091e103f9212ccb2951897e110
 14017336,tabVersion,437560964,rustlings_solutions,.all-contributorsrc,cb661896a21aa00d46b894cdc4a7632f7569479c,2021-10-31T16:25:36Z,cda03778c8b04c091e103f9212ccb2951897e110
@@ -4256,7 +4190,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 65933340,seanpm2001,462074529,Linux_Defender_For_Ubuntu,.all-contributorsrc.json,e6288950b32653d38c0a61b34ed099d1d67869ab,2022-02-24T23:24:39Z,053ce6e6687d26d6113e02ec87a48eb9c331ed35
 65933340,seanpm2001,462074529,Linux_Defender_For_Ubuntu,.github/All-ContributorSrc/JSON/V2.all-contributorsrc.json,bdc1dedc21f130a6b53033ed0a48011a40845423,2022-02-24T23:25:10Z,053ce6e6687d26d6113e02ec87a48eb9c331ed35
 82362395,nht-spect,658557515,boilerplate-vite-react,.all-contributorsrc,9b9fa942e344725347e1304e9b6e1ec480b610a2,2023-06-26T03:35:29Z,19f3014539cb077b6ae5437604fc2620d6685b48
-75403863,devtomio,470519823,sodium,.all-contributorsrc,7375c41e46029830e21834b3bdea7f656cf0a7b2,2022-03-24T04:16:31Z,1df45fd4d8cd7c8125ba569cb6ead5367351d795
 9511227,tubone24,621931790,aiscript-syntax-vscode,.all-contributorsrc,29ad0d71a38f1bfb1ec904bbb1e223da72621f7e,2023-04-11T10:35:27Z,31de5e4b2fb8f9fb804f55e129a4fbee2c2a891d
 88749643,Uvacoder,583034663,next-cloudinary,.all-contributorsrc,3d2f2a8a388789e3a64d7cef938775132808b43d,2022-12-09T02:34:59Z,2c5e76fa2d99db182930e05857cf9fca3046dda6
 2108123,B3Partners,425853956,tailormap-api,.all-contributorsrc,e3ee2b267a0000745d8604692a7bb1c3b0592b31,2023-07-10T08:16:59Z,1f841c0c0a61eb7e9fbfb51e49400a14cff85e48
@@ -4288,7 +4221,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 84989274,neha-kothari-xebia,657054768,namasteReact,.all-contributorsrc,9ea642c60fb38cc5f87ac34b1166c01445819f3a,2023-07-05T12:35:30Z,05cf93feaf60f2e92cacc680c46c06474fdd52cf
 65814829,Lioness100,498927027,jampbot-v3,.all-contributorsrc,bff8584af4ff074bb2f1017f259bd1836f3dba81,2022-06-01T23:40:56Z,1120b27950e605da3b70448bdaa452a7bdf49557
 62941682,effector,235765794,logger,.all-contributorsrc,7f04d97d9845241fdc503e318a59463e8fbd5c0d,2020-02-20T11:02:01Z,02cf107b2b94d9d6d817af14a5eef7be36ed1073
-60640601,ZweiDev,162965429,thepublictransport-app,.all-contributorsrc,d760743a6553d21eb87974b8cb91813af00b1578,2019-10-30T16:19:26Z,09b84659a4bfbacd43871da2514abf3411ed2f18
 68015860,remark-embedder,321901448,core,.all-contributorsrc,ab2da142c3cddc6ba7d46a18a46cf3fc6f7f6823,2023-07-05T20:12:22Z,1ae33aaa644bcbbae49bd7baa08ab0bf9769b499
 1726079,inada-s,248960851,gdxsv,.all-contributorsrc,e6e67f4323fdd632985bd56a9460dcb6810f2a14,2023-08-13T10:09:11Z,d926ee60aa09ebbb697ac464add524c826d81cf2
 106013079,ka9an,504246498,vsa96,.all-contributorsrc,663865f0efda9a682878e0d044a74b62fbf4205f,2022-11-26T19:23:39Z,1bcb18ad54e061a39375ccd48760ee953fb21d44
@@ -4301,7 +4233,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 18444797,rust-lang-cn,586950536,rustlings-cn,.all-contributorsrc,6c170c2c21a25ccfbc4687e6cfec824177d456bf,2023-01-05T14:28:02Z,659c289b72b166f09faae8e1f327ddce3994b52e
 88749643,Uvacoder,435099444,web-apis-test-cards,.all-contributorsrc,4180475be6f3fca40c3c02247ad638a2985412ae,2021-11-23T08:23:31Z,64d18e7904258686541152ddf8d3dabbaae54296
 14643446,hirezio,378508299,single,.all-contributorsrc,0995505f0ea5a11d2e2f8543529aa77d8084c376,2023-08-25T20:45:59Z,58fd8cd6ea5d298269f97aa6309191d7b4ad5b9d
-32297579,AndcultureCode,284683974,AndcultureCode.CSharp.Data,.all-contributorsrc,ce68daa611889372bc151ea8f928086105ca9945,2021-04-29T11:29:14Z,68c32dbba2d144bc2bb25aa2d79c07cdaa4bb0b0
 17745843,CodeLinkIO,253296493,go-cloudfunction-auth,.all-contributorsrc,9a99670eca114b23d7c72de3ccb0861a9e1a7c90,2020-04-06T10:22:44Z,677fc0471d5ab2be7d381bc54c76b0a14073ec8d
 72561869,SOPTAndroidAdvancedStudy,403072894,Blog,.all-contributorsrc,0d9c5477c9bfdb67e2eb3192b13215f301d5e0c2,2021-09-04T16:36:30Z,682a6c0982be8a8f652f7a3d5a0ce8865956b75c
 54479676,JayantGoel001,361374703,CodeChef,.all-contributorsrc,05f77776e5045ee5abb472a80d44586221f27569,2021-07-30T14:49:02Z,61d2f7547f0c1ddc66ff7a29d3459b84f937f45d
@@ -4331,7 +4262,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 1926984,dwmkerr,93947162,effective-shell,.all-contributorsrc,bd5e6ffb819818553168e625660d1658c8ca6629,2023-08-14T16:14:05Z,f886989cbae481d1a9b4500ffc13fb8f672e3204
 18086180,mansenfranzen,351019317,autodoc_pydantic,.all-contributorsrc,a47b11ef7d503793e4371c572fbfffbe0b9c3fd5,2023-12-27T21:46:45Z,90b4ed4f07f18c01684d853d69cf636e4c87526e
 95156711,TopCli,184546812,Spinner,.all-contributorsrc,d0083c6bc7b061deb3f81dccc120ce884920426a,2023-08-01T14:31:41Z,59459cc408c68cdcabbdca1911f62a96f4dfabeb
-32297579,AndcultureCode,204119975,AndcultureCode.Cli,.all-contributorsrc,f5f8309ac80c1b953a1961e7177dd9c7efb9cef0,2021-07-01T20:07:57Z,1a747e829a22f4f1f778a1fbfae4bf0b14042a3c
 69102550,Ritwik2994,325769165,masterPortfolio,.all-contributorsrc,2b3b46ab534ed9c96208560a1ac2659036e15bbf,2020-12-31T09:57:28Z,4cc54f665f783552de4a923bf7cbff90d38e8865
 62281618,khushalt10,325346350,masterportfolio,.all-contributorsrc,8c0bad86e82cc2cc92bc4a65c77ce15057f56f55,2020-12-29T17:24:57Z,4cc54f665f783552de4a923bf7cbff90d38e8865
 4002137,akameco,118285260,find-css-classes,.all-contributorsrc,0848eb380df1c867506f587509712732f281ee0c,2018-01-20T22:18:21Z,5bf05a39d04e10a3ce9fa8ac5b50f10b9cd225e5
@@ -4342,7 +4272,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 52297642,questdb,19257422,questdb,.all-contributorsrc,681205553996ba45eb6c8e9416ea8e64534c5441,2023-10-03T10:24:54Z,19d54027d24889dc3f057e1a1af500bccb2bc8e3
 65528542,stimulus-use,264849287,stimulus-use,.all-contributorsrc,66c46b78a821d5c22230da525f4ff9055d34c048,2023-01-25T14:55:57Z,e186cdc0ee98425fde976f3be90baba1bb628fc3
 10438542,OHIF,44164233,Viewers,platform/core/.all-contributorsrc,08ff214ea69a67aae995c393162b532bfacf62da,2019-08-13T19:36:46Z,f8dc5c140af06450d2636e7a9dc49c4367171b49
-18304793,alan-turing-institute,155712190,the-turing-way,.all-contributorsrc,644f434b997a08a3df0455019c8fd03bcfe2f44c,2024-01-03T17:22:58Z,6a25bde6c37a2ecd172e803dd184e632a69181c3
 97908131,aleios-cloud,203430138,sls-dev-tools,.all-contributorsrc,2da92e44578ed07ab938c653cb5d5b9552ea6a7b,2020-07-14T09:15:33Z,a2fa267a84b3b9cf2b8ad6bfe26077e45957b684
 3748658,mathdroid,244649309,covid-19-api,.all-contributorsrc,020ad800b8c0657b74b3ee0ef9dbdf89ae47b2aa,2020-10-18T12:15:52Z,b7e2f30ed197b21d643cad98a888c9313ce6ddb4
 12077198,nfrechette,133742035,acl-ue4-plugin,.all-contributorsrc,c4691b6e4d58a7ac4036d4313ef49e9baa6486db,2023-01-21T02:27:01Z,b6b603d1fe4755cfa927371a0fb48e5c0d7eec66
@@ -4350,7 +4279,7 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 14924622,DevNulPavel,230109819,rust_examples,RustScan/.all-contributorsrc,1ff8cc58188540b7706bf3ab44c7c6ca85964b25,2022-01-05T13:46:10Z,8163ae9cf89971facd58599099f48259fb6a7345
 53077722,retr0-13,469385211,RustScan,.all-contributorsrc,5526657d8408261f5e6da65d4f2175b07ef52860,2020-10-17T22:44:22Z,8163ae9cf89971facd58599099f48259fb6a7345
 82864904,rohankumardubey,550810434,spotify-tui,.all-contributorsrc,6db38fb19b72b7c2e32482deb9bbe76989f3b5a4,2021-11-17T20:27:31Z,b25e946be68efe486160fead1ced1a4b51d3a3c2
-62761379,ansforge,554235154,DIM_OHIF,platform/core/.all-contributorsrc,08ff214ea69a67aae995c393162b532bfacf62da,2019-08-13T19:36:46Z,f8dc5c140af06450d2636e7a9dc49c4367171b49
+62761379,ansforge,554235154,DRIM-M_OHIF,platform/core/.all-contributorsrc,08ff214ea69a67aae995c393162b532bfacf62da,2019-08-13T19:36:46Z,f8dc5c140af06450d2636e7a9dc49c4367171b49
 42310747,Zamiko,329477960,DeepLiverSegmentation,webapp/Viewers/platform/core/.all-contributorsrc,babf06957ff4f37de74cf45a398c394dbc4a4d52,2021-02-04T04:03:37Z,f8dc5c140af06450d2636e7a9dc49c4367171b49
 115742401,B2Bbamir,560913028,OHIF-Viewer,platform/core/.all-contributorsrc,08ff214ea69a67aae995c393162b532bfacf62da,2019-08-13T19:36:46Z,f8dc5c140af06450d2636e7a9dc49c4367171b49
 13033307,EazyFTW,315141114,covid-19-api,.all-contributorsrc,b2ba53023816fcf8170f29725a121b6566918c5b,2020-11-22T22:03:18Z,b7e2f30ed197b21d643cad98a888c9313ce6ddb4
@@ -4393,7 +4322,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 29013584,wangcunxiang,372365500,Can-PLM-Serve-as-KB-for-CBQA,.all-contributorsrc,ee2d46450cf2c824a80e2f354f652bf48933d5c7,2021-06-11T13:00:57Z,b6a151e60ad65530d382c4d37eb4885d0f770138
 2010360,usablica,8686855,intro.js,.all-contributorsrc,7361c5749eb593244d1f10b8676ac9a23b1ae4ea,2020-10-17T10:32:17Z,c136582ebcb72df2c448ab6178a39375edbf72d9
 13204332,youngjuning,128799757,wx-promise-pro,.all-contributorsrc,6dcd344d09331bccaf2f6427f0753969e3c5ed99,2020-10-10T06:39:21Z,a37c89e24e7990c1dd21fbca91f9676b061c9566
-82196,benphelps,528313152,homepage,.all-contributorsrc,f3a22b057bd39096d092e6b8d91996e2f5497906,2022-11-06T19:58:47Z,f2d28077a7f21bb75d58bbed9df727451293d9b6
 115784313,kkrt-labs,545531678,kakarot,.all-contributorsrc,2fd319f39617a232fe24ed0e5f811d857efb574e,2023-09-13T09:06:18Z,2fc512696a4c9467a47ba0508a3698a1c84ffaad
 78930063,floccusaddon,60434915,floccus,.all-contributorsrc,5cf46b751a605857ff6817ee9cac767c43ec9a15,2022-08-04T11:51:47Z,9bbfd761bd67018b0b8469406b37949f848d911f
 12791515,kissartisan,337058178,advanced-react-hooks,.all-contributorsrc,1c0aa20cd7124d14a72aee93f61b590d02b7172d,2021-02-08T11:46:45Z,ef6eb129b482e0a29ebc5ed3351119a467cbcb8c
@@ -4521,7 +4449,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 6223070,mathcale,247195084,coronavirus-dashboard,.all-contributorsrc,054f09726fad5e361c9284b7070d2f0fa48659f2,2020-03-15T20:28:51Z,6bea369987dcbddc31dcd411d1a29bdd6560daf7
 45880922,truffleuniversity,184660509,resources,.all-contributorsrc,ea7d8dd0a9c9900820863eb6e5c8373a51f1a877,2019-08-25T16:59:23Z,6a6bdcd0d64c845c84aefbbb8baf9c7cb6b3c6a1
 12614072,vtex-apps,179352533,rich-text,.all-contributorsrc,71e18304dce45fb505d1496ece38554d2e1336ca,2020-04-22T21:25:21Z,67a1434ce77c5e2e174a378c0930a57bce84f28e
-2768897,codefordc,21773181,dc-campaign-finance-watch,.all-contributorsrc,2e35134c8f34140f284cb18ce80451da5a62a6cd,2017-08-01T12:16:46Z,69f990d91d03aaf36401e7cfb5f4a687f9118d29
 37160072,getspooky,291254916,Reactrix,.all-contributorsrc,6dc6dea4488ebbe0cc19dbadf84a5b86764e2ccd,2020-09-16T19:49:49Z,6891c21bb68ed3bfb98830d66f893d63a5f79a64
 13730460,Abdirahiim,248637273,covidtrackerapiwrapper,.all-contributorsrc,280eb5cc27fb04f64e319a2a8b80d35f1e88cb6e,2020-04-07T12:00:44Z,610478c3a0201e76ab53f284e624b22213d0603b
 137007529,Learning-4ever,655436770,java-design-patterns,.all-contributorsrc,5b147b00367a500e8dfeac882d4b0d6a0540c6b9,2023-06-17T13:21:26Z,6cb846b98d27740c9e5071ffad59a7344b824941
@@ -4609,7 +4536,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 1064582,alexzaganelli,329119263,strapi-plugin-email-designer,.all-contributorsrc,04bf03e14f453bb6962cb460f220a25eefcd5858,2023-12-13T18:14:54Z,378319412239993fe322d28a9a4075931854bb07
 28526760,sqlkata,90608506,querybuilder,.all-contributorsrc,3b3edfdc9c2ac3e08331bdb387b75430d6a3669d,2022-07-24T08:03:55Z,9ff06168fbd77fb56a8049dbc53c25e02343c426
 34237651,muratkeremozcan,519480515,bookshelf,.all-contributorsrc,457b59897ac76dd024c80ddf007f4c499baae6ed,2022-07-30T10:02:55Z,c9d215c2946bc96ac73aa17b78113085fc6cca2d
-7280695,Laboratoria,90423733,bootcamp,.all-contributorsrc,a21bbd449390f541a6022018f9fcd78c0e617c89,2022-02-01T18:30:36Z,8da29a4bd4182de1f5146c40dc6aed5f8833a725
 9950313,nodejs,252568745,examples,.all-contributorsrc,867350f94a4910d3cc6dd5dd1df8b4df536e04b7,2020-10-29T19:07:57Z,710134079ca285987005425b830af0faa968f017
 8136211,ehmicky,201104057,nve,.all-contributorsrc,9950bd7a69f4b88d563a2a806a978d212368c906,2023-07-13T23:57:30Z,ce9b3e251821c5f454c658c22211f7fa54a27fb4
 6863750,priceline,97530717,design-system,.all-contributorsrc,1d1752dcd1c17b44990b94bbd951c03c6d541dd1,2023-09-15T20:39:59Z,337a1987d91f841847c9a478748687cfb30094dd
@@ -4648,7 +4574,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 15868458,zhaoolee,228135723,v2h,themes/next/.all-contributorsrc,d3dd405c03c7b7bb74edeb06fc7914bd2cf95fd8,2019-12-15T08:30:42Z,5d3d232278f9cac8c417a6a7e5ec08919a699f59
 18672345,o0pk2008,182230554,BlogFile,themes/next/.all-contributorsrc,53b384f769dbc53c9bbec6e88f1912e41c91343d,2019-04-19T08:58:59Z,5d3d232278f9cac8c417a6a7e5ec08919a699f59
 10444611,cyddgh,186816490,cyddgh.github.io,themes/next/.all-contributorsrc,c2a86a605d25ac1bd2d02d40d35227c247475032,2019-05-15T12:12:04Z,5d3d232278f9cac8c417a6a7e5ec08919a699f59
-86263884,eba-expert,662279884,mautic,5.0.0-alpha1/.all-contributorsrc,eea15cf655f4b7b9bc2b65091ea8b22b0e70fac8,2023-07-04T19:08:29Z,8e500fa281491b116159a39ac2403e2aefeffb23
 81020166,jreleaser,316752534,jreleaser,.all-contributorsrc,95f2efc2bbee7ffdd9d88370e70add13b6906828,2024-01-13T20:54:01Z,a0cfe657006799bcf90bed87c34092e8be54a189
 48552948,qpv-research-group,108767583,solcore5,.all-contributorsrc,a045c3752269516602bd04997529120f4fcc9d85,2023-02-13T05:40:07Z,0f61c811bf87f23a0dbd8ddae8f7b7ac71bda06f
 114948755,NineteenSevenFour,603749825,gate,.all-contributorsrc,cb368ade5cdef23b76ef4ca336df0f40a44354bb,2023-07-09T20:27:19Z,16cb2a5a86c4d722c840d2511d7b908dbfd260de
@@ -4749,8 +4674,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 16155781,Correia-jpv,454058421,fucking-awesome-raspberry-pi,.all-contributorsrc,24ba34d978df0c27805f0a02b25736bb8f521fd5,2023-02-07T19:23:21Z,454f1d5d25cdac45e8d8443a4e6e7c0b7c54ba8a
 49996085,testing-library,163549691,testing-library-docs,.all-contributorsrc,c5a593f0d8c0e1ee8124ff92b34fbe81fef56a55,2024-02-01T17:50:33Z,b3e0b4fce72919876a9b0e420a8a6f52425ab055
 46365891,keonik,378040635,prisma-erd-generator,.all-contributorsrc,91059b8b603bf1669ed0797857fe7b406d6b5335,2023-11-08T15:36:36Z,ba36a3cdff5a42691d7e55b89b8e9ff5f6e08cb6
-30233189,AlexisL61,572627033,JackboxUtility,.all-contributorsrc,06e83eba22d2522f749cce971b8ed51b33116bce,2023-11-06T20:19:02Z,515abe13c4febf50dee0e93af56a8ac2cd6ade00
-136061549,sammyfilly,667941034,fetch-git-docs,.all-contributorsrc,ce4ac86c125b6e344e53cf4f17980a00fd447e04,2023-07-11T14:34:28Z,12a68806cbf656d6e415baec02680c5783845e19
 24504795,azran4u,381819234,ngrx-client-updates,.all-contributorsrc,d937cf394193e4e828ef1b9e98f174c0af96e7fd,2021-06-09T13:16:34Z,19516443119cae619afbdd940ec3766620d91eeb
 24504795,azran4u,374213953,client-updates,client/.all-contributorsrc,e94b2e41b5e6f9f79399ac99b65b694fb0c0fcf2,2021-07-07T11:09:24Z,19516443119cae619afbdd940ec3766620d91eeb
 24504795,azran4u,374213953,client-updates,hasura-client/.all-contributorsrc,327f6f483d37d18d42b069a5e3b03446b8709768,2021-11-12T09:01:55Z,19516443119cae619afbdd940ec3766620d91eeb
@@ -4802,7 +4725,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 136061549,sammyfilly,656517114,websocket,.all-contributorsrc,1c1b5a2ea19803e81d06ac6534fe8655fddd4e3d,2023-03-07T22:06:43Z,9cbf69cfebeadfa2413f40320c377ac9e2a8af42
 19859579,pearcircuitmike,458348953,test-vercel-ghost,.all-contributorsrc,2bc99c27724be46d3c80905bab297ac32c5dc267,2022-02-11T21:44:05Z,9cd967a8b25073a35c0fd54792363a62f87b1cc4
 73094777,markjohnnah,672439680,clean-architecture-manga,.all-contributorsrc,77e83c0ee2f090c1ca07fcb4b2e28bd9ef0d4b15,2023-07-30T05:00:09Z,bd71bbe304e1f0de47b09e4b70ebda0a40f6a687
-137917028,smartOlaf-developer,662238586,create-react-native-app,.all-contributorsrc,1b0323a13fdb6c83c3294e71d28f4d7e9f21252c,2022-04-22T16:36:09Z,35f95584c578e5e3126572a448b1298ccf468808
 112583732,actions-marketplace-validations,569004830,repo-sync_github-sync,.all-contributorsrc,8c88ca2562b11d86aa8565d718837c175d9f8123,2020-10-06T23:59:25Z,6e3e34c4b3a3a314036290a6b7b71625de0f0ef5
 128012391,ast-security,657840047,InfoSec-github-sync-2.3.0,.all-contributorsrc,148dd9a680d79b72fc96aa6ebf1528bb664db6c1,2023-06-24T01:47:00Z,6e3e34c4b3a3a314036290a6b7b71625de0f0ef5
 138491857,palladians,646102387,pallad,.all-contributorsrc,cae95a17d4e0e6ba1d27b0c09a79fdeaccb4fcb4,2023-12-21T08:16:03Z,a8bfb25bbb1931a4cad49723e4a39919d666ed4e
@@ -4879,7 +4801,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 48355680,roataway,174540302,roataway-web,.all-contributorsrc,d690529432a9031c3b344e645c1f8f5a32b259f9,2021-11-08T19:06:01Z,73f0010e04c4b19f3675bf58814bf046d0f3b579
 10043882,codsen,331415235,codsen,packages/generate-atomic-css-cli/.all-contributorsrc,4f9af82fdaf23cd815dc854a815363f529350089,2022-01-22T20:45:29Z,6cfa0f912370a6e09d9febd4b7c171fd9139d43f
 54535378,antstackio,202147719,lanyard,.all-contributorsrc,ea3ad504e152ae345a71d87ba55563d015ae4fa5,2019-08-16T06:46:01Z,70d755d6ed6cd870bedea95ef69e027b52f02878
-4687636,elementsinteractive,535402972,Noteup,.all-contributorsrc,e0afa97c1aac823fc6a9d30132f392e084dbef3b,2022-09-13T22:58:54Z,6f5341ee67b8003c532535b2774ec4f6e260c891
 3335181,JoshuaKGoldberg,653225651,tidelift-me-up,.all-contributorsrc,427ee487e5b08f6b9c81a5d15fa070434105af4a,2024-01-17T06:59:46Z,b9f58d1d8ed73b3741f25fd5098abd73810c017f
 17424434,zhangyuang,195779331,fe-dev-playbook,.all-contributorsrc,25e05a52b4f9a6b5c039f2333d0783a5a199529b,2019-07-31T10:46:25Z,6cd485f01728f9f8820c9e06ba6551592cb9ee15
 13099512,frinyvonnick,203947335,react-simple-infinite-loading,.all-contributorsrc,0fb2ba70a43b5728f62bbecf06b155e329ecc225,2019-12-09T12:28:29Z,9d4f7190feee75e96486b2b754f8b6cbc080f066
@@ -4983,7 +4904,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 3495264,msrose,177233233,name-battle,.all-contributorsrc,c1ab1c08ec9143f7f68c31217b60b1778ae87e8b,2019-03-25T01:23:48Z,72d8b62090dee2ec75520155755962934f81c0a1
 5823027,welksonramos,54286355,flags-brazil,.all-contributorsrc,9e764274ca5442c8215db1c8183f5d744cc1da4c,2020-10-03T02:18:57Z,762647a017d6320134e3ca09882d12ce345a5ed9
 38152917,liebe-magi,229229481,pyzaim,.all-contributorsrc,37522d20f954176084e78d8df20c52e49540ec2c,2022-09-07T03:09:33Z,5998873361f32c95837109eaaaea5b270e9579af
-62069082,modzy,367102623,chassis,.all-contributorsrc,7428dc0330c77d5802734634fe43c9d121a5afdd,2022-10-28T21:02:09Z,71a38f322801bb8adbc607061f33e975c7e2585c
 65753336,denoland-id,268388403,registry,.all-contributorsrc,a873a963b3d78547309a81934de8cbb248faaff6,2020-06-01T21:15:49Z,7113944a6c5de7b708f86a768bc53a6577133c34
 28681147,sigdotcom,193290037,mstacm.org,.all-contributorsrc,d35e6f71908d83c45896fbeafe73e4ddd8cf51d7,2020-09-09T21:59:27Z,7586a12c0f0b348618bc240f61b79b4ef99c0909
 4348291,pushbots,111958341,pushbots-react-native,.all-contributorsrc,98abcf7d5e7b847272810a5818dd9b629abfcf2c,2020-04-12T12:37:31Z,6e02dc61816cb904c129e6933122b0f0f1028f2b
@@ -5094,7 +5014,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 9309050,kasparov112000,477419247,angular-ngrx-material-starter,.all-contributorsrc,274410e18b4ae8cfe700b65acf7cb575eaf8cccd,2020-10-23T00:29:56Z,f3726d9ed0f24c4f8eb5e564bce6099837a0f8c6
 97790981,Atri-Labs,479901156,atrilabs-engine,.all-contributorsrc,8d530486a6c8517b39ab94eb0759a0cb07f18fd9,2022-12-22T18:03:05Z,881aec5a3bfbae59c0d5c1f2756d6ff5851fddcf
 449296,beeender,168094063,Comrade,.all-contributorsrc,0af48f9353dab89af621f345f9cbd7999da26f5f,2020-11-12T16:22:16Z,a440a3b72dcec1943e1476c9c568bf6fab069ba6
-29612832,katesky,319436920,angular-ngrx-material-starter,.all-contributorsrc,59d059703dd30e11ea1303f726fffaa6d938675e,2020-12-07T20:31:34Z,f3726d9ed0f24c4f8eb5e564bce6099837a0f8c6
 2153583,alfredoperez,313107225,ngrx-examples,.all-contributorsrc,fd19b5f602707d5bdb6fa9b8d39bd2588877b5f0,2020-11-15T19:30:03Z,f3726d9ed0f24c4f8eb5e564bce6099837a0f8c6
 4238668,HernanNET,329050146,Angular-dashboard,.all-contributorsrc,386b2929eaa91953d257be1f9bb48c9dbfb0a018,2021-01-12T16:44:40Z,f3726d9ed0f24c4f8eb5e564bce6099837a0f8c6
 14150061,datmt,372191285,angular-10-starter,.all-contributorsrc,d9222d72edc6110e7cd71a703861cc6ce7628bc2,2021-05-30T11:02:33Z,f3726d9ed0f24c4f8eb5e564bce6099837a0f8c6
@@ -5103,7 +5022,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 94549,graysonarts,409809249,rust-gpio-mqtt-bridge,.all-contributorsrc,ebaaf22ea930bf08ded396eee3a63d4f52235d3c,2021-10-01T01:39:17Z,0d128be584c75b7e6b8929ccdad0f2e12b9ac4ea
 9265,jcoglan,351818463,rustlings,.all-contributorsrc,4ac70a99aea688a629e5d7ef99bb8686fa7f6301,2020-12-15T07:33:47Z,1549aa458b35a9b3d6f5fbf3cb2bb9dcc57cca4e
 66482380,isar,271409073,isar,.all-contributorsrc,41988e4fd6810c43d0a21fa9a6d3423b6f017916,2023-08-19T22:24:36Z,8c6f72fa2b0551b5f25054030ef3c5fa5c4b45eb
-72946059,AsynchronousAI,663168750,roblox-pyc,.all-contributorsrc,6c00b01953c207b762ec8821d94d07353813a52e,2023-10-08T00:38:51Z,4599aa6e723cc0b07aea8f5561affc5063020be7
 61285,mamantoha,86991509,crest,.all-contributorsrc,51cd110ca6e92d84250de254074cef6623bd7f76,2023-07-26T08:56:14Z,282f88387a997088543659016e74bb2020ba7c24
 1758606,rezafaizarahman,378920491,arch,.all-contributorsrc,1cab029f4f40713fc01d32b6d3cb4716cf2c89e2,2021-06-21T12:19:09Z,20edbcc65fc1ef1735027297cea1f6371ff93896
 17909473,ministrudels,624973757,rustlings,.all-contributorsrc,176fb7c447e9310c5c5ccc511ee8f61ad14adc9b,2023-07-04T09:57:31Z,37b86693ee9e9708dbcf5371c53a665515f8437b
@@ -5184,7 +5102,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 138952259,affcoder,664203735,messi-we-love-qa1,.all-contributorsrc,68eac71fe19adcf1ec9a87cb7f41e3842840a797,2023-07-09T08:23:40Z,f0a85f1263aac3adac39e9263bc04064772d5cfd
 92602528,tristan-derez,675134258,astro-portfolio,.all-contributorsrc,6e985c846bd51376d67967689938425a0b50f40e,2023-08-05T22:36:11Z,07d668d75205f12036842685aedf6894f676d22a
 25280164,kareemalkoul,499204268,MultiMedia,.all-contributorsrc,223f13098622300a15cfd4f269645bfedb1b9ed3,2023-07-26T05:55:36Z,2a513dc2769e173d7a5fa35f15114dd46cbe9781
-22371492,AtomScott,433316752,SoccerTrack,.all-contributorsrc,433a43d443e6f7a989532a6360336fd8a160780b,2023-11-02T01:25:48Z,a69fb4860dbab3c2caaef220140865dedb8508a0
 67116787,tj-actions,286065192,auto-doc,.all-contributorsrc,166829dc6bb849cd55100e9305088303883f53ab,2023-09-19T16:42:46Z,ad912cc61821b7568030df041266d1f294360a48
 69191779,quarkiverse,296028353,quarkus-google-cloud-services,.all-contributorsrc,b32cc2dd10d385d6c1a4de414fef68f4e72742ae,2023-09-19T09:21:40Z,b261c5a2125cff124f76dbecd1a632bd3551e3ef
 139483859,the-turing-way,155712190,the-turing-way,.all-contributorsrc,319e4f6f96fe0e853af9a752a51cefce2a467f98,2024-01-03T17:22:58Z,6a25bde6c37a2ecd172e803dd184e632a69181c3
@@ -5192,14 +5109,12 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 1106995,ShyykoSerhiy,46890536,vscode-spotify,.all-contributorsrc,a4b5237984c4bba22e6acd16771b78bb3f1157fd,2020-11-07T18:46:18Z,96b0f16b0281b0d7ef74b8c9c54986ac95e838a2
 52334437,Divesh2201,388871418,divesh2201.github.io,.all-contributorsrc,1cf4547912e053418dd36fbc9d68a5817990cefd,2021-06-24T15:48:14Z,99cc34487c7de40996f9b5abe6699662dc34eaec
 42775469,Arch-Storm,665573168,homepage,.all-contributorsrc,f3a22b057bd39096d092e6b8d91996e2f5497906,2022-11-06T19:58:47Z,f2d28077a7f21bb75d58bbed9df727451293d9b6
-59908165,laststance,125725943,redux-middleware-less-architecture,.all-contributorsrc,31ec0ce3d5e918c841b093816b72df8699a87c1d,2018-04-02T07:17:51Z,158f56bae3c8d926378e7385868045cbfd10a69b
+5501268,ryota-murakami,125725943,redux-middleware-less-architecture,.all-contributorsrc,31ec0ce3d5e918c841b093816b72df8699a87c1d,2018-04-02T07:17:51Z,158f56bae3c8d926378e7385868045cbfd10a69b
 139252283,wasteofplus,663601938,wasteof.plus,.all-contributorsrc,e764c66f942c973ce05f998d8ec37fee09956506,2023-11-27T13:12:50Z,4b688bd7f1df6f0bf00769f5b354c958f9314e8f
 141692874,circleci-tools,49353429,circleci-cli,.all-contributorsrc,5c47b2d8970b93769b8f21a0baedc9b8fe9fef1f,2020-08-27T06:17:23Z,265d201f0dd42c507dbf17fee35e91363deca5fb
 28388442,TomerFi,212595349,alexa-skill-shabbat-times,.all-contributorsrc,19f01c89fbc5eab76cba16a432b84d7d80c3ff6b,2023-08-07T13:41:38Z,2d7df3af6262fe88772b5b75ac9ab4444c223a7f
 627562,bpg,404135384,terraform-provider-proxmox,.all-contributorsrc,ba4b8105267fca5ee04b671502436a407a5a2c89,2024-02-04T05:39:41Z,a3b7eeaef52592d1c39a2764f1f89cc7a80d61f7
-129228379,vlady0505,631184051,Cordova-samples,.all-contributorsrc,df841277b245d57f06587a3bfbc796f3df584330,2023-04-22T07:54:38Z,362fd1dda4e4c610da5b7cd29914b005a40fa3ba
 11188190,chrismejia,677192317,anishelf-with-friends,.all-contributorsrc,9d2bffbbf19dbea396e23de4000166d30caae74f,2023-08-11T01:07:54Z,37218afd98de07e8da1395e86ff01d0d37517ae2
-45264458,abdelhamidbakhta,370667929,token-vesting-contracts,.all-contributorsrc,768ddccf158c3f44576c910d82048a4c3295f8b8,2023-08-09T17:01:21Z,5bb1a4ca60fb8ad1b0da9638bcfce91a9906348c
 3633137,atapas,247970337,covid-19,.all-contributorsrc,1e4aadadbfeaa29cffe62ffbcbaaa91cfc3b12a5,2020-05-02T07:00:42Z,d059172ef333e899888283b77518c8ad6cfb09d6
 23706155,givebloodorg,34863210,doesangue-core,.all-contributorsrc,f5a70334f06b3882051f1973e75ecef4914b21b5,2017-11-04T19:44:46Z,b40b419bf7a677ff96e38f5876a263ea972a1e2c
 45092543,unbanksytv,373603870,livethelifetv_ghost_,.all-contributorsrc,9367da03d4b5b10edf3110437398ad26238c3f22,2021-05-28T08:58:39Z,bec645d0e122c8a32087d817a1e6d6da17d3d222
@@ -5216,9 +5131,7 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 10321085,lazyplatypus,379016682,next-cms-ghost,.all-contributorsrc,9367da03d4b5b10edf3110437398ad26238c3f22,2021-05-28T08:58:39Z,bec645d0e122c8a32087d817a1e6d6da17d3d222
 10321085,lazyplatypus,379017906,next-cms-ghost-v,.all-contributorsrc,140dbe5e7d4ce9c6e41f9beb912b0f0dbe5c01bd,2021-06-21T17:52:15Z,bec645d0e122c8a32087d817a1e6d6da17d3d222
 111233832,Debu976116,563024013,UP-FOR-GRABS,.all-contributorsrc,87b1e925592b1c91b842aa1d0ad8322aca77e1a3,2022-11-07T18:48:03Z,9412c1383443da6358e5af50282d7fae06ec459f
-136061549,sammyfilly,663958581,starkgraph,.all-contributorsrc,d0f2c12e214460e65e9c2e7e282954dda437afb7,2023-07-08T14:37:45Z,9412c1383443da6358e5af50282d7fae06ec459f
 402000,face08,425687790,ts-axios-imooc,.all-contributorsrc,65938e6961366d39f7b8fcd55fda52c435b578ad,2020-07-05T14:50:01Z,a47c31e7d6e383de7855eba08e35f622a6e4db23
-142051913,build-with-me,186319296,devtoolbox,.all-contributorsrc,01cb0b25c780ba497f8b4ddf4c7aefc7179cd1dc,2020-01-02T19:16:05Z,16eb4438e6a0ca49252f234bd7beee7577ec7d0b
 13096220,okjuan,333667201,spotify-extension,.all-contributorsrc,d0922711df14a698735123cd439ebbffa503e354,2020-09-08T10:17:08Z,379c1e74620a572394bf4c40c5829f71504290be
 108726281,Tominne,667225143,Portfolio.github.io,.all-contributorsrc,84feb69fb9fce7dfe65378102c5da2f7b7ba0789,2023-07-17T03:00:45Z,4c0116542d819dcad46b71e73983e5b1fde89161
 60052718,lumamontes,666948602,astro-portfolio,.all-contributorsrc,78183054f8a2333619ac1959c8879bb62f2f63a4,2023-07-16T06:03:03Z,4c0116542d819dcad46b71e73983e5b1fde89161
@@ -5274,13 +5187,11 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 80285001,nextimecode,677913549,education,chakra-ui/.all-contributorsrc,bff8d917f5ffebd17c9a5fd5a8dde92479ff52d8,2023-08-13T04:18:53Z,f41e7fc3b93226e8de9d0c4c36a76b64227458dc
 75218194,sergionicolini,670279616,next-saas-starter,.all-contributorsrc,6f4e05558cc0fc24c27969cc6bbe657755fd50ab,2022-02-11T23:01:00Z,539d10bc50a482009a640569a9d6fe7264b441c0
 138388418,rdmusrname,671230665,locamodel,.all-contributorsrc,319d8045a378bb5cebc13371cd8786970e6fee3d,2023-07-26T21:03:33Z,539d10bc50a482009a640569a9d6fe7264b441c0
-3335181,JoshuaKGoldberg,543918342,template-typescript-node-package,.all-contributorsrc,9456765728e200b0079da6bc7ea71c112c6591c4,2024-01-28T07:20:36Z,3de51bfb585e0f8d638ac6fed5fa89b5b54f3eaf
 23093995,subhamayd2,252668380,day_night_time_picker,.all-contributorsrc,9fc11d23099c3f498c1f7dbfda70af008788b233,2023-08-15T05:00:39Z,3680e397ae33cf27a923264b070365672c428cf2
 16606790,technologiestiftung,660601232,ki-portrait,.all-contributorsrc,d0dee6c3f39f055d1dc25522753267627ae1be34,2023-09-27T12:12:41Z,2087e5348b7e7f4c3286c85c62bfa1d4bb6c12b9
 16606790,technologiestiftung,678827247,ki-anfragen-supabase,.all-contributorsrc,46b70ed7e4c985d3b1ce280acfd94005953c0e55,2023-08-15T13:26:45Z,38bd0ab4d3f2e97cc667e91bbd09b2cf9cd25acc
 74774856,HIP-infrastructure,428721094,datahipy,.all-contributorsrc,1639cda9659b6b0509d34804d48fae755775eeda,2023-08-04T08:02:27Z,669c0384d670764a1169268f1f16eca33f7fe971
 3335181,JoshuaKGoldberg,678606396,JoshuaKGoldberg,.all-contributorsrc,df707587d68424ef56d3641aee2947e966b232a2,2023-11-16T15:09:40Z,aead598d3766aeb153ab9e795e3e623f250b5dd3
-38419084,tuist,148183411,xcbeautify,.all-contributorsrc,da4b31288a57b47226ef297b38adba63099e7a2b,2024-01-04T14:45:53Z,b904dc80d8056b2ba57c7bef783e70bf5b8a8e5e
 12614072,vtex-apps,203219365,reviews-and-ratings,.all-contributorsrc,e24aaa4fb5e9b13457971512229d9de425fd94fd,2020-10-27T15:58:11Z,8fbb55da6c9480a33ee0a0e55125a9d4cf2359a9
 79706975,ImJustNon,667605059,SBTVC_DAS_Frontend,public/libs/swiper/.all-contributorsrc,15c519ae9a336c2176d0af4738b30e625983cc4d,2023-07-17T22:38:31Z,7fffcf6f4fb476d31ca774df925bb0f3da07d009
 79706975,ImJustNon,598553877,my-personal-web,public/libs/swiperjs/.all-contributorsrc,9f25aad46efb33029720a064ea2cac36f70847a8,2023-04-22T09:17:30Z,7fffcf6f4fb476d31ca774df925bb0f3da07d009
@@ -5312,7 +5223,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 41810316,ChengHung-Wang,651911851,HappyBuilding-IB12F-Hack,.all-contributorsrc,96a51d4145b64360b4312f4ce3edbfe8c5fd4c19,2023-08-05T19:28:28Z,48e147c2ddaf4a24c37055b02813f43954751a5c
 29087647,tuax,176721106,tua-body-scroll-lock,.all-contributorsrc,48bbed044145d9f0e1375648c746e03f8e2db5bd,2023-08-03T09:17:35Z,67750bf3ffb127ab39bdb6c10d17d32df96c8d7a
 37585699,Lucasgb7,505454155,portfolio,.all-contributorsrc,1b8108fa4052f78a2c14779208b2ab9f13bce617,2022-06-20T13:34:58Z,65d3d118dd687bbaef1e1f806bb09b6a21fe80d7
-118660009,tiki-bar,662745840,tiki-capture-receipt-capacitor,.all-contributorsrc,dd8e36bcbad8ee4f2384ad494594af42b9674fe2,2023-08-15T06:01:29Z,655bd43509357375a2e03b92e1fa23a8b9b16360
 39977793,FEMessage,164103410,v-editor,.all-contributorsrc,511e0945f6c84360065368ddf5e16f0ccda36aef,2020-07-11T02:07:15Z,ea7616a9b1b434cea6d3b9edc2f9228ba0c2e530
 9693405,mukulhase,58208534,WebWhatsapp-Wrapper,.all-contributorsrc,87ee84b228d6ccdc40ea8b74c67b6bb19aed80bd,2018-05-29T05:19:07Z,9fd4ae5adc28dee5c250fb4e48c78c512c0e0d94
 71035673,bitcart,173628650,bitcart,.all-contributorsrc,c1715ed9c302b5d2c92003d172a94467b4523284,2023-08-13T23:35:33Z,6f8ac9b03253eacd6529d15e343eeeec8cdf9a99
@@ -5322,7 +5232,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 2683236,fagnerdireito,213511548,webwhatsapp,.all-contributorsrc,87ee84b228d6ccdc40ea8b74c67b6bb19aed80bd,2018-05-29T05:19:07Z,9fd4ae5adc28dee5c250fb4e48c78c512c0e0d94
 22857545,KevinMathewT,146802304,Chatbot-Tensorflow,WhatsApp/.all-contributorsrc,7a4ba5e1123999235d7774f793c341c76d76e071,2018-08-31T15:34:40Z,9fd4ae5adc28dee5c250fb4e48c78c512c0e0d94
 60743394,LeonWolber,308577426,WhatsApp-ChatBot,.all-contributorsrc,024a1ec4249d3edfafc7917df6b0ddbf43593298,2020-10-30T09:06:09Z,9fd4ae5adc28dee5c250fb4e48c78c512c0e0d94
-31586116,JaynilJaiswal,322882501,Olivia-Webapp,WebWhatsappWrapper/.all-contributorsrc,7afb2c72f7990081a435f2691c18a117ccc33271,2021-04-22T09:47:05Z,9fd4ae5adc28dee5c250fb4e48c78c512c0e0d94
 35585172,jamesMeier,407402591,Port,.all-contributorsrc,2299b469db832a4cbef3a08bedc361b4f82b3ed6,2021-09-11T11:10:09Z,e573ea74f47a7603d38e4a1a80d637f43b0bc3a3
 62423086,ngurnard,406013124,portfolio,.all-contributorsrc,2299b469db832a4cbef3a08bedc361b4f82b3ed6,2021-09-11T11:10:09Z,e573ea74f47a7603d38e4a1a80d637f43b0bc3a3
 22371492,AtomScott,433316752,SportsLabKit,.all-contributorsrc,433a43d443e6f7a989532a6360336fd8a160780b,2023-11-02T01:25:48Z,a69fb4860dbab3c2caaef220140865dedb8508a0
@@ -5354,7 +5263,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 138227276,VTEX-Code-Preservation-Pact,680671888,cloned-repositories,iubenda/.all-contributorsrc,d48b7104da70a1b9e2e2a1977b9a64a9d3fc2fa4,2023-08-20T16:21:40Z,0865d7e6a44092b0b5c69dcc3e4feb37ad93be44
 138227276,VTEX-Code-Preservation-Pact,680671888,cloned-repositories,structured-data/.all-contributorsrc,d48b7104da70a1b9e2e2a1977b9a64a9d3fc2fa4,2023-08-20T16:21:40Z,0cacb897fdae7eb83056b8915780dbd13364e21f
 138227276,VTEX-Code-Preservation-Pact,680671888,cloned-repositories,order-details/.all-contributorsrc,d48b7104da70a1b9e2e2a1977b9a64a9d3fc2fa4,2023-08-20T16:21:40Z,084bb7b996899b258850b96c74931901ef3a8503
-142051913,build-with-me,343891771,onlythemes,.all-contributorsrc,b4212fe6cd56a7c8ab30c8adc70ac42efb746063,2021-05-17T01:04:15Z,2758334519422d2ae94192054bf90bfb523ee280
 138227276,VTEX-Code-Preservation-Pact,680671888,cloned-repositories,kelkoo/.all-contributorsrc,d48b7104da70a1b9e2e2a1977b9a64a9d3fc2fa4,2023-08-20T16:21:40Z,1838d5a1fd26d50f32fd1f3cd800e5f54522b521
 18401729,Dennitz,679369805,chdb,.all-contributorsrc,46798a2bced4c53606d21829cb6c4d8c91c8c99b,2023-08-15T03:50:54Z,1dc4e2223b661609980f0af446c2e179a0cb5b6f
 26772729,LSS-Manager,249389140,LSSM-V.4,.all-contributorsrc,6acefde4b991aa05e733b53658041b6f5cef2b14,2023-08-30T07:46:52Z,d18aef8be5c934f7bed7669525694a4fe1128fd0
@@ -5419,10 +5327,9 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 65933340,seanpm2001,270846188,Engineer_Superdesk,.all-contributorsrc.json,596c94a3b6858b5aac64640f0c17b4d606c88832,2022-04-07T02:29:07Z,3cb538fb96f22a03a3422e17c84a860290a6b950
 65933340,seanpm2001,270846188,Engineer_Superdesk,.github/All-ContributorSrc/JSON/1/1-100/V19.all-contributorsrc.json,8f521a336adc9db534c8f92a637ab3ef6e6507b3,2022-04-07T02:18:56Z,3cb538fb96f22a03a3422e17c84a860290a6b950
 67116787,tj-actions,417630742,coverage-badge-go,.all-contributorsrc,ec47d349bdd5ea7f35c984f0e7ca815dc681a76c,2023-08-20T02:28:09Z,6215ce299c69bc0f99dae6cad7cbe5d2177ffe14
-437566,phocks,683567222,rustlings,.all-contributorsrc,d67084730841399466089b867bc41f780e8c0281,2023-11-16T17:16:46Z,8256c302a5e6915dad48637888b11a204d62f71f
+437566,phocks,683567222,rustlings-original-no-fork,.all-contributorsrc,d67084730841399466089b867bc41f780e8c0281,2023-11-16T17:16:46Z,8256c302a5e6915dad48637888b11a204d62f71f
 77392883,HashPals,329317884,Name-That-Hash,.all-contributorsrc,1b4633cf021906bcbc3c39a96e155e46de59233d,2021-04-18T07:01:38Z,d027cfb9c4152dda7d50642794f2585e53b5be07
 784848,talves,293606906,rustlings,.all-contributorsrc,4c72cd982b95af23d8f80e565d7b80cd3e08bfef,2023-08-28T18:06:23Z,c3df1ad013dfc31a707baf7a793abcc422af4043
-74750979,mafkn,683218489,bot,.all-contributorsrc,df35389a5f76416dcc1faf75c01967705e923c2d,2023-05-31T18:59:38Z,06eaf0f7be0c68d0ccd37902fa601a3f9211c4f4
 261962,weklica,682149177,OHIF_CodeScene,platform/app/.all-contributorsrc,828690cd3b47819adcbb0cd054afc8939e140b6c,2023-06-06T17:34:26Z,ea8f6c9fdc259d5e3772edcdc19838bdc3c8c64f
 74224909,Khaos-Labs,345073200,mintscan-explorer,.all-contributorsrc,f4113aa192c1b8e79e0525a2939044fd33d7ea65,2020-04-06T09:44:28Z,16a01a40546b13ecafde1c73c308943c3ac20a22
 16141053,Wilhelmsson177,296397756,tonie-api,.all-contributorsrc,1687d02177d00a8e1125e069d76102af64cbeab8,2023-08-27T19:34:21Z,2e79387ef8c6d981cc9c8efbb1b13fd7b5e29f9d
@@ -5476,18 +5383,15 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 87363864,No-Trade-No-Life,668906267,Yuan,.all-contributorsrc,68488876186ced2017789783f91efca75f43b767,2023-08-18T05:33:23Z,6f27dea0d791cb4e9a0f7f202d7f125af2733993
 17962392,gmt-china,54402955,GMT_docs,.all-contributorsrc,1670fe612e862c7585c476465ead29468ea0bf03,2023-09-02T15:04:24Z,209911ad3261e0425b063dc8a78b4a516ab3b201
 75427008,ERNI-Academy,431517770,guideline-react-project-example,.all-contributorsrc,67e1fce1fc86d07a382139b902327afdf3b16482,2022-04-11T12:13:30Z,707cd41b671e4db34a2e969c648b1436dd88e1b7
-3683116,wbollock,528669334,nagios_exporter,.all-contributorsrc,23a006a3c643b0abaecdd59e65c906aad793833b,2022-12-20T04:51:06Z,7399648ace5596c095b95448c638d6b6a9a5f3ec
 94029,moul,300344808,zapconfig,.all-contributorsrc,0d8f530c082c3d4364fad45f845aa4c7858ad4ff,2020-10-01T20:11:32Z,733cb78d2b425383d8eb776c1985d001455dd384
 19235448,agoda-com,191006695,react-handyman,.all-contributorsrc,f5f7c8b5bff5eebd05abe51648c990ca134c0b0c,2020-07-09T09:18:53Z,a7d18edf39a2b40d0ec75b70d0a064a884974abd
 30866751,SaganWorks,484052366,flutter-unity-view-widget-iOS,.all-contributorsrc,13ecbb8c1705b183eb2bab0390424fbfec14d6ee,2021-01-31T20:46:29Z,a53cbac590c5e07298786bdb39e94bf4f2ead634
-70584397,ziyi-hub,490286787,Vuforia_unity,.all-contributorsrc,93913ee494f27e80b49f5bf2bf60b7917fd06268,2022-05-09T13:11:14Z,a53cbac590c5e07298786bdb39e94bf4f2ead634
 104764206,GustavoQueenslab,518411636,react-fundamentals,.all-contributorsrc,952779ace5e016a23d2fab58426cfc34d546c3cb,2022-05-31T12:01:15Z,20a69976f0077a20a4d03754904de0a3889e2111
 64811171,OpenDebates,470173171,OpenGrammar,.all-contributorsrc,c6ab3a79d44bdf7b7acd0c0be51adcc1d43af3b0,2023-08-02T16:51:05Z,360e66d0f1370575e61de447d4596bef8793002e
 138227276,VTEX-Code-Preservation-Pact,680671888,cloned-repositories,shelf/.all-contributorsrc,d48b7104da70a1b9e2e2a1977b9a64a9d3fc2fa4,2023-08-20T16:21:40Z,1f98f28b338b6798346ef8758ed5de92f3e4a910
 52728721,kumaaa-inc,669214433,shadow-panda,.all-contributorsrc,19569cc12f3201c3a4253703acae5ebfc963d02c,2023-08-24T14:09:07Z,50100eff16a21984e4f7da32fbb34354d6d13fde
 93691,chrislopresto,37386725,ember-freestyle,.all-contributorsrc,1f9545e943eece75983fca82f231427f4168d3a9,2021-03-23T13:19:44Z,721db583e301b878f24baad61a54dee704cbbb21
 50580263,max-studio,302055789,CMT_CS_Learning,.all-contributorsrc,362f05993b949327075e7950817ae870d2d0c591,2021-05-31T06:53:03Z,71fd7e9eff01cc618f6dec750760607158df32dc
-32297579,AndcultureCode,304059225,AndcultureCode.CSharp.Sitefinity.Core,.all-contributorsrc,3f94cf3824b29f3f6db235cf76314b3f3b84e98b,2021-05-12T12:25:23Z,6f847cd0eb29a6f2c5865a44ca43138cbd52eb15
 6395793,winhtaikaung,170858505,react-tiny-link,.all-contributorsrc,eda0cbb1750cfeca7ee8d82e9d3b245b860fdc68,2020-05-23T09:21:14Z,72a29df805b93be5eaa8b6e71b1102e283b15d41
 119707564,converged-computing,644706941,kubescaler,.all-contributorsrc,5228cfd445b38c40f9a66c0df357bf0004b5106c,2023-08-23T16:20:46Z,69423e790a18e58484856dbdd8cb6799bf16cf1f
 10043882,codsen,331415235,codsen,packages/html-img-alt/.all-contributorsrc,4f9af82fdaf23cd815dc854a815363f529350089,2022-01-22T20:45:29Z,73d92b5c5c513cc795f417f370e2e9c7030705e9
@@ -5520,7 +5424,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 128012391,ast-security,657842021,InfoSec-pull-request-2.12.1,.all-contributorsrc,bc445e3186bdce6b87daf690b5e3ba56664f9b5a,2023-06-24T01:56:05Z,6ad8886bfcb1cd868e9be791eea241beffc88c03
 79974922,foglienimatteo,346301419,Raytracing,.all-contributorsrc,d38e51a5e8bb7ff5ba683b2dac31d590a516eeaa,2021-05-18T16:11:51Z,6185b61901837c8060645da47b1222c9d907d1cc
 6827931,Ragdata,686798907,repo-manager,.all-contributorsrc,fe5b56a3c2fd7afae92596cbe3128cf0106f56c0,2023-09-16T23:18:00Z,8eb75b71b241777f1378922270c598b0d84ea6be
-61180760,tiki,662745840,tiki-capture-receipt-capacitor,.all-contributorsrc,dd8e36bcbad8ee4f2384ad494594af42b9674fe2,2023-08-15T06:01:29Z,655bd43509357375a2e03b92e1fa23a8b9b16360
 39836423,ivantomicic,685282495,colby-headless,.all-contributorsrc,f8ea2a06c937d7f10b56c2b90e82cb8268f8aee1,2023-08-30T22:31:55Z,57f8935f4201ff4ba0cc76cb290088564f158cef
 32080997,ianbaysa,687258449,NEXTWPSTARTER1,.all-contributorsrc,d6c07f2fe5d64762be0e2a7480f443871239dc83,2023-09-05T01:49:56Z,57f8935f4201ff4ba0cc76cb290088564f158cef
 7253929,Balastrong,669562295,github-stats,.all-contributorsrc,8f4dac88babd4c5f9e1ec14003eb7d69dcdca709,2024-02-01T17:39:45Z,6c5748e27dd488e9198181a9217da4f433f754b9
@@ -5536,7 +5439,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 262436,ta2edchimp,54388022,opt-cli,.all-contributorsrc,e86bfc419f01484224f92f79f22f40d3776f5fea,2017-08-18T15:23:23Z,6ee7b8d3ba221ac6d7a19e5ddc81d9dbf31b21bf
 38172,braposo,127189259,figma-graphql,.all-contributorsrc,74786d45d323c6c56aa95a983adce317c2255d97,2020-04-03T21:34:47Z,f422e42f5b51fee4aab5c991104a7feaecdd57b8
 98977837,rbbalestrin,684768998,astro-portfolio,.all-contributorsrc,1b6d007388433a4c8f6877a2e6de7114be47e17b,2023-08-29T20:18:34Z,07d668d75205f12036842685aedf6894f676d22a
-49292621,silentnil,352086706,epic-react,react-hooks/.all-contributorsrc,d371046c87b37f40bcc8133707f60eda1550416f,2021-05-11T12:46:50Z,4154c7f1776bc5dc839b9205bf164659457b145f
 1500684,kentcdodds,243197657,react-workshop-app,.all-contributorsrc,13bdd64c493413e5dd1f94d5f0c953ac498e691c,2022-10-12T18:08:17Z,6d319d89ab426ef5dd9b0959d87f27d6dcf574fb
 4579340,mvfsillva,145943191,dialetus-service,.all-contributorsrc,87917aa50adf00ddf44152d7514e7cd379cf010c,2019-03-20T19:36:43Z,1da8fecfcfb178dacb42fd2cdc0002972df13c93
 664001,dictyBase,164950468,event-messenger,.all-contributorsrc,ec079c5457bae8e09b238a8382ee2900a5850790,2021-02-09T20:04:57Z,1c30e42d2cd5e0a32797b546957928b06823071d
@@ -5550,22 +5452,18 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 72580859,FiniteSingularity,680815050,obs-composite-blur,.all-contributorsrc,a8e323a0293da7828276a6023d016b699895d045,2023-09-25T00:36:02Z,deb5d20fdd5dcaab47a2b0a9c44fd0df62fcd608
 69191779,quarkiverse,305535476,quarkus-logging-manager,.all-contributorsrc,26a20c809d936109bdb696605605948970b675bc,2023-09-05T23:34:34Z,3b3cf627d7cba7ed4652c158a552e6ca9417a80d
 67154703,audiotool,688396063,pasta,.all-contributorsrc,69c1998ce166e326fe1c79df84ec4962a6d23a50,2023-09-07T09:11:49Z,34bb1e44989272ca2f22428fa2d29a7f7fd6b878
-72580859,FiniteSingularity,687633643,obs-stroke,.all-contributorsrc,e786c86f0e2f79e31e47b512919c7d3e4d5003b0,2023-09-05T17:25:27Z,3f72b5503eca660aa78539251882635c2b2eeb3a
 18746599,cdrani,663269084,chorus,.all-contributorsrc,e56b60f4477ded8e5b95539d8e873644e3079eda,2023-09-06T00:59:16Z,5ac7ec64abbf96ef2e1a7b3610b585b786fc38bc
 20900080,iranandroid,452409029,Flutter-admin-panel,.all-contributorsrc,8d7f9e3b226db142f404308ee03d2619f44849b1,2021-06-22T07:23:48Z,8a6e5c73d003b46200626bb341ec7273ae0c23f8
-136061549,sammyfilly,687048746,Grab-up,.all-contributorsrc,43ef93d78c4e39f48b73d52b0c38030eac690587,2023-09-04T13:48:08Z,9412c1383443da6358e5af50282d7fae06ec459f
 105504239,chayanisdev,689015096,dhcbuy,.all-contributorsrc,df35389a5f76416dcc1faf75c01967705e923c2d,2023-05-31T18:59:38Z,06eaf0f7be0c68d0ccd37902fa601a3f9211c4f4
 6154722,microsoft,587965862,finops-toolkit,.all-contributorsrc,f06f23076fca2aeca61481d097c53757fbb2201d,2024-01-27T11:52:13Z,619ef1e78174ae9790da5c8d8bddeea3433dd0e7
 69191779,quarkiverse,518508802,quarkus-apistax,.all-contributorsrc,f3aae76ebdc174d7902bd982fa8c79a775d2efcd,2023-09-01T11:02:14Z,4518071ef5e2f817a6863dce7869c756256b4369
 8546709,spenserblack,591999963,gengo,.all-contributorsrc,6eb2c283c08a5d81744bd7454ce76cfbd1f82246,2023-10-23T18:44:24Z,8eb76f41b50aaa8484d879d593ce585728e4e83f
-42516515,Manthan109,303978967,Portfolio_Wesbite,.all-contributorsrc,d2b986894421ec808f00570967622b9097bcaeb7,2020-09-27T09:08:27Z,5e896fd61865a34c3d12b6e6bdcffe11364e2ec5
 7734956,brootware,476271445,awesome-cyber-security-university,.all-contributorsrc,a6f21389c4eb508dc863c38a8c95ea289771a67a,2022-05-23T00:35:01Z,9663902109b062e167009b87fb5f116e6c193c70
 1263650,isachivka,163071612,react-textarea-autocomplete,.all-contributorsrc,a7fa7db1269886243d40397d77f69d8f46e9a086,2018-11-25T09:22:36Z,cad5f8a958bfffab23509231600e9287b1544e46
 40040048,thiagodff,334520763,Automated-Tests,pro-testing/00-js-testing-fundamentals/.all-contributorsrc,c42703715f7bc257ee6ed38ed96dfce5ecd1154c,2023-09-09T14:13:14Z,f2b228ea061ec244fa89373326a818a87bc48866
 22344617,cuinixam,689672256,python-app-dev,.all-contributorsrc,aaefc64b66872e28ea0266d34874ab5fd5d1f61c,2023-09-10T14:51:54Z,1e57ea233598c318df1ce1724c3a9097acb14380
 13594017,jrkral,556196989,PushBots-Wordpress-Plugin,.all-contributorsrc,7d263c13ac33e5217589bac806fce21a200dacdd,2017-11-18T13:16:48Z,27b8d8d27ec4b6219150ebc1b046cfc8d6c446bf
-13204332,youngjuning,395961007,vscode-api-cn.js.org,.all-contributorsrc,8374d258e19b76669caa214a6aecd450cbac6c7a,2023-03-04T05:56:21Z,37492bb9533007acc06217ffcfedc124dfff78cb
-132098791,cloudinary-community,500512735,cloudinary-examples,.all-contributorsrc,84867bd90f22c6880021088f7222bab767d75eb3,2023-06-07T17:07:28Z,4ce72caca5f33c0285eff585f167d7c2214289f6
+88866509,youngjuning-archive,395961007,vscode-api-cn.js.org,.all-contributorsrc,8374d258e19b76669caa214a6aecd450cbac6c7a,2023-03-04T05:56:21Z,37492bb9533007acc06217ffcfedc124dfff78cb
 21308003,wellyshen,252514002,react-cool-inview,.all-contributorsrc,7a1d6f3f8de42554f530c4b93155ebe8f4281e0a,2023-08-12T15:54:35Z,b7e3d8515145eb8565b3a0410f720c73065ac6d7
 2048511,CKGrafico,78850218,Frontend-Boilerplates,.all-contributorsrc,8f98138958ccd6540123ed179daf058fa70b569e,2020-01-28T14:17:52Z,a260619f94ea3cb32570fd20f3f402298dc306ff
 2222702,mubaidr,131605470,vue-electron-template,.all-contributorsrc,93c407bac5104ebfb89bfc22dfcb1b3d379c2cac,2020-06-17T20:59:37Z,7e506c2581f9295b5c9aa13f43d1478692c32fde
@@ -5599,27 +5497,25 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 59051359,astrodeepnet,387752163,debvader,.all-contributorsrc,9deac719304d3901371b71709b22267b3e895ac4,2022-02-13T19:15:03Z,56644008d4972bf6e8ce2cd89a666467f1379b56
 12414771,jonathanpalma,67365257,react-native-tesseract-ocr,.all-contributorsrc,dd2a7f84bf9f16f2a3f25a16e7c21f20b173f316,2020-07-15T14:00:56Z,7d54088d59fd36c0d0656666050414d4ff1c8c94
 521224,patorjk,4555483,figlet.js,.all-contributorsrc,0faca8214870637204060369715378ebcf5e8313,2023-09-18T23:53:33Z,b3de380c9fd2f290406ff5630d3b204378b2667a
-435833,leoafarias,172011048,fvm,.all-contributorsrc,f8472a9bb93629ae3d1949b818f4dc3b340e972c,2023-07-17T01:29:43Z,e0cf84be79dba3243fe847efa7ce9e50b3023ba3
-61180760,tiki,285713237,website-home,.all-contributorsrc,bf5e04b8e83242784c7ff4448319c62a44d52c4c,2023-06-28T01:35:47Z,088f21195ca172a5fc00e8c3639874ed52326dfd
+83911646,btwld,172011048,fvm,.all-contributorsrc,f8472a9bb93629ae3d1949b818f4dc3b340e972c,2023-07-17T01:29:43Z,e0cf84be79dba3243fe847efa7ce9e50b3023ba3
+184280809,tiki-deprecated,285713237,website-home,.all-contributorsrc,bf5e04b8e83242784c7ff4448319c62a44d52c4c,2023-06-28T01:35:47Z,088f21195ca172a5fc00e8c3639874ed52326dfd
 6827931,Ragdata,691194758,dialog-dojo,.all-contributorsrc,6e6bf72e54238f535bdd20a72d6eeb033563477c,2023-09-15T08:30:27Z,11dfc15040e2f22cbb521f892704c1428e637c5c
 115148063,realworlddatascience,549054346,realworlddatascience.github.io,.all-contributorsrc,c022f06712de04fdb09472b5b4be381dab603597,2024-01-18T13:25:17Z,c06862875d87a9905602f20a7a4abae355770e89
 14643446,hirezio,98422482,auto-spies,.all-contributorsrc,8ee54f3ecdd106e4b022b02e6db3683b3e1b80c8,2023-08-31T20:51:50Z,0277cf85ffe7c0b1844091c39f67e571d38a1c52
 26386270,EndBug,209139487,latest-tag,.all-contributorsrc,042fa6ae9555df528ed57d8072337e3343f1f335,2023-09-11T10:00:50Z,06455d842df6e85a37bc3902123e2830b7263bcc
 11005755,benj13260,412075969,0xcertif,.all-contributorsrc,fbbbf906660f43a7a9e68b49ada33693c593bbcc,2021-09-30T13:35:11Z,19516443119cae619afbdd940ec3766620d91eeb
-61180760,tiki,548923983,publish-sdk-android,.all-contributorsrc,4bb1ab54ea6e03e4cd9efd0d7ee59ed0d36a6565,2023-04-13T02:45:37Z,25b85a0ced33dd55aa7e7116b46995a4495494e4
-61180760,tiki,595639940,publish-sdk-js,.all-contributorsrc,93edce56cec17ec5d45958eccd447a94a42adda3,2023-04-04T19:44:44Z,355a282746051f5fcf78f751913f8a8be5b6a8d2
+184280809,tiki-deprecated,548923983,publish-sdk-android,.all-contributorsrc,4bb1ab54ea6e03e4cd9efd0d7ee59ed0d36a6565,2023-04-13T02:45:37Z,25b85a0ced33dd55aa7e7116b46995a4495494e4
+184280809,tiki-deprecated,595639940,publish-sdk-js,.all-contributorsrc,93edce56cec17ec5d45958eccd447a94a42adda3,2023-04-04T19:44:44Z,355a282746051f5fcf78f751913f8a8be5b6a8d2
 16606790,technologiestiftung,611685028,kulturdaten-api,.all-contributorsrc,53ec24fa82cfc46ebd66fa30ee1e3216837cb1f5,2023-09-06T14:57:14Z,3ef5926e5011641acc1f3ba5376b35909c1fb4ca
 63983126,Oasis-Financiero,270136664,oasis-landing,.all-contributorsrc,c299e591a1c05cf7e7e215684140ed1be0791504,2020-06-06T23:40:57Z,561c894685f437dc8cabf3980b5f5288501abaa7
 39526081,facusapienza21,690352340,allcontributors-test,.all-contributorsrc,d1628bebb2e76c2acad93867d9a95c959cc912e5,2023-09-12T06:21:31Z,4f62136155f1e876a0dea9f11c2a820f13b98e45
 132098791,cloudinary-community,431682306,netlify-plugin-cloudinary,.all-contributorsrc,fcc6c150cac23bb59262354defa06b6af91885d0,2023-11-13T19:17:50Z,01bc24a6ed29da22bf5a3a696bb7323c630de544
-46034621,gdamou,686379729,portfolio,.all-contributorsrc,e64508d5007e397d5544cece566ed23a26fd0b93,2023-09-02T15:41:56Z,07d668d75205f12036842685aedf6894f676d22a
 5236035,fzyzcjy,555668458,dart_interactive,.all-contributorsrc,2781cd8106ccade74cb58160a6dac59b2404a9f2,2023-09-17T10:33:34Z,2d660b04c675d2eb5b331e77516d523c5ad1e622
 38263897,jadeli1720,242462151,all-contributors,.all-contributorsrc,ec8fc0f1cb0adf2bee920a21e05146f28e08926d,2019-09-04T19:40:21Z,5074c9e0004aedea8dff4058961e806e4ff6f898
 42233065,lnnrtwttkhn,648830079,version-control-book,.all-contributorsrc,096709b233cf85a04bddc5da090a774ee8a1374f,2023-09-08T07:48:34Z,4ada5e88d2a11358cde9cbf2652966bd78b170b2
 13480707,rajatdua,689415721,data-vis,.all-contributorsrc,3f92f35a85cb0e2e9fbda293b22c7f5caae410ad,2023-09-09T20:12:23Z,4ab894f5871210c09fc68dfa21239ad887b7d95b
 88486526,tool-belt,366436926,interface-forge,.all-contributorsrc,ee5a90854b2a24df52df70a2df5490c9af14c48c,2023-09-15T17:59:46Z,511b01510e2a1736ba10de19923267e32db796c9
-61180760,tiki,548924130,publish-sdk-ios,.all-contributorsrc,8da437ac2a1847b4a9a3538ab66223f48c8bcf79,2023-04-08T04:04:28Z,2821c80c32032291aaef54a62042467d3b9706d1
-45982888,WabiStudios,642439945,Cosmo,.all-contributorsrc,301999d1a408e33f3aa16fb0063edee7d0945f98,2023-05-18T15:10:35Z,1fc48a5a8583cd6ab8f21c71c7df549869585971
+184280809,tiki-deprecated,548924130,publish-sdk-ios,.all-contributorsrc,8da437ac2a1847b4a9a3538ab66223f48c8bcf79,2023-04-08T04:04:28Z,2821c80c32032291aaef54a62042467d3b9706d1
 22775536,Norgate-AV,529221552,genlinx,.all-contributorsrc,8e2e06d5c240585dfc9f21fcf6b809f99e8fcc97,2022-09-05T21:59:30Z,3f9d8d11008864191395a8ace61cd7b03e57a34c
 69191779,quarkiverse,532910355,quarkus-wiremock,.all-contributorsrc,667eff0b5443cdcdb9fda7d35e3c8789d6b2432b,2024-01-11T23:26:39Z,9c9d1cf1209e444da0509683ce1a3f73167edcb7
 124189514,mwhorse46,613459863,ecommerce-integration-boilerplate,.all-contributorsrc,fb21bf7d6aace5569ad9d28ff6899e83bdfc784d,2021-12-13T16:00:52Z,49a080519bfb0968e43bb0368c726cf733bc9e8d
@@ -5629,15 +5525,12 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 22344617,cuinixam,693285233,kspl,.all-contributorsrc,f765275ee42047559583e0577d58e72d2ebf4d5c,2023-09-18T19:49:09Z,046604f68569470581f40d4121c49e7b6a65e755
 50261327,AirboZH,665006090,halo-theme-chirpy,.all-contributorsrc,e57dceff4054bea21de2d630c8e787e49c0645bc,2023-11-07T05:36:35Z,f16f4af39056fa3d7416653729570f29aef103f0
 102390152,PolarWandering,595793364,PaleoSampling,.all-contributorsrc,bb4b582471f52c33f412e2ca6d8dc233ad1c689c,2023-09-14T22:56:22Z,4f9b96951b44829dc9a7582ca3e5b6ee59fd41b7
-84118525,Naman-sharma00100,415223628,Introduction-webpage,.all-contributorsrc,e47acfec4a8305eeea6cf0a11d93403992346f78,2023-09-15T12:52:08Z,4d6b1bdb3fe8c7ba1a88e423aeddcd6231bf3bc9
 96821265,open-spaced-repetition,534168787,fsrs4anki,.all-contributorsrc,755fe785b1a5da5dd43ba7c0a0dc72f7bc2c9a12,2023-12-30T11:05:36Z,1b792e2fcd8489c292d9854924e7d6252cc4d758
 521224,patorjk,5733912,JavaScript-Snake,.all-contributorsrc,a3dcfb7247e7b57b2168d616b157f1046d3e48d6,2023-09-19T04:55:44Z,c6061d64e9c6006fc83ffe5e8e8be2669add4319
 33884749,AlanLang,694029115,rustlings,.all-contributorsrc,8e8c74c6c03017a9d0bbb089354b50a2a143e2fa,2023-09-18T08:05:52Z,92bf2a09c982f791aeae579b7d55ed3730761981
 25178774,intigration,613224714,dev-channel,.all-contributorsrc,c4c25be67c3ec218875cf12643ae466d35ce42a2,2023-04-07T13:55:36Z,09e71f08e94d01430a4fed44c599fdd82a43a5e6
 137207208,bressler95tops,693842976,tduplicate,.all-contributorsrc,e5427f029b62e90f90633c93c9e94ffcdc075c03,2023-08-31T18:39:10Z,0b629ef8ba365f9395f9d637816566546818af91
 22775536,Norgate-AV,483402305,markdown-playground,.all-contributorsrc,65173414dc0a6d540f512d19ebb6c38d42be54d1,2022-04-19T20:37:54Z,1a643ba18c740b83e3e314fd74c1ef206fa05a6a
-49292621,NSMau,352086706,epic-react,react-hooks/.all-contributorsrc,d371046c87b37f40bcc8133707f60eda1550416f,2021-05-11T12:46:50Z,4154c7f1776bc5dc839b9205bf164659457b145f
-61180760,tiki,522569674,publish-license-sdk,.all-contributorsrc,acf769349fbd066faf163c85907eb3205d03a764,2023-06-12T00:23:11Z,501e254e751e1647df3c139687c7e2ce906050a0
 24374306,PrabhjyotSinghGill,601244051,epic-react,.all-contributorsrc,77e21b94c97518fa5f8328b327af1254f0b9843f,2023-02-05T14:44:23Z,80e01d3d95519bd6e006585af8eeb923e90d210e
 20910709,DavidMaillard,424006902,product-feedback-app,.all-contributorsrc,6530b1324ec9e9ee5e20c287fb57cf3060585292,2021-08-23T12:25:08Z,1447d4f190bf6ddadddcb17d0ecaa80a36b61c28
 35240225,BrentGrammer,586698903,epicreact-workshop,.all-contributorsrc,5464e5fc30c9be4f623a05aa2830d70bb4c092fd,2022-11-10T21:43:43Z,6c56008a3391d4b068db160c79ace3fe04117050
@@ -5653,7 +5546,7 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 26035935,goelshobhit,687623156,dummy,.all-contributorsrc,b40b1a8bf8b5eaee1b1c707034dbd5165a85a3de,2023-09-05T16:53:46Z,14509efe3fa74ac7505e52e0ea43d0be0f0fe763
 19725091,kimmy-wang,226603727,generator-lerna-generator,app/templates/lerna-quickstart/.all-contributorsrc,d52002e29e1527c4787603c007a4b3feff7c4948,2019-12-08T06:10:31Z,14818e45f131309ce9994c13888e63c6047add28
 65933340,seanpm2001,297166677,SeansLifeArchive_Images_AdVenture_Communist,.github/All-ContributorSrc/JSON/V1.all-contributorsrc.json,5f68f8535f95cf2ae1039c78515158c5a4d26df2,2022-02-28T02:16:27Z,1fbf4bbc673cfe1bb9ed680f4fba412b6f55bbc8
-61180760,tiki,545642634,publish-sdk-flutter,.all-contributorsrc,b58523aaa460fc15852287d55445fa539ec7aeb6,2023-04-23T23:14:05Z,32c7d1b865332a48358a2ffc1294e828938e3314
+184280809,tiki-deprecated,545642634,publish-sdk-flutter,.all-contributorsrc,b58523aaa460fc15852287d55445fa539ec7aeb6,2023-04-23T23:14:05Z,32c7d1b865332a48358a2ffc1294e828938e3314
 60790671,borkdominik,391065934,bigUML,.all-contributorsrc,15733ecbcf9217d4521827dcaa3375d89ec9755b,2023-11-28T12:05:05Z,a2e2a3a1f9c8cd23d5a67f6c9da7a10870b75b07
 80276068,MyUnisoft,667150620,sigyn,.all-contributorsrc,fec36acaf8829e128a017ee0458af331a7fb87aa,2023-08-11T07:00:30Z,532bb8527a61fc3cb3ba702e8f57c622512b23ef
 36857287,KazanExpress,123589166,vue-simple-suggest,.all-contributorsrc,607695bf27d7d146b7838856da274c1076f08d50,2020-09-10T09:20:54Z,9deb297540937f215eafba68ad45601887c3d677
@@ -5679,7 +5572,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 70345339,jojoX94,674113807,masterPortfolio--React_Js,.all-contributorsrc,473f4c5bb011493edd9ff1c3806aeaf358aceb47,2023-05-26T18:20:12Z,7b49a6159c19140122898fd574df72d6e17b1b51
 13690966,whiteCcinn,307925100,whiteccinn.github.io,themes/even/.all-contributorsrc,3620c68ca5e00070dcfce2807da933f05ac44788,2020-10-28T07:28:04Z,d9c7a19607dfc83fbab224000e782abf2c08dd9a
 22536029,jinzhanye,266553208,serious-blog,themes/even/.all-contributorsrc,7628e497e1bdabb4ca50594e7798c7d23e43b7fb,2020-05-29T13:05:25Z,d9c7a19607dfc83fbab224000e782abf2c08dd9a
-1228996,MichaelJolley,186319296,devtoolbox,.all-contributorsrc,01cb0b25c780ba497f8b4ddf4c7aefc7179cd1dc,2020-01-02T19:16:05Z,16eb4438e6a0ca49252f234bd7beee7577ec7d0b
 2727519,NeuroML,27832592,pyNeuroML,.all-contributorsrc,f322b6961158118ad5ca0edb7bd988df8f979324,2023-11-22T07:21:01Z,4e9d9dabb9707c61c5aa3d624b1f251aaeecfe4e
 136061549,X-oss-byte,667941034,fetch-git-docs,.all-contributorsrc,ce4ac86c125b6e344e53cf4f17980a00fd447e04,2023-07-11T14:34:28Z,12a68806cbf656d6e415baec02680c5783845e19
 33420535,beyarkay,513533067,eskom-calendar,.all-contributorsrc,9ac56578b0de84e480f849e2b945820272d70ec7,2023-11-08T08:35:56Z,022ee36ee916c8292a2a5f812ac8bcc81a265de0
@@ -5697,7 +5589,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 7398563,dwdking,427025741,rustlings,.all-contributorsrc,cb661896a21aa00d46b894cdc4a7632f7569479c,2021-10-31T16:25:36Z,cda03778c8b04c091e103f9212ccb2951897e110
 9420018,KatharinaSick,269019278,xkcd-map-reactions,.all-contributorsrc,3354290ca98edba85736205cb2dde5d2b5955da6,2020-06-16T09:53:49Z,145d48314caa8e493d7b924d6b9f11e58af461df
 5148596,mattrothenberg,687482167,use-auto-scroll,.all-contributorsrc,17d1df6f5e0e4d8ad0f49fc493b2c4a848e2edbd,2023-09-05T12:53:23Z,20182a7d59bd218768cd8ac55f103b317009545a
-1228996,MichaelJolley,343891771,onlythemes,.all-contributorsrc,b4212fe6cd56a7c8ab30c8adc70ac42efb746063,2021-05-17T01:04:15Z,2758334519422d2ae94192054bf90bfb523ee280
 83936830,3DAlgoLab,685504422,rustlings,.all-contributorsrc,be8568d99f344404c8f3dd815aab92028acb333e,2023-08-31T11:36:57Z,1b9678e0e0091e57717c6b3d9b2bc84646be9123
 1941201,gurbano,663942631,nexjs-guerra-tra-bande,.all-contributorsrc,d7b09abce9cfcbcb0fdc2c767ebd397f894b65f6,2023-07-08T13:53:49Z,26a283f1f941cc7cf0c528a66d056ebd9c411191
 15124905,evgomes,169169053,supermarket-api,.all-contributorsrc,8d718351f314d3f354588a9a33fbd7ee6014b405,2021-11-26T20:43:04Z,d65f128340246f8e0c2e16252e216a2494531ae9
@@ -5758,7 +5649,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 1196524,smeijer,276974062,where-broke,.all-contributorsrc,6d8fb1cee86e906909a71e10ed402c2fad8ed8a7,2020-07-06T20:19:47Z,a2b3e077aea340afff43a788dba790fc2aee982c
 64338275,dlarocque,694826656,nextjs-enterprise-boilerplate,.all-contributorsrc,d05abc1797b06d92a6b7371f338c7a7f717a3774,2023-09-21T19:19:04Z,26a283f1f941cc7cf0c528a66d056ebd9c411191
 30047262,emmems,692308205,posthog,.all-contributorsrc,49fd312b31056b65b9064ff953e2c474334867c4,2022-12-19T21:13:17Z,0fb5ddbef5847d4a64ff436ac41b5432ae4cc1a6
-49292621,NSMau,352086706,epic-react,react-fundamentals/.all-contributorsrc,fcd16d950b0e15233bbc3dd5f576b0573d31c8b1,2021-03-27T17:25:53Z,8ed2036dd473e1afc54af5d3fef86389c76b03d3
 112311293,okothmax,677974051,okothmax.github.io,.all-contributorsrc,aaffab853320787b8a99f09b53edb44e366ffa96,2023-08-13T09:44:29Z,7b49a6159c19140122898fd574df72d6e17b1b51
 104756205,kiqr-headless-cms-archives,539387238,node-workspace,.all-contributorsrc,6db480e024a11859acb59a88d2f2ca5b7f456705,2022-10-04T09:23:35Z,12b4c1ff516955f8dde14a43091c7572f17e46f2
 19725091,kimmy-wang,226445489,generator-pangoo,app/templates/pangoo-loader/.all-contributorsrc,5782a61832839bccb9f21897e46ebef125dc0d25,2019-12-11T05:47:23Z,14818e45f131309ce9994c13888e63c6047add28
@@ -5769,7 +5659,7 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 6374067,ChrisCarini,511795542,git-push-reminder-jetbrains-plugin,.all-contributorsrc,e5e570affa96a6479efe6e65bda111fcd7d91e2a,2023-09-21T23:15:01Z,4a37de48279f3437eafc53baaf7bea09d4f376bb
 9772694,itsbrex,645509956,git-goin,.all-contributorsrc,16f0174588357df001aae16fa8690c8083ed9538,2023-09-24T19:34:14Z,53f21af801aebcc6632ce969ea7544301d04b967
 65933340,seanpm2001,477901938,SeansLifeArchive_Images_Dream-Train,.all-contributorsrc,f0bfe2431b8d1ab88bb982bfeb8fc1bf582f28df,2022-04-05T02:27:29Z,62c17249d2395026edf5f8595b06bb9f67471161
-61180760,tiki,662745840,capture-receipt-capacitor,.all-contributorsrc,dd8e36bcbad8ee4f2384ad494594af42b9674fe2,2023-08-15T06:01:29Z,655bd43509357375a2e03b92e1fa23a8b9b16360
+184280809,tiki-deprecated,662745840,capture-receipt-capacitor,.all-contributorsrc,dd8e36bcbad8ee4f2384ad494594af42b9674fe2,2023-08-15T06:01:29Z,655bd43509357375a2e03b92e1fa23a8b9b16360
 20939866,AlanWen2016,174645453,hexo-next-blog,themes/next/.all-contributorsrc,b0c840bc60720c42c7977fdafe9f770ef4629238,2019-03-09T03:59:52Z,5336be36216da8db630b9c73a06a5a28f54c56d2
 6643991,MichaelDeBoey,197926063,gatsby-remark-embedder,.all-contributorsrc,4c29f642102e8510d51d03914ed0292926bf4041,2020-12-15T21:17:06Z,c01d97dcee7ff921354c3b3a73c731378343baeb
 24963858,mozilla-frontend-infra,135450275,firefox-performance-dashboards,.all-contributorsrc,e7c17f06ec2ecad4bff6fef91a0034dc4637d8bf,2020-01-16T21:19:52Z,bf0e4e308a6c47ada0afb5be82b7ca39dbb57a75
@@ -5787,7 +5677,7 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 6374067,ChrisCarini,251197058,intellij-platform-plugin-verifier-action,.all-contributorsrc,bf19ebe412def507585040b0bbc93da735acb7b6,2023-11-16T17:08:43Z,0902a369e3266c31bd09cbfc42bfece4a5c07172
 118723009,keep-starknet-strange,599979944,madara,.all-contributorsrc,dcd2fe0fdb1fb683d6e5d5e0940d86c9c8ca14e4,2024-02-05T11:00:26Z,d36c72d7b295bab1f541f0c6d808bdce2556624e
 55747983,hitsz-ids,676793330,duetector,.all-contributorsrc,8f3d9f8becfade031bb2505f15cfd4ce201c5dc5,2023-12-02T11:49:02Z,b5f75304963bfb93d5e6244a561af173fd78428b
-146308744,ray-template,522137330,ray-template,.all-contributorsrc,0887bf18cd637e51feacbaa798a1902e7604eb53,2023-07-05T02:52:54Z,4c0cdf3fcd07b562e8d8a80e4d2bdad9a5462a2c
+51957438,XiaoDaiGua-Ray,522137330,ray-template,.all-contributorsrc,0887bf18cd637e51feacbaa798a1902e7604eb53,2023-07-05T02:52:54Z,4c0cdf3fcd07b562e8d8a80e4d2bdad9a5462a2c
 9374493,telus,121262617,tds-community,.all-contributorsrc,d46de3e9deef1775d53c37be2f49aa858ac5cf18,2020-09-09T21:27:05Z,747e41e7654f5f79318171593e5e131e471b4593
 65933340,seanpm2001,462076076,Linux_Defender_For_Arch_Linux,.github/All-ContributorSrc/JSON/V1.all-contributorsrc.json,f3cdce9d5fe88e5dc83133f62974b99ddcdc2684,2022-02-24T00:13:38Z,756a0025e8af090a3e1e364abe4a6cb6f6cbfe4e
 8755280,vivym,671189222,omniflow-legacy2,src/frontend/.all-contributorsrc,13f2522763a040f1d33ce49ea5ce046a537e8378,2023-07-26T18:41:40Z,7122bfb14b3b21f8364ab7e4add8217f8c112679
@@ -5810,7 +5700,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 17081903,mz4,374326434,react-boilerplate-ts,.all-contributorsrc,460bb9da162ab0bb9be8864dbd695d76605039b4,2021-06-06T10:06:02Z,14a8bf6b80f1f0252dcb42a36e79405dc3b74978
 94451915,JacMatu,697769982,ReadSpeech_MVPA,code/lib/bidspm/.all-contributorsrc,809a556f72516cea7da89a6b1c0e86e4162f3455,2023-09-28T13:04:42Z,533f267a250520b36c2c6e302e0110f1e399fe80
 5411012,alexghirelli,666418039,x-website,.all-contributorsrc,1aa670ad132e181b8a861aa8749fdb1d651c1429,2023-07-14T13:17:35Z,4c0116542d819dcad46b71e73983e5b1fde89161
-70335387,Naoki0509,513831220,todo-app-template,.all-contributorsrc,dce36fa6d33ab10165d530b8148d58a492ae4b95,2022-07-14T09:05:38Z,5a09939f0b970837d6c0d3c9df00344839a7199a
 9758711,axetroy,91532141,wxapp-storage,.all-contributorsrc,53f520805f56c34840c8405ab935e1754803e0ff,2017-05-17T08:01:47Z,5a13c62220676dc6052fadeb25b37eb1046e258c
 9758711,axetroy,87384451,flow,.all-contributorsrc,5bfc3074c860fcad08579ff077e6432528bec9f3,2017-04-06T06:34:08Z,5a13c62220676dc6052fadeb25b37eb1046e258c
 9758711,axetroy,87180370,roll,.all-contributorsrc,2ff41ee4f01ee4ec3dfa343aa7ae78538515753b,2017-04-04T13:42:29Z,5a13c62220676dc6052fadeb25b37eb1046e258c
@@ -5909,7 +5798,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 4821,timheuer,665244118,GitHubActionsVS,.all-contributorsrc,4d26870b3dd452e10cd4d9826dce2d3ddd66f69e,2023-07-29T16:37:56Z,72c6d35159c006d2563e8f15ee8831ddb5dc1255
 42948208,Quansight-Labs,416290022,jupyter-a11y-mgmt,.all-contributorsrc,e1f9d59ada2289c7c1b6bf718eb30c99a9d29d74,2021-11-12T17:35:07Z,79e7147ff199171fd18e8173316de9d06fa1a80b
 66299533,Aaishpra,326440985,musico,.all-contributorsrc,8336056018b0d8d48d35f68a8822580c98711028,2021-03-28T02:50:55Z,79e0a94dd79982527f9e8b10f2eec5ba4e3c8a4f
-35133768,Rock-liyi,443086374,p2pdb,.all-contributorsrc,de55b8f03da6f6fc9d9d67ed8562ba4b9a4c949b,2022-08-18T16:58:14Z,7a3c830714dd1214627acc9ac4b0572ad6c0dd0b
 74801011,podkrepi-bg,321915650,frontend,.all-contributorsrc,fa1cee3bec8e8aedfd837343815b0f5140e7dcc6,2023-11-11T10:59:48Z,c582572b0b072cee80b89848aa4df4b37960b424
 12614072,vtex-apps,208289877,store-image,.all-contributorsrc,be3cf48c20299ff8510925afba198d01e2336e31,2020-04-24T14:06:42Z,77727fdb81e158a9d67af3d7f51eae2c3ec4b7f7
 33203305,kipkiruitoo,225327014,asyana,.all-contributorsrc,9af9ed9eb908ae4e25716d6cf5b826c277332517,2019-07-24T18:01:28Z,d6fb2d520073b1eddf5b8d4727e97aa446790f86
@@ -6001,7 +5889,7 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 8397708,mfix22,80260209,calendarx,.all-contributorsrc,4c5b5ef37eb2768ab48ca3dca9ea1299bd10a2df,2019-05-15T21:08:06Z,791276517c71e351d751db47ed5815e5bad2087e
 94029,moul,672924139,mdtable,.all-contributorsrc,fde4d02c5b9e85dbacc9393c953f5a3f42480de0,2023-08-01T01:12:26Z,765e3391559cc5ac4e360ad37e20103885a45405
 710847,Elaniobro,147961839,MMM-nyc-transit,.all-contributorsrc,ed7cd97ff2a512840e1d9e8df1c505e586a2e4b6,2023-02-21T16:30:09Z,739bfc7060220adfd16ad6adb9212470f07556f4
-35115112,oscafrica,150325018,Documentation,.all-contributorsrc,f134dce28f65d225058535f786e601533200edca,2020-09-03T04:29:15Z,792cbb1970d8c5b5d8e8a2f8152c63d76bd1a47d
+35115112,oscafrica,150325018,documentation,.all-contributorsrc,f134dce28f65d225058535f786e601533200edca,2020-09-03T04:29:15Z,792cbb1970d8c5b5d8e8a2f8152c63d76bd1a47d
 114607062,opensciency,546840677,sprint-content,.all-contributorsrc,63c2110536c8b6b1a29382de5e5258c052d036d0,2022-10-20T13:54:39Z,73159332c31be4ed243b1207357e8614aad3dc91
 12913947,kotarella1110,253694197,typesafe-storage,.all-contributorsrc,426eb589bc163e5fd9819edf6fc345b61366d52b,2020-04-07T05:25:24Z,7b099935ee2665d97dde39f1d9d5e8aca5ecdf7b
 63160962,streamdevs,253047588,webhook,.all-contributorsrc,d8e96370745e8e19a509af4f967f6569f4399f55,2020-05-03T18:10:45Z,b2e3aa9556df9f3a66a79f6c13eef773201f1571
@@ -6009,13 +5897,11 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 18605133,grokability,700551231,jerm-it,.all-contributorsrc,cebf0e0de1503f91f6fef4fdfd649c717b2c9e16,2023-08-15T17:07:56Z,41e7063e3006a176fb8002785c3530b407bcd6f2
 108144420,onebeyond,325595989,react-form-builder,.all-contributorsrc,5744484ab4a4f8fcd9f86f9764890efa45caa710,2024-01-31T10:45:13Z,adb65630f4d23f5e5c561595580c1ce129c732b8
 46351269,franck-agencehoffman,431877102,ip-address-tracker,.all-contributorsrc,6e096be3b884143acbde6c78c920a4de44d910a8,2021-11-25T14:41:48Z,1447d4f190bf6ddadddcb17d0ecaa80a36b61c28
-545988,SonarSource,91468796,typescript-test-sources,moose/.all-contributorsrc,00c2ab49a7b1dd808bdf2ad6cfcc00bd8ed093ce,2023-09-28T11:17:28Z,2d0768e714522bac3f08312b43ce026482405f79
 4064333,newlinedotco,194187735,30-days-of-web-development,.all-contributorsrc,c78d1b2cff52ccc73170e1ffebbaa74351369feb,2019-06-28T01:52:57Z,564c8b1d81d65a245bcc7b46753c120a44f4ae91
 89030340,jason-alley,493482869,L-L-client,.all-contributorsrc,65f293defa52f25b71a7f460d84ffd733b3f1114,2022-05-18T02:35:15Z,4522e9e6045bfe22c857d6b773f63b7b37be1fa6
 12614072,vtex-apps,573153168,mycheckout-store-framework,.all-contributorsrc,ac5502bb56de89d2236677870378c265f8db78fb,2022-12-01T20:17:05Z,5c63b26a63f7f8484c5d93c25f6b8630e0ea04b6
 43572843,auxilincom,159221505,deploy-logging,.all-contributorsrc,e34a92adcf4d6b1acddbb71f1701f6e2e928a963,2018-12-03T19:06:24Z,787549226e058d7cabe41e94767a4edc33cf1aca
 65933340,seanpm2001,461688026,Linux_Defender_For_Raspberry_Pi,.github/All-ContributorSrc/JSON/V1.all-contributorsrc.json,a5a598b9355fbb70e2b67476b0ece016903e5574,2022-02-23T04:12:47Z,7b60c4713df10a0904f8e1280c03c1cd40c77d02
-18548570,T0TProduction,624822328,selfhosted-api-trader-game,.all-contributorsrc,c1a6afa2f795a39cc9e4c0f5f21390221712bdd4,2023-04-08T12:01:32Z,7b89b57e40dfe192352c2260739ca46e8cf7ad6b
 114870122,wpstarter,617045648,livewire,.all-contributorsrc,b7fd34058758cc261f42e5715ffe8b62dc7fb2aa,2023-03-21T15:50:03Z,7969021fb3c69643627838b5adc605be6ca9c71c
 112583732,actions-marketplace-validations,570500646,Namchee_conventional-pr,.all-contributorsrc,a68c9976a57bbb01d19b68538142c5eac022ab8d,2022-08-26T15:26:44Z,77e368045012d9b21391d50c42854108358984b0
 65933340,seanpm2001,274533760,uOffice,.all-contributorsrc,71341026d644d5c1970ba4657f644d2b82583cb6,2022-03-01T22:56:25Z,7ba1b46630ad944dd9df327cafebfedc63b60cf4
@@ -6084,7 +5970,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 11573263,rubyforgood,669934372,pet-rescue,app/.all-contributorsrc,cbebd8b8c9d9ae124b89760ae69b249aa83f883b,2023-10-08T02:22:09Z,26528c947fe4e87a48d8db380d6f8d1ed4414fe1
 10872187,astro-informatics,526208348,stringgen,.all-contributorsrc,7726ebd107af4080c091f5b059fd7a98fe980710,2023-10-10T13:22:00Z,509bd74d14902b04c5c95b8d4b910d960e34f8cf
 140562189,swiftwave-org,675298105,swiftwave,.all-contributorsrc,fc5c309a4e963dc6a65bef36823283aa7ee06ce1,2023-10-05T16:32:40Z,5787ced2ac76da056123f47899d84690d8b33e76
-114331892,Naruto0829,630044215,react-redux-typescript-guide,.all-contributorsrc,4ceb6c812633733f489fa72abe4f88f50ac4ad1a,2019-02-12T21:01:02Z,4aab4525a4cc9710926e1401c28706514f254be2
 45860984,twilio-labs,186497028,twilio-style,.all-contributorsrc,ab49535d61e654905b0e8d15085cf257bc5bb6a9,2021-06-09T17:19:35Z,786432bdeb8b61f5f4e47e8e1101d3849671a93a
 79628065,beyazit,367316950,create-sapphire-bot,.all-contributorsrc,d2bb7ab43dcaa187b3d21ca818bf9883679e26de,2021-05-11T20:42:46Z,75d7aa5f8f80391c7c22b63fd0f2b6296cd9e80e
 48790703,zenika-open-source,684003668,cheatsheets,.all-contributorsrc,914f057c92da8a169eeafd08443c04cd34f68d3f,2023-10-24T15:04:48Z,2ffc1e0f3267b5ebe108c392b85471e0a0e22c93
@@ -6336,10 +6221,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 32297579,rsm-hcd,304059225,AndcultureCode.CSharp.Sitefinity.Core,.all-contributorsrc,3f94cf3824b29f3f6db235cf76314b3f3b84e98b,2021-05-12T12:25:23Z,6f847cd0eb29a6f2c5865a44ca43138cbd52eb15
 62272683,africa-covid-19-response-toolkit,250901821,aws-infrastructure,.all-contributorsrc,41d7163418c1c5f24c6294122c5c315ee3d25f08,2020-04-27T06:36:57Z,80ccd03fcd1fe322a4827082b0f9afc6fdd814e2
 582444,slhck,178244648,ffmpeg-quality-metrics,.all-contributorsrc,3a2e7974743c81037a365781576055a68bcc5492,2023-02-20T09:46:26Z,7eaa86052be1f1652786efe035ea7d93fcde4568
-103621682,beingofexistence,706108999,dx-frontend,core/redwoodjs/tasks/all-contributors/archive/.crwa.all-contributorsrc,e17ea418a9f0417620d48b9c52684796b67735f9,2023-10-17T10:16:34Z,a4425e92fc59e963975eaf1837db9a622dbe552e
-103621682,beingofexistence,706108999,dx-frontend,core/redwoodjs/tasks/all-contributors/archive/.learn.all-contributorsrc,e17ea418a9f0417620d48b9c52684796b67735f9,2023-10-17T10:16:34Z,6a69d91ffdbfdb2ee97513792a457d2b3ca2ee5e
-103621682,beingofexistence,706108999,dx-frontend,core/redwoodjs/tasks/all-contributors/archive/.rwjs.com.all-contributorsrc,e17ea418a9f0417620d48b9c52684796b67735f9,2023-10-17T10:16:34Z,5a06efee05b4773e322b4048018aafc78da8723f
-103621682,beingofexistence,706108999,dx-frontend,core/blitz.js/.all-contributorsrc,e17ea418a9f0417620d48b9c52684796b67735f9,2023-10-17T10:16:34Z,c4a64eb6433b09e7f1ad55a782e2c053f30c213b
 147076174,elbongosero,700921350,elbongosero.github.io,.all-contributorsrc,18ae4603a68cb22c8e2e9bf5ca6860291769843a,2023-04-19T18:28:26Z,cfa9c210cd12173f7d6bd675db4fa84f6265cb23
 7496040,cristiand395,702580476,masterPortfolio,.all-contributorsrc,473f4c5bb011493edd9ff1c3806aeaf358aceb47,2023-05-26T18:20:12Z,7b49a6159c19140122898fd574df72d6e17b1b51
 84335787,mastromanoj1,650780964,Portfolio,.all-contributorsrc,473f4c5bb011493edd9ff1c3806aeaf358aceb47,2023-05-26T18:20:12Z,7b49a6159c19140122898fd574df72d6e17b1b51
@@ -6406,7 +6287,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 656017,Xunnamius,701329737,xunnctl,.all-contributorsrc,a3eecd3d394eca0b104ee80796a5d9afb83f46c4,2023-10-14T02:07:58Z,72328c26e24cad255e4b8dab4923c37427d02aeb
 38419084,tuist,653672601,SwiftyTailwind,.all-contributorsrc,7bbe364969137b8f7572726a4476bdfb75520785,2024-01-08T12:34:45Z,21a2f598b3c445f9bf99f4844ac687954ce3d013
 96646094,h6s-dev,324709725,h6s,.all-contributorsrc,b0a7b9774b971ba831a496612231495d2afa31b2,2024-01-15T02:49:01Z,90c40697b28a080e11b7ef6573e0a0918af8bd7e
-77128380,Lionheart0513,453397570,Angular_tel_number,.all-contributorsrc,40a63913a00bfee0b6b85bb21e43b6d69e976fc2,2021-03-08T12:18:46Z,7d90d53e6ea865e359770065d2fee7d150bd31e9
 109933208,replugged-org,594535240,guide,.all-contributorsrc,e94c644cf965138f337a74bede17f828da0a36ad,2023-06-10T15:28:57Z,7faa964a091c383bd291f41a46fb8ff1331dcd79
 545988,SonarSource,91468796,jsts-test-sources,p5.js/.all-contributorsrc,00c2ab49a7b1dd808bdf2ad6cfcc00bd8ed093ce,2023-09-28T11:17:28Z,eb1752fdc15f20ffdba75d3517161e4ec1b5a12f
 116202536,sktbrd,585356167,gnars-docs,.all-contributorsrc,367342cc7c5f94a6964e949607d3fc0e65c23865,2023-10-14T04:37:00Z,16648868bb4eb9abac35e8344ed0bf59ac751d8d
@@ -6499,7 +6379,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 53306165,loild193,407086846,test-dapp-starter,.all-contributorsrc,33dcf6fc1d459e2a7819d28cae250f9de15a86e8,2021-09-16T08:34:43Z,289a2d062528e9a55d730e0b340ae636e173e39d
 98365520,tigerkig,481034441,Dapp_sample_starter-connect-metamask-wallet-,.all-contributorsrc,396314142c4e581959f455ba8ef6c438d25efb90,2022-04-13T01:51:37Z,289a2d062528e9a55d730e0b340ae636e173e39d
 128164887,andrelucassr,615445831,snipe-it,.all-contributorsrc,88624ff2c02c7f56998ff32009f50565e5da6281,2023-03-14T21:34:03Z,42a34dab5fc7f4f6391e280a9084bdadebf9e398
-7982855,dampbacon,653672337,sem1_compsci399_project,.all-contributorsrc,e7857a45b2766c727f203d41b97f94b712124955,2023-06-04T10:13:07Z,403eec7addebfb5978d4b374302942425fc37009
 17056751,cyrusbehr,421169188,tensorrt-cpp-api,.all-contributorsrc,65a37f7a44991ed2d4ff462dc1d7d1b7b5379a8b,2023-10-16T16:48:30Z,5ad8c2a55e1458c5358b1fc22e7296fed2961474
 55344792,affinidi,675943203,api-gw-reconciler,.all-contributorsrc,95e404c54c4c7d87be0fde4c04e438cf9269546c,2024-01-10T16:25:41Z,9978c482a0c23252f5d5809cbc6aead3df920654
 1852675,dayhaysoos,246322368,use-shopping-cart,.all-contributorsrc,ac9a7379b5f9232b06265818309145d68f0e4e88,2023-10-16T19:31:44Z,6f2e596d8fe1a657813cb403ac47ceab58443deb
@@ -6582,7 +6461,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 54479676,JayantGoel001,401260540,Solar-System,.all-contributorsrc,90eb94a7c7a255dc2d0dd60a5078320a3ec7441b,2021-08-30T09:18:13Z,7abd2219f9fd052d6c51133304895c8cd3dfb9eb
 65834464,MLH-Fellowship,297403776,soochit,.all-contributorsrc,a1e2dde72f45505fa8d98edad61c8ccf444d2da3,2020-09-29T05:52:12Z,81e8751c83595481685b9c003bb3e1b030fa275e
 39772990,GriffinPlus,139002384,dotnet-libs-logging,.all-contributorsrc,268c9a51f58c454a1017df47d76d20ae68e19796,2020-11-01T11:47:03Z,83186cc0482ff0ce398b20923c5358d0ccd011c5
-35115112,oscafrica,150325018,documentation,.all-contributorsrc,b31096d790e3e70162729971aa05097b77c565bb,2020-09-03T04:28:51Z,792cbb1970d8c5b5d8e8a2f8152c63d76bd1a47d
 650752,carlosazaustre,178620482,ceseve,.all-contributorsrc,5a5fcd4a5caf3b1f87450611349a80092ced438e,2020-10-18T18:59:14Z,829affc8ba5ddef961086b202404c7cebb49bf5e
 80683535,BaderBC,600750464,rustlings-answers,.all-contributorsrc,72fff8d51a1c362a2ca7902b4aab3d6e9a1460a4,2023-02-05T10:51:50Z,049d0f5728f5f9421ea2a4a7dd6d25b7e895c32c
 72755955,DomDew,484442355,strapi-plugin-fuzzy-search,.all-contributorsrc,5203bb10a9738d2bb644bd32aa043cafd1818317,2023-10-30T07:52:36Z,16a4a1feb6de64d081cd0faf1032771d5af88e56
@@ -6691,7 +6569,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 26272040,marekrozmus,335968124,react-swipeable-list,.all-contributorsrc,80245ac85372fb80988565370ab67dfafc11d0ef,2023-11-04T11:32:30Z,0698ab6b590bdb11bc5cb7f83e616b317695a085
 149592437,disoauth,692904676,DiscoAuth,.all-contributorsrc,17ccc79450e9d437f37e564e1d8fde6c49cd22b3,2023-11-09T18:32:25Z,18090533972d4314f4c189ffa8c202e32b21831d
 145930507,storm-software,715615751,acidic,.all-contributorsrc,23b19d0a68a54e7d20547f1c6de9fafe49dddadc,2023-12-09T18:43:49Z,7044291cd9d5d84cfc2c613ed7f1349f7760bb8a
-139280766,khulnasoft-lab,713096992,diffctl,.all-contributorsrc,92ed5153be8573ec8fa2237420ec996ddd5fe621,2023-11-08T09:45:34Z,29cf0eeaff7afd8cf9395d28eaf506b58145ee77
 99053093,sullivanpj,716192468,acidic,.all-contributorsrc,7ec275f45c1c235fe691ee9477da65a8b503004d,2023-11-08T16:18:01Z,38730497dce8762ced92be75ca156b259ae4d1bd
 64652542,Tamely,442551372,SaturnSwapper,CUE4Parse-Natives/ACL/external/acl/.all-contributorsrc,7d03eef92d6d91a7a80b1c79e65368f208095d32,2023-11-08T02:10:47Z,2b627fcbc773bbddafeba6c3c100c73d21e75fe5
 13641275,OCNS,599160131,simselect,.all-contributorsrc,d4b02a688f1ced1c646d963fa6c22099d855a4f9,2023-07-27T14:55:29Z,3da4e89bf4f34812bbffe9b33ba9f62c728f8807
@@ -6753,7 +6630,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 1045274,colbyfayock,640016229,raycast-cloudinary,.all-contributorsrc,b7ae88a6f195dd278aee5c769746faa96af0fe83,2023-11-14T13:47:16Z,525a1d166ce7067980a674d1b8318c0747b1f305
 95156711,TopCli,162460130,lstree,.all-contributorsrc,22a48d0e0301f1470135d77877c146b2e755c492,2023-10-17T16:38:07Z,7417c39efad70f0016fe3ca92f05b99dd5545162
 122361011,Ratlesv,651194930,Proxybroker2,.all-contributorsrc,7acfda3e4bd1e43e7a741b24df8a2a68071512c5,2023-03-18T21:34:04Z,bc2197c18fe37f78e43a27f2d89519c419eeb4bc
-134148939,skyninjadev,676326113,wailsapplication,.all-contributorsrc,02117cc08296f32b2b8e46af76f6dc4fcc17cbf7,2023-08-09T01:07:58Z,753598d6c3ed34469f03aaf7af4615aaed456738
 67858352,sasjs,277913295,core,.all-contributorsrc,94af8661b055440146fd91dd807fa7414e40179f,2023-11-16T15:44:35Z,1b8f8abdc38fcf628e0235f42f8b8f74760bce95
 35995464,unfoldtoolbox,229817849,Unfold.jl,.all-contributorsrc,eeec51a2ceab8e8a9c37c90ef963508c3e3a8710,2023-11-17T11:00:05Z,4a7b2b1b22474f26168130306efd45cbb3c978f8
 43012757,whoisclebs,708229705,TECHDEBT_TRACKER_BI,.all-contributorsrc,49d3c699c41d3b3529bf401a40d39fa69d266381,2023-10-22T04:21:10Z,5df1b4560d67e0318d0fb9bb2e6cfeb9bdcb204d
@@ -6808,7 +6684,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 48727528,Ba-Zen,223256187,react-hooks,.all-contributorsrc,ff670bae70cf79e23f6484fd38207fefe3b63eda,2019-10-16T20:59:58Z,2d4881eb523fc6544e3d380d8472425f07e88a5c
 1316765,bhdicaire,717594409,vanityURLs,.all-contributorsrc,957ee01d0f4b07e7f6e5ad56cec565918e46c118,2023-11-24T20:47:04Z,5abb6e916005eb8416841ea50504a1753ec42eb4
 143276828,render-engine,170350673,render-engine,.all-contributorsrc,d9de89eafda29b529aed22218a9a0489c2bf2c26,2024-01-12T15:36:15Z,7a598f51fe43a1f17cb4f6a38450468b14578778
-437566,phocks,683567222,rustlings-original-no-fork,.all-contributorsrc,d67084730841399466089b867bc41f780e8c0281,2023-08-15T09:20:02Z,5d1c22b6e432c9651affa5c30a6dbfe69b075925
 37369782,MiguelMJ,298553536,Candle,.all-contributorsrc,b6f76d5d7684aa418fa9f89df1c70236f0e9c599,2021-10-18T07:39:28Z,7b000598bd82a640a5973cab8b4eded34d135a81
 66448,ptzagk,275781207,cra-template-examples,.all-contributorsrc,6a3c5b660021831c9dbdbc7fa3eff20598e4b9c7,2020-05-10T17:05:56Z,7940ed905be8a3fd208cbaf2855adb3f7cc1d849
 69191779,quarkiverse,423484598,quarkus-tika,.all-contributorsrc,210d245659214cd2a4e18b9b21f7f1d144831615,2023-11-09T11:12:57Z,75b4843f25aa4c98bc9ed0085798f82e2b2e5d8c
@@ -6841,12 +6716,9 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 59541313,JuliaEarth,33827844,GeoStats.jl,.all-contributorsrc,9fe72c1da4b7c19045577c66e54eefd48d61b48b,2024-01-29T18:06:36Z,15d56a65b593b1c4236691c736d3011fc9dbfe68
 2035663,obroshnij,663409973,Geoguess1,.all-contributorsrc,235399c67c97bbc491e6c25a9919d041074e1698,2023-01-28T14:31:41Z,2c946961e00496ca92512152bfc395335c4fe066
 22584594,rayriffy,582707294,urami,.all-contributorsrc,078a87a4c5b4b7e19968b12ef4ab2aae07ff8aca,2023-11-15T06:57:38Z,3d1ad21220080302371798c31445d1bff76de8d4
-49292621,atreidev,352086706,epic-react,react-hooks/.all-contributorsrc,d371046c87b37f40bcc8133707f60eda1550416f,2021-05-11T12:46:50Z,4154c7f1776bc5dc839b9205bf164659457b145f
-49292621,atreidev,352086706,epic-react,react-fundamentals/.all-contributorsrc,fcd16d950b0e15233bbc3dd5f576b0573d31c8b1,2021-03-27T17:25:53Z,8ed2036dd473e1afc54af5d3fef86389c76b03d3
 63099829,41y08h,505470881,fquery,.all-contributorsrc,0d92bdc21071a4f14446b2dc3b23c6fecefb0f6a,2023-11-28T07:30:11Z,0b8e09f4c0d0622509afe71ee962290e098b474e
 64079569,XHiddenProjects,725583086,AsonetCMS,.all-contributorsrc,e0502ea117a8a56f6f8ad9744de7646ae4bbc7b0,2023-12-19T22:48:46Z,f2c2012def439da96b7f4c9e0a7232a93dd0c293
 16554557,WenyanLiu,204867761,CCFrank4dblp,.all-contributorsrc,3412cbf03e8b0e95925da56a5411dfc615a58db0,2023-12-22T15:16:27Z,e9e3078f1b07d22531327cff864ffd8ab87c9aaf
-4126967,timelessco,513813442,bookmark-tags,.all-contributorsrc,bd8bc2c9bf1470abfeabcffe2fd330afea7e72a5,2023-03-30T10:01:33Z,4f25d7b6c1d9ed8496596d29d945c6f2f7675473
 60640601,tpt-research,162965429,thepublictransport-app,.all-contributorsrc,d760743a6553d21eb87974b8cb91813af00b1578,2019-10-30T16:19:26Z,09b84659a4bfbacd43871da2514abf3411ed2f18
 115928896,gpx-animator,7943069,gpx-animator,.all-contributorsrc,47a8c792a65fa1e333d2c7d6f7e841e1bb82d11d,2023-11-24T12:55:41Z,0e8e52ad8788812b8e59ea0bfb13deca558608aa
 78830094,intuita-inc,589910704,codemod-registry,.all-contributorsrc,50a64942129eee18591efd61a78557cce024eeab,2024-01-10T11:58:23Z,ce9dd488add86be514801136940be706bd51f3cc
@@ -6874,7 +6746,7 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 43510799,santa112358,320058795,detectable_text_field,.all-contributorsrc,460487cac6204a96b91969a260936f86f6c3b9b0,2023-12-04T04:44:26Z,5cea924ac80f8eaee7ed675672db5852ceb377a5
 28938222,pyOpenSci,165885836,software-peer-review,.all-contributorsrc,14fc9091025a62948cf9452766690e3b24aaf563,2023-12-06T02:17:49Z,49361bbb88021c1db25dc6b8b7de4da6ad0b80bd
 132906091,gizatechxyz,656628748,giza-cli,.all-contributorsrc,50e73ffee4ea0133f7e7a4095659c1ac36e07d36,2024-01-17T14:38:59Z,9b5f8559c4d10d239cbaac34ba692ed36c14aede
-152522782,Paris-est-Ludique,417669777,intranet,.all-contributorsrc,ebdd8dccdd35bd10e820fbfbef0ecd00e4510c82,2021-10-15T23:53:56Z,6883a25ac97b22ecc8c3c93af61df78552582ce2
+101129029,Puddi-Puddi-Giga-Puddi,417669777,PEL-intranet,.all-contributorsrc,ebdd8dccdd35bd10e820fbfbef0ecd00e4510c82,2021-10-15T23:53:56Z,6883a25ac97b22ecc8c3c93af61df78552582ce2
 83219964,chaos-genius,371296634,chaos_genius,.all-contributorsrc,b42428cb82f9e4227a188a67c5e1616ea3688d21,2022-07-01T08:46:40Z,8f3ba876a315bdc1416e5d13235be6346d61afd5
 49292621,algoritmau,352086706,epic-react,react-fundamentals/.all-contributorsrc,fcd16d950b0e15233bbc3dd5f576b0573d31c8b1,2021-03-27T17:25:53Z,8ed2036dd473e1afc54af5d3fef86389c76b03d3
 63042992,Living-with-machines,430661738,MapReader,.all-contributorsrc,53766b671ca3f91f5188ed4c9bf164e568c1b6ac,2023-12-01T09:48:34Z,10de85ad8ffbef46a1793c61d4a93ddb44a17464
@@ -6907,7 +6779,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 114331892,bumpedyou,630044215,react-redux-typescript-guide,.all-contributorsrc,4ceb6c812633733f489fa72abe4f88f50ac4ad1a,2019-02-12T21:01:02Z,4aab4525a4cc9710926e1401c28706514f254be2
 91589201,bucketcat,727905309,termshark,.all-contributorsrc,230d3934758f2586b4229f24e0c935efcc9714e8,2022-11-01T02:08:37Z,ab2b4483c2c936910c7897f33811c995da314482
 147932588,angular-sanctuary,721093006,angular-hub,.all-contributorsrc,7a51174806f21c34c98b0a586a16a2f4b7ce6fd3,2023-12-29T13:55:35Z,65f7e65501ddd5844e8b4e9f3f6adfc9d7a179b6
-106312060,aim-rsf,680091381,ecr-day,.all-contributorsrc,724672ce165acc9c9ae071e58d649e77b8d0243f,2024-02-01T19:53:05Z,b76e360a867c1ac4d05e79eb6fbe024e7a57acaf
 5097968,jason-kerney,710392314,XPSummaries,.all-contributorsrc,67149427d9b45551ceda306d00bb4525915ec63b,2023-12-05T16:42:12Z,3d59ae94124886d24a7ed4cb6c516d39387ab1a9
 8136211,ehmicky,172788871,keep-func-props,.all-contributorsrc,7e4efc042d2f676f9eafe57f422d16c5a6b455ef,2022-12-04T15:03:10Z,738f2a65bf7b4487f8221f7cb90f08222832683d
 19818005,tangerwei,730604836,fijkplayer,.all-contributorsrc,3e1d25b86ca7303c4e8ff227849f7c94a7643432,2021-08-07T14:38:56Z,af0dc24473fcdf14822faa58f3b064d0ace96a4d
@@ -6947,7 +6818,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 85466117,Tnixc,731720894,blog-v2,.all-contributorsrc,2467184b8d6860636a72e4ae0d24c1ead3be8c13,2023-12-14T20:16:55Z,2d7d73b2b9100004c6fa2324e08623150e7ba653
 139280766,khulnasoft-lab,713096992,driftctl,.all-contributorsrc,92ed5153be8573ec8fa2237420ec996ddd5fe621,2023-11-08T09:45:34Z,29cf0eeaff7afd8cf9395d28eaf506b58145ee77
 111190250,GDSCITM,559157127,GDSCITM-official-website,.all-contributorsrc,065873de54f779109c64aee24f748cc0449f4299,2023-12-07T11:15:06Z,2d27b85791d8f87ffb01bc37aa39c4ec437cf2a8
-133192705,MildDrizzle,651182055,react-square-web-payments-sdk,.all-contributorsrc,6dfed31411cc680c3fb10ffbf77ca3de86f5220a,2022-04-06T02:31:34Z,3fe1462045bea880e18a52b1eabb025e6d1e1069
 16606790,technologiestiftung,730241458,citylab-jahresbericht-2023,.all-contributorsrc,25b37230decee7fb6313532207eddef39670e0ff,2023-12-19T16:12:38Z,19df79d2e94f752a731962d8266351c46f933ec6
 3900575,Arman92,127627678,go-tdlib,.all-contributorsrc,c1c0872756afa74f07527a2e7ff9373d9274ea61,2021-03-25T15:08:45Z,a33d696ad36cd0ac3afe16c66a504ee3b87c6c0d
 79885560,InfinityBotList,680041726,Enfinity,.all-contributorsrc,6f2412bf4b2b19443b736d4d6e79976a7f79ef81,2023-12-10T13:22:16Z,43dbaa03ed38e3b9515db7f12583982012d30e1c
@@ -6969,10 +6839,8 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 125018949,availproject,615239801,availproject.github.io,.all-contributorsrc,7227973d1623a5deddd77533922059b1d64d95f4,2023-12-21T18:18:13Z,13d9fc34ae955209b1ac82249437f8cb95f0e311
 5312607,jycouet,451914608,kitql,.all-contributorsrc,33cbdb6725819220b19fbe9c0deae4ca0b2e4108,2023-12-31T10:53:58Z,94d54747e6ac939a49fa21da2cb6ccfeccbac2ab
 46034532,Layoolar,734721319,betropolis,.all-contributorsrc,f0d3a6503553a3954bc75a3d3adabb868f50838a,2023-12-22T12:36:52Z,4262a57ccc8d9ef8cc3582d3daa6f54178ef793f
-50822352,fiechdus,708816464,useful-numerical-math-scripts,.all-contributorsrc,1857252148601ecf8b025276d00b100cee83074b,2023-12-18T09:55:25Z,497254f962695778c8b58aff4395ed7158d19a85
 3140621,oppahansi,633722329,javalings,.all-contributorsrc,f870d6cfbceef7f3d7b29ca403935505afc113f7,2023-05-23T19:39:09Z,56e4d164d1a7c2f05115592de9a624534912936e
 4126967,timelessco,513813442,recollect,.all-contributorsrc,bd8bc2c9bf1470abfeabcffe2fd330afea7e72a5,2023-03-30T10:01:33Z,4f25d7b6c1d9ed8496596d29d945c6f2f7675473
-128571844,vitsem,618767623,React-js-Native,.all-contributorsrc,c6bfdafc80bd001c26a73f28330bbf9b4ca953ff,2023-01-09T16:17:53Z,c8d10e48033244f66008d2727c4413933bbdd1e4
 1154637,movingtea,325007323,cloudBase-CMS,.all-contributorsrc,5ceb56dfaf90825d5a39b6a3c1e3aa3244ff0c48,2020-12-28T12:33:36Z,62fc2d3d06f7acaf9d057c0f399004e5697a5735
 59718977,Aakash007-ai,727656949,react-native-offline,.all-contributorsrc,24eb09f19d0adb8e20e802cc05c38d31396ddb6e,2023-12-05T10:05:53Z,75baabc0bbbc024c4be36da2d838f08ef71c9478
 75623303,jynba,407513618,web_design,swiper-master/.all-contributorsrc,29f67a39a2b2febc9bd274536ff53efec62ba16c,2022-09-08T01:58:30Z,177a88ef825c17a332f3906808655236bb31f10b
@@ -6986,17 +6854,15 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 14840170,bambooom,730306662,i-new-tab,.all-contributorsrc,396153e17e4b2ae53a553795424914570cacb16d,2023-12-11T16:32:36Z,181b9200ebc9d8c59bf086f919aec82cd19c89ed
 54554557,2lambda123,630009084,spotifyd,.all-contributorsrc,001fcbdc0fe8ba607f10ca7fa119a85a68f6af45,2021-02-03T14:35:04Z,90bd49df68e21a56fcadb8bb56b2dc8f1137d786
 32349458,pchuan98,734764778,aurora,.all-contributorsrc,305176be42e77f4df0951574b19f471b08398f30,2023-12-22T15:46:32Z,078357450c80efad84a493bc3bec0880883405a5
-132089793,zeyrbot,634033149,zeyr,.all-contributorsrc,95a004647f9e3c1bc5385eec4e2f263db9afcce0,2023-12-17T13:21:35Z,05a24f4f96116a08880700d55925b3a34b357d4f
 3140621,oppahansi,729503780,better_imports,.all-contributorsrc,1ddfd6652d2328ffd7c202a1582a949c1969325d,2023-12-22T14:05:00Z,22cf0379111a35d3ab7a72c27751f5957c7bb4a6
 72580859,FiniteSingularity,735102362,obs-noise,.all-contributorsrc,c9037aa83f4d079e628511f21b700b3c68ca5248,2023-12-23T17:13:31Z,3f72b5503eca660aa78539251882635c2b2eeb3a
 154761901,Your-Seo-Source,735413218,qwik,.all-contributorsrc,fd7165c93dfbf16ac789f3546bb06c715f90925c,2023-10-13T00:01:37Z,0d8412688fdc5f2cd6eccca9ef99e09d4891b238
 97388601,skybrush-io,679179454,faq,.all-contributorsrc,704a16a34db4db52a1fe1829d74b19223566d0bc,2023-08-21T16:09:15Z,0a3094d9e775f5a046e203a68e45fd494f9e2f46
 47064804,designly1,685759246,nextjs13-progress,.all-contributorsrc,1452b21f843dcf6e4ddbbe3430bb07dd03e00475,2023-12-24T17:23:25Z,1819117048f783dc51481d0696560420ee13bca8
 33907565,HakaCode,201714625,landing-page-for-bot-discord,.all-contributorsrc,e55c51a2250194b46f67dbb77e3400d0a135a82a,2023-12-26T06:40:05Z,288a5310fbe16f9aced51cebe0658be1c77f55b8
-90651349,0i1d2g3a4f5,724115526,Volume-Mixer-Extension,.all-contributorsrc,6b4319dffdca7c75ba0ff5e2ddb28d44d1bc3aa1,2023-11-28T16:36:57Z,1864dc6b7dfadb4a2a2cb9b2184949851362c633
 145856947,MediaEase,698353348,MediaEase,.all-contributorsrc,7c24bb0ade34a5b8d3c988611f1793dc1e70fe39,2023-09-29T18:11:54Z,43e9ac0b9f63dafda513556cc2485e19a151300d
 28938222,pyOpenSci,607914961,pyosMeta,.all-contributorsrc,40aa5c856275245d9d15d6fcf1ba11e86cdc8873,2023-12-20T19:59:38Z,4f93d5305844f487dbef36d287f55dca1618570f
-61180760,tiki,522569674,core-trail-endpoint,.all-contributorsrc,acf769349fbd066faf163c85907eb3205d03a764,2023-06-12T00:23:11Z,501e254e751e1647df3c139687c7e2ce906050a0
+184280809,tiki-deprecated,522569674,platform-cmp-trail-endpoint,.all-contributorsrc,acf769349fbd066faf163c85907eb3205d03a764,2023-06-12T00:23:11Z,501e254e751e1647df3c139687c7e2ce906050a0
 52345288,datalad-handbook,192547315,book,.all-contributorsrc,00301740a37b170cc126552ad74e2634d85dec65,2024-01-19T08:44:56Z,bc89d00ef23ec57070123df0a49497f78aafacac
 54672689,antoniordf,730702005,Rustlings-Solana-Bootcamp,homeworks_rust/.all-contributorsrc,463afea551be71973808bedd3339ce03e0bb1cc0,2023-05-20T16:05:31Z,26fd5c993249e24e6eb0828651497cface3e02e4
 11573263,rubyforgood,669934372,pet-rescue,.all-contributorsrc,0b98f8dccc43c1974fd4f2b19f9a37d287b4a66d,2024-01-26T14:36:25Z,c87057ead8e79b93c4dcbe5bfb2bb7bd5daf92de
@@ -7018,7 +6884,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 2825063,timothymalcham,670542287,uu-site,.all-contributorsrc,9f6a667c10612f845fa0e37916ff70b7f864e495,2023-06-22T21:25:38Z,4c0116542d819dcad46b71e73983e5b1fde89161
 10841650,yihou,737972408,chrome-chat,.all-contributorsrc,18bfcd64532c54339c117e0196a25bb38137c31c,2024-01-02T05:25:41Z,7651924c2658f418f0b0242da8d792d2e6506776
 42676840,pascal-codetaal,733104884,math-tutor,.all-contributorsrc,26d0088c7850499ccd10f47b2a5882d072bc398c,2023-12-18T15:15:57Z,093a9cc61b3550035dc0d92955c88edca7f492b6
-132089793,mushbot,634033149,mush,.all-contributorsrc,95a004647f9e3c1bc5385eec4e2f263db9afcce0,2023-12-17T13:21:35Z,05a24f4f96116a08880700d55925b3a34b357d4f
 70940312,nthu-pllab,710182857,pllab-simde,.all-contributorsrc,ceb1e737d94ac4db04cfee9074b0d89fa7756406,2023-05-31T11:59:44Z,1e1611d8d9a93e64a3ee56bc92bbc6ab4e08c32f
 656017,Xunnamius,736936228,black-flag-demo,.all-contributorsrc,17c92f14d48d2009577206ccf4d2ae79c0c6d586,2024-01-01T00:24:44Z,1a1e50f6110a0dbc0cf28c9bd1ae757e092c3f36
 46203625,MrHedmad,720446939,kerblam,.all-contributorsrc,1c85db58f5ae4f67f4406de30aac35cd1d12a92e,2023-12-06T14:57:31Z,513d8d4fdc12663b09b7fd606f17687f9000efda
@@ -7103,7 +6968,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 18037904,danielacb,714475152,course_epic-react,04-advanced-react-patterns/.all-contributorsrc,b7e4777f3a28fb7e94b1257ac333cb5f1ce11d26,2024-01-05T01:49:56Z,d167f00bc3aadc478b8dd21148abc876d8fc9067
 53403225,ZhangAIPI,306673849,ZhangAIPI.github.io,.all-contributorsrc,e797cbe714ea4d01adcd13533398868e56be93b9,2023-08-22T03:15:33Z,149fa8655240009e7db527bd219845ccf02e0267
 42848600,courtois-neuromod,379365897,anat.freesurfer,.all-contributorsrc,58a57f9ad4cfca07595ff91f18fc19d43f39245c,2024-01-16T20:47:00Z,1e74be0b1c0e0fa8c2f35047e3398858cbcf7347
-1061012,icai,197545536,transform,.all-contributorsrc,bdd7387394c08ac7b8f16c84914c3b5ac04aef1c,2023-01-30T07:20:54Z,02b2604aa64579829c2e5a7368f0173cbc70278f
 142090,FrancisVarga,743429142,nestjs-boiler,.all-contributorsrc,5ee82bb7da22e31b5ea726177ddf8c20c60e1783,2024-01-15T08:11:08Z,3d2852062b6cdb9491e2172140c9926c6887825d
 42516515,manthanguptaa,303978967,Portfolio_Wesbite,.all-contributorsrc,d2b986894421ec808f00570967622b9097bcaeb7,2020-09-27T09:08:27Z,5e896fd61865a34c3d12b6e6bdcffe11364e2ec5
 39927941,HelloRamo,721826170,Dijkstras-Algorithm,new_kopie/new1/test/jest-dom-main/.all-contributorsrc,5cdef4fba4b6202dd272792dd7e164d8a406f881,2024-01-16T05:41:33Z,45384aa127da3dca48f437faedf33ce6b0b684c6
@@ -7123,7 +6987,7 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 153802047,tiger773131,734526568,Full-Stack-developer,.all-contributorsrc,c648b6eecc6d37266a0973d3d5ffebdf246b93b8,2023-12-21T23:09:17Z,50ba2596b9daad8973fc448d1ec46a96e6f9325d
 111507537,radiositymap,526192721,page,.all-contributorsrc,1ea2184f3feb6e5a8f200e64a18bc06d11d1799c,2022-08-18T12:00:35Z,7123ee186c11493ff094b14a202466b72e25e6fa
 18304793,alan-turing-institute,612562305,professionalising-data-science-roles,.all-contributorsrc,c62437d9c8d442ad08acbea92ba109c6e6e625c3,2023-03-14T16:51:11Z,6eee17e3a561b865965c6475cfb13696f6828887
-156460825,Chassisml,367102623,chassis,.all-contributorsrc,7428dc0330c77d5802734634fe43c9d121a5afdd,2022-10-28T21:02:09Z,71a38f322801bb8adbc607061f33e975c7e2585c
+156460825,chassisml,367102623,chassis,.all-contributorsrc,7428dc0330c77d5802734634fe43c9d121a5afdd,2022-10-28T21:02:09Z,71a38f322801bb8adbc607061f33e975c7e2585c
 121966,trevorwang,179638898,retrofit.dart,.all-contributorsrc,eec6379afabd4e74d581822f7b57fd06f6f173eb,2021-11-16T02:33:10Z,ada33feddaf6cd0a5b397ee4ae9ae8c651daf21c
 128571844,gendevor,618767623,React-js-Native,.all-contributorsrc,c6bfdafc80bd001c26a73f28330bbf9b4ca953ff,2023-01-09T16:17:53Z,c8d10e48033244f66008d2727c4413933bbdd1e4
 11778717,BboyAkers,115583572,ReactProjects,epic-react-advanced-react-patterns/.all-contributorsrc,670ad77a172f610870aa639bc3fb5726654732d6,2024-01-17T16:56:06Z,d167f00bc3aadc478b8dd21148abc876d8fc9067
@@ -7136,7 +7000,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 3335181,JoshuaKGoldberg,150714745,eslint-plugin-package-json,.all-contributorsrc,b6af722e51678c397c52f7b6ee3d288796109cd8,2024-01-25T14:12:38Z,49178cd3d8ea1d47ae02522da23949d07736b298
 74750979,serupin,683218489,bot,.all-contributorsrc,df35389a5f76416dcc1faf75c01967705e923c2d,2023-05-31T18:59:38Z,06eaf0f7be0c68d0ccd37902fa601a3f9211c4f4
 47685150,Pavel401,687205481,Jobs-Scraper,.all-contributorsrc,cbcc16592a4b024a872e4c4ec680f204ce377680,2024-01-23T19:47:24Z,c91d9c7cd5f34b0826a235ddaaf0833393de891c
-126652719,PrivateUploader,587785906,Flowinity,.all-contributorsrc,8afdd8b244b2f9b58e836ff00d76276e250aa0e5,2023-05-21T09:49:08Z,551210be06eea4bbfb9c08c53c5b333ffc65f772
 7302317,yovanoc,745862755,trpc-uws,.all-contributorsrc,7c64119ec975c0019463b3883d62e35b561829f1,2024-01-20T11:27:59Z,07f048b834ab3fc07d73e88272db60d65a3ac166
 1692894,kanyIO,208050812,Magpi_Dev,.all-contributorsrc,5f915c3401538a683e015bee50491734d62f327d,2019-09-16T10:17:04Z,08eca15d95bae80dc8ff0710fda4a0cf998bd02e
 7082868,carscx,730392248,ts-spa,.all-contributorsrc,672d276948e71bd0c3ba959b1df81b78897ba620,2023-12-11T20:33:39Z,37218afd98de07e8da1395e86ff01d0d37517ae2
@@ -7182,7 +7045,6 @@ owner_id,owner_login,repo_id,repo_name,path,last_commit_sha,last_updated_at,last
 84352926,HoagieMan5000,454251856,twitch-favorites,.all-contributorsrc,c003136ff80a7ba39bab113f3396a561c00f5ddf,2024-01-23T05:42:40Z,5ba03b3aa0bf38fcd62cfb4ee7bc98abf7e19e7d
 90724692,habib-N19,745522036,drive-auto-download-link-generator-chrome-extension,.all-contributorsrc,57d73f493e15850a77f198c49fdc58375b920732,2024-01-19T14:16:53Z,5ba03b3aa0bf38fcd62cfb4ee7bc98abf7e19e7d
 103138833,placeAtlas,657125218,atlas-2023,.all-contributorsrc,42081be311301f3e112a21c109a878a89960938c,2023-07-24T12:58:51Z,67b96586d838947376c6464a924bc175d3e31e54
-70335387,nacky-dev,513831220,todo-app-template,.all-contributorsrc,dce36fa6d33ab10165d530b8148d58a492ae4b95,2022-07-14T09:05:38Z,5a09939f0b970837d6c0d3c9df00344839a7199a
 63714044,policumbent,319675501,policumbent-website,.all-contributorsrc,2911473d4144d7c49669ddcef8636a18bfe67062,2021-03-02T17:00:31Z,80cc2cf0274c1999a023c73a7ffbceb29c11982a
 20243897,totvs,288718550,tds-parsers,.all-contributorsrc,b1d0a3b3c4faea60f49144ff9d7f7bf55bd0e1c0,2020-08-19T12:19:41Z,73cc4b18901e38fc9975a518253bd923a37bc1dd
 11336745,bradgarropy,147256319,gatsby-starter,.all-contributorsrc,afb250a16de72c7b41f0e1d8e2e02847dc517fca,2021-03-17T03:47:14Z,8471366f93de59daeb94507a1cefba9307e55a30
