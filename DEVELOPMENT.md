@@ -2,6 +2,24 @@
 
 This guide is for maintainers who want to test the import collector on their own computer. For how the workflow and the data work, see [docs.md](docs.md).
 
+## Checking one owner's repos without changing the data
+
+To test a collector change on a few repos you know, before a full run, use `scripts/check-new-contributions.js`. It reads the commits since our data ends for one owner's `.all-contributorsrc` files, and reports what the collector would add. It doesn't change anything in `data/`.
+
+You need the same private key as for a full run (see [Step 1](#step-1-create-a-private-key) and [Step 2](#step-2-store-the-key-outside-the-repo) below). Then, from the root of this repo:
+
+```sh
+GITHUB_APP_ID=355864 GITHUB_PRIVATE_KEY="$(cat ~/.keys/import.pem)" \
+  node scripts/check-new-contributions.js pyOpenSci
+```
+
+The owner name must match `owner_login` in `data/source-files.csv`, including case. For each file it prints two numbers:
+
+- **found**: what the collector reads from the new commits, before filtering. It includes everyone already in the file.
+- **new**: what's left after dropping contributions already in `data/contributions/`. This is what the collector would record.
+
+The new contributions are saved to `.results/new-contributions-<owner>.csv`. To save them somewhere else, add a path as a second argument.
+
 ## Running the collector locally
 
 Run the collector on your own computer to test a change before it reaches the daily workflow. Examples: a code change, a Node upgrade, or new app credentials.
