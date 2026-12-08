@@ -13,6 +13,7 @@ import {
   ENDORSEMENTS_PATH,
 } from "./lib/constants.js";
 import { endorsementToUniqueKey } from "./lib/endorsement-to-unique-key.js";
+import { keepNewEndorsements } from "./lib/keep-new-endorsements.js";
 import { sourceFilesToUniqueKey } from "./lib/source-file-to-unique-key.js";
 import { MAX_RETRY_COUNT } from "./lib/octokit.js";
 
@@ -227,10 +228,21 @@ export default async function run(app, logger = pino()) {
       continue;
     }
 
+    // drop contributions already in the data (see keep-new-endorsements.js)
+    const newEndorsements = keepNewEndorsements(
+      endorsements,
+      state.knownEndorsements
+    );
+
+    if (newEndorsements.length === 0) {
+      sourceFileLogger.info(`No new endorsements found`);
+      continue;
+    }
+
     // add endorsement
     await appendFile(
       ENDORSEMENTS_PATH,
-      endorsements
+      newEndorsements
         .map((endorsement) =>
           [
             ++seq,
@@ -242,7 +254,9 @@ export default async function run(app, logger = pino()) {
         .join("\n") + "\n"
     );
 
-    sourceFileLogger.info(`${endorsements.length} endorsements found`);
+    sourceFileLogger.info(
+      `${endorsements.length} endorsements (${newEndorsements.length} new) found`
+    );
   }
 
   // search for ".all-contributorsrc" files
@@ -327,23 +341,15 @@ export default async function run(app, logger = pino()) {
         ].join(",") + "\n"
       );
 
-      const uniqueEndorsements = endorsements
-        .map((endorsement) => {
-          const key = endorsementToUniqueKey(endorsement);
-
-          if (state.knownEndorsements.has(key)) {
-            sourceFileLogger.info(`Skipping known endorsement`, { key });
-            return;
-          }
-
-          return [
-            ++seq,
-            ...ENDORSEMENTS_COLUMNS.slice(1).map(
-              (column) => endorsement[column]
-            ),
-          ].join(",");
-        })
-        .filter(Boolean);
+      const uniqueEndorsements = keepNewEndorsements(
+        endorsements,
+        state.knownEndorsements
+      ).map((endorsement) =>
+        [
+          ++seq,
+          ...ENDORSEMENTS_COLUMNS.slice(1).map((column) => endorsement[column]),
+        ].join(",")
+      );
 
       if (uniqueEndorsements.length > 0) {
         await appendFile(
@@ -353,7 +359,7 @@ export default async function run(app, logger = pino()) {
       }
 
       sourceFileLogger.info(
-        `${endorsements.length} endorsements (${uniqueEndorsements} new) found`
+        `${endorsements.length} endorsements (${uniqueEndorsements.length} new) found`
       );
     }
   }
