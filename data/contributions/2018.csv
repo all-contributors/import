@@ -25,7 +25,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 1939,58591984,nambirajan-goxai,319548131,react-dropdown-tree-select,781818,mrchief,4504265,nikolap,bug,2018-10-30T00:56:41Z,https://github.com/nambirajan-goxai/react-dropdown-tree-select/commit/073c0b58572b9fdc6250cd2324f10f3b78408f6e
 1940,58591984,nambirajan-goxai,319548131,react-dropdown-tree-select,781818,mrchief,63244634,ramonrf,bug,2018-10-30T00:56:41Z,https://github.com/nambirajan-goxai/react-dropdown-tree-select/commit/073c0b58572b9fdc6250cd2324f10f3b78408f6e
 1941,58591984,nambirajan-goxai,319548131,react-dropdown-tree-select,781818,mrchief,10716099,sarada-cheukupalli,ideas,2018-10-30T00:56:41Z,https://github.com/nambirajan-goxai/react-dropdown-tree-select/commit/073c0b58572b9fdc6250cd2324f10f3b78408f6e
-1942,58591984,nambirajan-goxai,319548131,react-dropdown-tree-select,781818,mrchief,7589718,priyanshu92,ideas,2018-10-30T01:00:12Z,https://github.com/nambirajan-goxai/react-dropdown-tree-select/commit/5289562e2ec3770c012bccc12ea0e894a4eadbca
 1943,58591984,nambirajan-goxai,319548131,react-dropdown-tree-select,781818,mrchief,45608461,dilip025,code,2018-12-06T01:37:56Z,https://github.com/nambirajan-goxai/react-dropdown-tree-select/commit/24edcd56b7043234c77cb4abae8e68129f6bc36c
 2217,40146460,brazilian-utils,136650000,brazilian-utils,5044101,hyanmandian,5044101,hyanmandian,code,2018-06-10T01:36:57Z,https://github.com/brazilian-utils/brazilian-utils/commit/a37c27cedab841e471c1586e8c34b4377422c81b
 2218,40146460,brazilian-utils,136650000,brazilian-utils,5044101,hyanmandian,5044101,hyanmandian,doc,2018-06-10T01:36:57Z,https://github.com/brazilian-utils/brazilian-utils/commit/a37c27cedab841e471c1586e8c34b4377422c81b
@@ -36,9 +35,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 2223,40146460,brazilian-utils,136650000,brazilian-utils,5044101,hyanmandian,4587602,lucassveloso,test,2018-06-10T01:36:57Z,https://github.com/brazilian-utils/brazilian-utils/commit/a37c27cedab841e471c1586e8c34b4377422c81b
 2224,40146460,brazilian-utils,136650000,brazilian-utils,5044101,hyanmandian,508827,andreoav,ideas,2018-06-10T01:36:57Z,https://github.com/brazilian-utils/brazilian-utils/commit/a37c27cedab841e471c1586e8c34b4377422c81b
 2225,40146460,brazilian-utils,136650000,brazilian-utils,508827,andreoav,508827,andreoav,tool,2018-06-15T02:24:46Z,https://github.com/brazilian-utils/brazilian-utils/commit/eb5ad2ab641abffdfc1c599965d99b946dbc9e4e
-2226,40146460,brazilian-utils,136650000,brazilian-utils,508827,andreoav,508827,andreoav,ideas,2018-06-19T00:30:16Z,https://github.com/brazilian-utils/brazilian-utils/commit/0e231ad4bf2ae370bd05717a12b2ec24ed76ac3d
-2227,40146460,brazilian-utils,136650000,brazilian-utils,508827,andreoav,508827,andreoav,tool,2018-06-19T00:30:16Z,https://github.com/brazilian-utils/brazilian-utils/commit/0e231ad4bf2ae370bd05717a12b2ec24ed76ac3d
-2228,40146460,brazilian-utils,136650000,brazilian-utils,4587602,lucassveloso,4587602,lucassveloso,test,2018-06-22T00:43:10Z,https://github.com/brazilian-utils/brazilian-utils/commit/1f33768847d471864075a4d509816bb33dbf320d
 2229,40146460,brazilian-utils,136650000,brazilian-utils,508827,andreoav,12724212,matalmeida,code,2018-06-29T02:03:18Z,https://github.com/brazilian-utils/brazilian-utils/commit/dd41e77a2e402c8bbc9686cd919d515e00bb1714
 2230,40146460,brazilian-utils,136650000,brazilian-utils,508827,andreoav,12724212,matalmeida,doc,2018-06-29T02:03:18Z,https://github.com/brazilian-utils/brazilian-utils/commit/dd41e77a2e402c8bbc9686cd919d515e00bb1714
 2231,40146460,brazilian-utils,136650000,brazilian-utils,508827,andreoav,12724212,matalmeida,test,2018-06-29T02:03:18Z,https://github.com/brazilian-utils/brazilian-utils/commit/dd41e77a2e402c8bbc9686cd919d515e00bb1714
@@ -1295,7 +1291,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 16625,37479592,talkgo,125642885,night,1710912,yangwenmai,1336914,shaqsnake,code,2018-08-01T03:30:06Z,https://github.com/talkgo/night/commit/5f5273de3fb666517f63c42e577ed06b0544f509
 16626,37479592,talkgo,125642885,night,1710912,yangwenmai,5728787,tbwisk,code,2018-08-01T03:30:09Z,https://github.com/talkgo/night/commit/3ecde3e07a0e096952b4afe09b3fd6d1abc6c855
 16627,37479592,talkgo,125642885,night,1710912,yangwenmai,416141,toontong,code,2018-08-01T03:30:11Z,https://github.com/talkgo/night/commit/0decd6c70fd6ec10cad1541a6316ed22220cd916
-16628,37479592,talkgo,125642885,night,1710912,yangwenmai,1710912,yangwenmai,blog,2018-08-01T04:11:26Z,https://github.com/talkgo/night/commit/0645263e44ec7d957be92128033ffb0ede9cc8b6
 16629,37479592,talkgo,125642885,night,1710912,yangwenmai,1710912,yangwenmai,bug,2018-08-01T04:11:26Z,https://github.com/talkgo/night/commit/0645263e44ec7d957be92128033ffb0ede9cc8b6
 16630,37479592,talkgo,125642885,night,1710912,yangwenmai,1710912,yangwenmai,design,2018-08-01T04:11:26Z,https://github.com/talkgo/night/commit/0645263e44ec7d957be92128033ffb0ede9cc8b6
 16631,37479592,talkgo,125642885,night,1710912,yangwenmai,1710912,yangwenmai,doc,2018-08-01T04:11:26Z,https://github.com/talkgo/night/commit/0645263e44ec7d957be92128033ffb0ede9cc8b6
@@ -1501,7 +1496,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 19043,7592161,ViacomInc,104899694,data-point,235111,acatl,16357592,victorsingh,bug,2018-01-10T20:00:41Z,https://github.com/ViacomInc/data-point/pull/134
 19044,7592161,ViacomInc,104899694,data-point,235111,acatl,16357592,victorsingh,doc,2018-02-14T22:59:53Z,https://github.com/ViacomInc/data-point/pull/209
 19045,7592161,ViacomInc,104899694,data-point,235111,acatl,16357592,victorsingh,test,2018-02-14T22:59:53Z,https://github.com/ViacomInc/data-point/pull/209
-19046,7592161,ViacomInc,104899694,data-point,235111,acatl,16357592,victorsingh,bug,2018-02-14T22:59:53Z,https://github.com/ViacomInc/data-point/pull/209
 20167,2083930,lbogdan,188287300,codesandbox-client-drone,587016,CompuIves,72871789,julianmayorga,code,2018-01-10T13:51:08Z,https://github.com/lbogdan/codesandbox-client-drone/commit/b670e79fae322efe49a0ad2d1d4cddb297beb6a3
 20168,2083930,lbogdan,188287300,codesandbox-client-drone,587016,CompuIves,13774309,arthurdenner,code,2018-01-13T14:52:47Z,https://github.com/lbogdan/codesandbox-client-drone/commit/043d287beb056c2acec5bd4b7790eb7ed049de54
 20169,2083930,lbogdan,188287300,codesandbox-client-drone,587016,CompuIves,12954909,radi-cho,bug,2018-01-15T22:52:40Z,https://github.com/lbogdan/codesandbox-client-drone/commit/424490ecbcbc6ab23b0ec8e3c779ca65cd188c94
@@ -1822,7 +1816,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 26674,52179379,carbon-app,94498635,carbon,10369094,jakedex,253398,narkoz,code,2018-02-08T16:40:20Z,https://github.com/carbon-app/carbon/commit/e3d264688543736c59e8465c27f128eec1d5172d
 26675,52179379,carbon-app,94498635,carbon,10369094,jakedex,13263073,molnarmark,code,2018-02-21T22:55:13Z,https://github.com/carbon-app/carbon/commit/d044beb977252598af921e1454bc1c488811831c
 26676,52179379,carbon-app,94498635,carbon,10369094,jakedex,1459450,tetra2000,code,2018-02-25T16:14:01Z,https://github.com/carbon-app/carbon/commit/b7adab9bea06c460cdac3c182cc2619ea990150d
-26677,52179379,carbon-app,94498635,carbon,10369094,jakedex,14319020,martinfrancois,code,2018-03-06T01:56:26Z,https://github.com/carbon-app/carbon/commit/6e8bb18b002e14550ed39a7e7a70060c1be0cf04
 26678,52179379,carbon-app,94498635,carbon,3630346,raphamorim,3630346,raphamorim,code,2018-03-21T04:08:36Z,https://github.com/carbon-app/carbon/commit/7f40e9b4692bbb857d40749ee8d7c44e528755f5
 26679,52179379,carbon-app,94498635,carbon,27292,camflan,27292,camflan,code,2018-04-09T00:48:59Z,https://github.com/carbon-app/carbon/commit/98403b2ad2831f98f66e6b18b2349941b54c4b32
 26680,52179379,carbon-app,94498635,carbon,10078572,briandennis,6516758,ericadamski,code,2018-04-12T15:09:18Z,https://github.com/carbon-app/carbon/commit/fd63008f12684a84af629312407462110fc4afe7
@@ -1859,7 +1852,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 27555,11556339,IceEnd,127407374,Yosoro,11556339,IceEnd,8283616,ntsd,code,2018-08-13T18:11:40Z,https://github.com/IceEnd/Yosoro/pull/45
 27556,11556339,IceEnd,127407374,Yosoro,11556339,IceEnd,32113014,austinleath,doc,2018-08-13T18:11:40Z,https://github.com/IceEnd/Yosoro/pull/45
 27557,11556339,IceEnd,127407374,Yosoro,11556339,IceEnd,8417583,afractal,doc,2018-08-13T18:11:40Z,https://github.com/IceEnd/Yosoro/pull/45
-27558,11556339,IceEnd,127407374,Yosoro,11556339,IceEnd,11556339,iceend,test,2018-08-13T18:16:57Z,https://github.com/IceEnd/Yosoro/commit/1f99b17adc62c83a50466b1dcdd0d82c6e995243
 27559,11556339,IceEnd,127407374,Yosoro,11556339,IceEnd,11440779,pixcai,code,2018-11-11T13:09:23Z,https://github.com/IceEnd/Yosoro/commit/8f792d58f8548a99e705fcbaf181d2c0ea88cba2
 27733,1762868,vicentedealencar,149077114,react-agnostic,1762868,vicentedealencar,1762868,vicentedealencar,code,2018-09-17T04:10:49Z,https://github.com/vicentedealencar/react-agnostic/commit/2d4b3fcb430c518d3fb33c959b6073100ea77c52
 27734,1762868,vicentedealencar,149077114,react-agnostic,1762868,vicentedealencar,1762868,vicentedealencar,doc,2018-09-17T04:10:49Z,https://github.com/vicentedealencar/react-agnostic/commit/2d4b3fcb430c518d3fb33c959b6073100ea77c52
@@ -2088,7 +2080,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 30596,46410174,all-contributors,52742043,cli,1500684,kentcdodds,3534236,jakebolam,code,2018-12-28T15:35:54Z,https://github.com/all-contributors/cli/pull/123
 30597,46410174,all-contributors,52742043,cli,1500684,kentcdodds,3534236,jakebolam,doc,2018-12-28T15:35:54Z,https://github.com/all-contributors/cli/pull/123
 30598,46410174,all-contributors,52742043,cli,1500684,kentcdodds,3534236,jakebolam,test,2018-12-28T15:35:54Z,https://github.com/all-contributors/cli/pull/123
-30599,46410174,all-contributors,52742043,cli,1500684,kentcdodds,3534236,jakebolam,test,2018-12-29T06:57:08Z,https://github.com/all-contributors/cli/pull/125
 32187,30082377,gitpoint,86202845,git-point,12476932,housseindjirdeh,5800039,ctownsdin,code,2018-01-07T02:28:51Z,https://github.com/gitpoint/git-point/pull/685
 32188,30082377,gitpoint,86202845,git-point,304450,machour,7470681,apoeco,code,2018-01-16T13:27:42Z,https://github.com/gitpoint/git-point/commit/9f52d24c7896c249ab19998cc0ef12a8508fe28b
 32189,30082377,gitpoint,86202845,git-point,12476932,housseindjirdeh,9337254,arjun-sna,code,2018-01-28T02:57:07Z,https://github.com/gitpoint/git-point/pull/703
@@ -2553,7 +2544,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 37191,3764868,tomastrajan,90904321,angular-ngrx-material-starter,3764868,tomastrajan,3764868,tomastrajan,tutorial,2018-08-12T09:14:30Z,https://github.com/tomastrajan/angular-ngrx-material-starter/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
 37192,3764868,tomastrajan,90904321,angular-ngrx-material-starter,3764868,tomastrajan,3764868,tomastrajan,blog,2018-08-12T09:14:30Z,https://github.com/tomastrajan/angular-ngrx-material-starter/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
 37193,3764868,tomastrajan,90904321,angular-ngrx-material-starter,3764868,tomastrajan,1336862,shootermv,bug,2018-08-12T09:14:30Z,https://github.com/tomastrajan/angular-ngrx-material-starter/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
-37194,3764868,tomastrajan,90904321,angular-ngrx-material-starter,3764868,tomastrajan,14813201,hhubik,doc,2018-08-12T09:14:30Z,https://github.com/tomastrajan/angular-ngrx-material-starter/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
 37195,3764868,tomastrajan,90904321,angular-ngrx-material-starter,3764868,tomastrajan,28659384,timdeschryver,code,2018-08-12T09:14:30Z,https://github.com/tomastrajan/angular-ngrx-material-starter/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
 37196,3764868,tomastrajan,90904321,angular-ngrx-material-starter,3764868,tomastrajan,28659384,timdeschryver,review,2018-08-12T09:14:30Z,https://github.com/tomastrajan/angular-ngrx-material-starter/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
 37197,3764868,tomastrajan,90904321,angular-ngrx-material-starter,3764868,tomastrajan,28659384,timdeschryver,ideas,2018-08-12T09:14:30Z,https://github.com/tomastrajan/angular-ngrx-material-starter/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
@@ -3018,7 +3008,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 47962,34904042,isomorphic-git,98770076,isomorphic-git,587740,billiegoose,827205,danielruf,code,2018-05-12T21:23:19Z,https://github.com/isomorphic-git/isomorphic-git/commit/e1d2443cb46c06e0f2137798f3ef9019d9a7c4d3
 47963,34904042,isomorphic-git,98770076,isomorphic-git,587740,billiegoose,10220449,bokuweb,code,2018-05-17T03:49:27Z,https://github.com/isomorphic-git/isomorphic-git/commit/7367a3d790ed21779e8b69892a71c6f712cba5f0
 47964,34904042,isomorphic-git,98770076,isomorphic-git,587740,billiegoose,10220449,bokuweb,test,2018-05-17T03:49:27Z,https://github.com/isomorphic-git/isomorphic-git/commit/7367a3d790ed21779e8b69892a71c6f712cba5f0
-47965,34904042,isomorphic-git,98770076,isomorphic-git,587740,billiegoose,10220449,bokuweb,test,2018-05-18T21:58:59Z,https://github.com/isomorphic-git/isomorphic-git/commit/ec081303f8a3036203023844094055b3bb3ed641
 47966,34904042,isomorphic-git,98770076,isomorphic-git,587740,billiegoose,280241,jcubic,question,2018-05-23T12:06:19Z,https://github.com/isomorphic-git/isomorphic-git/commit/25802d78cadb2b3c2b1bae196378a6f1922ccea0
 47967,34904042,isomorphic-git,98770076,isomorphic-git,587740,billiegoose,280241,jcubic,bug,2018-05-23T12:06:19Z,https://github.com/isomorphic-git/isomorphic-git/commit/25802d78cadb2b3c2b1bae196378a6f1922ccea0
 47968,34904042,isomorphic-git,98770076,isomorphic-git,587740,billiegoose,280241,jcubic,code,2018-05-23T12:06:19Z,https://github.com/isomorphic-git/isomorphic-git/commit/25802d78cadb2b3c2b1bae196378a6f1922ccea0
@@ -3043,7 +3032,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 47987,34904042,isomorphic-git,98770076,isomorphic-git,587740,billiegoose,2294309,pytlesk4,code,2018-11-09T22:43:11Z,https://github.com/isomorphic-git/isomorphic-git/commit/0f22d63b2f01e68040d289c7d51fbe4c82756226
 47988,34904042,isomorphic-git,98770076,isomorphic-git,587740,billiegoose,2793551,vmarkovtsev,bug,2018-12-02T05:46:51Z,https://github.com/isomorphic-git/isomorphic-git/commit/b2c45fc1121ef1efa0570b5872632e23637a5f26
 47989,34904042,isomorphic-git,98770076,isomorphic-git,587740,billiegoose,18474125,yuhr,ideas,2018-12-02T05:46:51Z,https://github.com/isomorphic-git/isomorphic-git/commit/b2c45fc1121ef1efa0570b5872632e23637a5f26
-47990,34904042,isomorphic-git,98770076,isomorphic-git,587740,billiegoose,79351,mojavelinux,ideas,2018-12-05T23:58:12Z,https://github.com/isomorphic-git/isomorphic-git/commit/f44ad41afb57563e9e93a6343a6957798d474a8e
 47991,34904042,isomorphic-git,98770076,isomorphic-git,587740,billiegoose,18474125,yuhr,code,2018-12-11T16:29:03Z,https://github.com/isomorphic-git/isomorphic-git/commit/dde57aa7149bb0cf82c92c002fe9fd7c16a84470
 47992,34904042,isomorphic-git,98770076,isomorphic-git,587740,billiegoose,18474125,yuhr,test,2018-12-11T16:29:03Z,https://github.com/isomorphic-git/isomorphic-git/commit/dde57aa7149bb0cf82c92c002fe9fd7c16a84470
 48228,4931048,vivek12345,156772933,react-polling-hook,4931048,vivek12345,4931048,vivek12345,doc,2018-11-08T21:42:58Z,https://github.com/vivek12345/react-polling-hook/commit/2991c09134a5885429852b5b46cdbcbeafddc77f
@@ -3359,15 +3347,12 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 53926,33198759,zino-hofmann,136611648,graphql-flutter,17142193,HofmannZ,17142193,hofmannz,example,2018-06-15T11:44:21Z,https://github.com/zino-hofmann/graphql-flutter/commit/528bbdaf3b8ccd4384e268eeb5f2475a485a8b8e
 53927,33198759,zino-hofmann,136611648,graphql-flutter,17142193,HofmannZ,17142193,hofmannz,ideas,2018-06-15T11:44:21Z,https://github.com/zino-hofmann/graphql-flutter/commit/528bbdaf3b8ccd4384e268eeb5f2475a485a8b8e
 53928,33198759,zino-hofmann,136611648,graphql-flutter,17142193,HofmannZ,17142193,hofmannz,review,2018-06-15T11:44:21Z,https://github.com/zino-hofmann/graphql-flutter/commit/528bbdaf3b8ccd4384e268eeb5f2475a485a8b8e
-53929,33198759,zino-hofmann,136611648,graphql-flutter,17142193,HofmannZ,17142193,hofmannz,review,2018-06-15T18:01:42Z,https://github.com/zino-hofmann/graphql-flutter/commit/034fff95a7ff363f130dd9067dca1ff2391f3fec
 53930,33198759,zino-hofmann,136611648,graphql-flutter,17142193,HofmannZ,4757453,eusdima,review,2018-06-21T16:07:27Z,https://github.com/zino-hofmann/graphql-flutter/commit/4b57c4131cd29d58f415997bb99f420b823232cf
 53931,33198759,zino-hofmann,136611648,graphql-flutter,17142193,HofmannZ,5178217,camuthig,code,2018-06-25T11:35:42Z,https://github.com/zino-hofmann/graphql-flutter/commit/ff42f38c906ddeeec3e306aaac8bb2d314282aef
 53932,33198759,zino-hofmann,136611648,graphql-flutter,17142193,HofmannZ,5178217,camuthig,doc,2018-06-25T11:35:42Z,https://github.com/zino-hofmann/graphql-flutter/commit/ff42f38c906ddeeec3e306aaac8bb2d314282aef
 53933,33198759,zino-hofmann,136611648,graphql-flutter,17142193,HofmannZ,5178217,camuthig,example,2018-06-25T11:35:42Z,https://github.com/zino-hofmann/graphql-flutter/commit/ff42f38c906ddeeec3e306aaac8bb2d314282aef
 53934,33198759,zino-hofmann,136611648,graphql-flutter,17142193,HofmannZ,5178217,camuthig,ideas,2018-06-25T11:35:42Z,https://github.com/zino-hofmann/graphql-flutter/commit/ff42f38c906ddeeec3e306aaac8bb2d314282aef
-53935,33198759,zino-hofmann,136611648,graphql-flutter,17142193,HofmannZ,4757453,eusdima,review,2018-07-17T13:56:50Z,https://github.com/zino-hofmann/graphql-flutter/commit/58765613d4e8ca8620bb96b105d9b4a5da661250
 53936,33198759,zino-hofmann,136611648,graphql-flutter,17142193,HofmannZ,17142193,hofmannz,infra,2018-07-17T13:56:50Z,https://github.com/zino-hofmann/graphql-flutter/commit/58765613d4e8ca8620bb96b105d9b4a5da661250
-53937,33198759,zino-hofmann,136611648,graphql-flutter,17142193,HofmannZ,17142193,hofmannz,review,2018-07-17T13:56:50Z,https://github.com/zino-hofmann/graphql-flutter/commit/58765613d4e8ca8620bb96b105d9b4a5da661250
 53938,33198759,zino-hofmann,136611648,graphql-flutter,17142193,HofmannZ,7611406,cal-pratt,bug,2018-07-17T13:56:50Z,https://github.com/zino-hofmann/graphql-flutter/commit/58765613d4e8ca8620bb96b105d9b4a5da661250
 53939,33198759,zino-hofmann,136611648,graphql-flutter,17142193,HofmannZ,7611406,cal-pratt,code,2018-07-17T13:56:50Z,https://github.com/zino-hofmann/graphql-flutter/commit/58765613d4e8ca8620bb96b105d9b4a5da661250
 53940,33198759,zino-hofmann,136611648,graphql-flutter,17142193,HofmannZ,7611406,cal-pratt,doc,2018-07-17T13:56:50Z,https://github.com/zino-hofmann/graphql-flutter/commit/58765613d4e8ca8620bb96b105d9b4a5da661250
@@ -3428,7 +3413,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 54416,11317458,borela,56852832,naomi,11317458,borela,120596,davidcalhoun,ideas,2018-08-13T19:35:16Z,https://github.com/borela/naomi/commit/846cd00ac2be6952adf8df3694b8e8c7eb7fa5ff
 54417,11317458,borela,56852832,naomi,11317458,borela,2124761,streetstrider,bug,2018-08-13T19:35:16Z,https://github.com/borela/naomi/commit/846cd00ac2be6952adf8df3694b8e8c7eb7fa5ff
 54418,11317458,borela,56852832,naomi,11317458,borela,2124761,streetstrider,ideas,2018-08-13T19:35:16Z,https://github.com/borela/naomi/commit/846cd00ac2be6952adf8df3694b8e8c7eb7fa5ff
-54419,11317458,borela,56852832,naomi,11317458,borela,208149,franciscolourenco,code,2018-08-19T12:19:43Z,https://github.com/borela/naomi/commit/91c3b1ff1c9db763c68c7e69bb28d78d37a35bca
 54420,11317458,borela,56852832,naomi,11317458,borela,4704508,mauricioandrades,bug,2018-08-19T12:19:43Z,https://github.com/borela/naomi/commit/91c3b1ff1c9db763c68c7e69bb28d78d37a35bca
 54421,11317458,borela,56852832,naomi,11317458,borela,44148,gerardroche,code,2018-08-19T12:19:43Z,https://github.com/borela/naomi/commit/91c3b1ff1c9db763c68c7e69bb28d78d37a35bca
 54422,11317458,borela,56852832,naomi,11317458,borela,2849183,seanders,bug,2018-08-25T11:53:30Z,https://github.com/borela/naomi/commit/1c42cb1ded872794db281a0100fc069f38413cb8
@@ -4017,7 +4001,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 67046,768910,igormusardo,463655416,react-dropdown-tree,781818,mrchief,4504265,nikolap,bug,2018-10-30T00:56:41Z,https://github.com/igormusardo/react-dropdown-tree/commit/073c0b58572b9fdc6250cd2324f10f3b78408f6e
 67047,768910,igormusardo,463655416,react-dropdown-tree,781818,mrchief,63244634,ramonrf,bug,2018-10-30T00:56:41Z,https://github.com/igormusardo/react-dropdown-tree/commit/073c0b58572b9fdc6250cd2324f10f3b78408f6e
 67048,768910,igormusardo,463655416,react-dropdown-tree,781818,mrchief,10716099,sarada-cheukupalli,ideas,2018-10-30T00:56:41Z,https://github.com/igormusardo/react-dropdown-tree/commit/073c0b58572b9fdc6250cd2324f10f3b78408f6e
-67049,768910,igormusardo,463655416,react-dropdown-tree,781818,mrchief,7589718,priyanshu92,ideas,2018-10-30T01:00:12Z,https://github.com/igormusardo/react-dropdown-tree/commit/5289562e2ec3770c012bccc12ea0e894a4eadbca
 67050,768910,igormusardo,463655416,react-dropdown-tree,781818,mrchief,45608461,dilip025,code,2018-12-06T01:37:56Z,https://github.com/igormusardo/react-dropdown-tree/commit/24edcd56b7043234c77cb4abae8e68129f6bc36c
 67098,4002137,akameco,97478947,s2s,4002137,akameco,911952,pocketberserker,doc,2018-01-12T19:01:57Z,https://github.com/akameco/s2s/commit/ad5995662b662ef2871675eea7bf6f6b90a3438f
 67106,592876,rpearce,162380315,react-with-forwarded-ref,592876,rpearce,592876,rpearce,code,2018-12-19T04:50:30Z,https://github.com/rpearce/react-with-forwarded-ref/commit/ca40045d01efee17a8ae28737ff237561f843fc7
@@ -4325,8 +4308,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 69421,28384334,colyseus,46684632,colyseus,130494,endel,2755221,havingfunq,bug,2018-01-22T17:16:00Z,https://github.com/colyseus/colyseus/commit/e14e8a5566b5b68fc2b88403af8afb959f54a17f
 69422,28384334,colyseus,46684632,colyseus,130494,endel,2755221,havingfunq,ideas,2018-01-22T17:16:00Z,https://github.com/colyseus/colyseus/commit/e14e8a5566b5b68fc2b88403af8afb959f54a17f
 69423,28384334,colyseus,46684632,colyseus,130494,endel,18367963,wenish,bug,2018-03-30T21:53:20Z,https://github.com/colyseus/colyseus/pull/135
-69424,28384334,colyseus,46684632,colyseus,130494,endel,853683,oyed,ideas,2018-10-17T19:18:02Z,https://github.com/colyseus/colyseus/pull/185
-69425,28384334,colyseus,46684632,colyseus,130494,endel,763609,seiyria,ideas,2018-10-29T02:28:45Z,https://github.com/colyseus/colyseus/commit/feb900c0643094bd969f83380867294bfc68b20d
 69521,1500684,kentcdodds,66523440,match-sorter,9403361,pushpinder107,9403361,pushpinder107,code,2018-05-07T21:10:03Z,https://github.com/kentcdodds/match-sorter/commit/3b9882680fe486a229f16d8e2328f2af86ed97ef
 69522,1500684,kentcdodds,66523440,match-sorter,200528,tikotzky,200528,tikotzky,code,2018-08-29T23:41:36Z,https://github.com/kentcdodds/match-sorter/commit/22f1d7300ba3bd8d74c4ae0a717d678150490124
 69523,1500684,kentcdodds,66523440,match-sorter,200528,tikotzky,200528,tikotzky,doc,2018-08-29T23:41:36Z,https://github.com/kentcdodds/match-sorter/commit/22f1d7300ba3bd8d74c4ae0a717d678150490124
@@ -4927,15 +4908,12 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 81625,22788857,snowballdigital,174973286,flutter-graphql,17142193,HofmannZ,17142193,hofmannz,example,2018-06-15T11:44:21Z,https://github.com/snowballdigital/flutter-graphql/commit/528bbdaf3b8ccd4384e268eeb5f2475a485a8b8e
 81626,22788857,snowballdigital,174973286,flutter-graphql,17142193,HofmannZ,17142193,hofmannz,ideas,2018-06-15T11:44:21Z,https://github.com/snowballdigital/flutter-graphql/commit/528bbdaf3b8ccd4384e268eeb5f2475a485a8b8e
 81627,22788857,snowballdigital,174973286,flutter-graphql,17142193,HofmannZ,17142193,hofmannz,review,2018-06-15T11:44:21Z,https://github.com/snowballdigital/flutter-graphql/commit/528bbdaf3b8ccd4384e268eeb5f2475a485a8b8e
-81628,22788857,snowballdigital,174973286,flutter-graphql,17142193,HofmannZ,17142193,hofmannz,review,2018-06-15T18:01:42Z,https://github.com/snowballdigital/flutter-graphql/commit/034fff95a7ff363f130dd9067dca1ff2391f3fec
 81629,22788857,snowballdigital,174973286,flutter-graphql,17142193,HofmannZ,4757453,eusdima,review,2018-06-21T16:07:27Z,https://github.com/snowballdigital/flutter-graphql/commit/4b57c4131cd29d58f415997bb99f420b823232cf
 81630,22788857,snowballdigital,174973286,flutter-graphql,17142193,HofmannZ,5178217,camuthig,code,2018-06-25T11:35:42Z,https://github.com/snowballdigital/flutter-graphql/commit/ff42f38c906ddeeec3e306aaac8bb2d314282aef
 81631,22788857,snowballdigital,174973286,flutter-graphql,17142193,HofmannZ,5178217,camuthig,doc,2018-06-25T11:35:42Z,https://github.com/snowballdigital/flutter-graphql/commit/ff42f38c906ddeeec3e306aaac8bb2d314282aef
 81632,22788857,snowballdigital,174973286,flutter-graphql,17142193,HofmannZ,5178217,camuthig,example,2018-06-25T11:35:42Z,https://github.com/snowballdigital/flutter-graphql/commit/ff42f38c906ddeeec3e306aaac8bb2d314282aef
 81633,22788857,snowballdigital,174973286,flutter-graphql,17142193,HofmannZ,5178217,camuthig,ideas,2018-06-25T11:35:42Z,https://github.com/snowballdigital/flutter-graphql/commit/ff42f38c906ddeeec3e306aaac8bb2d314282aef
-81634,22788857,snowballdigital,174973286,flutter-graphql,17142193,HofmannZ,4757453,eusdima,review,2018-07-17T13:56:50Z,https://github.com/snowballdigital/flutter-graphql/commit/58765613d4e8ca8620bb96b105d9b4a5da661250
 81635,22788857,snowballdigital,174973286,flutter-graphql,17142193,HofmannZ,17142193,hofmannz,infra,2018-07-17T13:56:50Z,https://github.com/snowballdigital/flutter-graphql/commit/58765613d4e8ca8620bb96b105d9b4a5da661250
-81636,22788857,snowballdigital,174973286,flutter-graphql,17142193,HofmannZ,17142193,hofmannz,review,2018-07-17T13:56:50Z,https://github.com/snowballdigital/flutter-graphql/commit/58765613d4e8ca8620bb96b105d9b4a5da661250
 81637,22788857,snowballdigital,174973286,flutter-graphql,17142193,HofmannZ,7611406,cal-pratt,bug,2018-07-17T13:56:50Z,https://github.com/snowballdigital/flutter-graphql/commit/58765613d4e8ca8620bb96b105d9b4a5da661250
 81638,22788857,snowballdigital,174973286,flutter-graphql,17142193,HofmannZ,7611406,cal-pratt,code,2018-07-17T13:56:50Z,https://github.com/snowballdigital/flutter-graphql/commit/58765613d4e8ca8620bb96b105d9b4a5da661250
 81639,22788857,snowballdigital,174973286,flutter-graphql,17142193,HofmannZ,7611406,cal-pratt,doc,2018-07-17T13:56:50Z,https://github.com/snowballdigital/flutter-graphql/commit/58765613d4e8ca8620bb96b105d9b4a5da661250
@@ -5244,7 +5222,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 93825,12403106,billCaplan,419840991,carbon-app-carbon,10369094,jakedex,253398,narkoz,code,2018-02-08T16:40:20Z,https://github.com/billCaplan/carbon-app-carbon/commit/e3d264688543736c59e8465c27f128eec1d5172d
 93826,12403106,billCaplan,419840991,carbon-app-carbon,10369094,jakedex,13263073,molnarmark,code,2018-02-21T22:55:13Z,https://github.com/billCaplan/carbon-app-carbon/commit/d044beb977252598af921e1454bc1c488811831c
 93827,12403106,billCaplan,419840991,carbon-app-carbon,10369094,jakedex,1459450,tetra2000,code,2018-02-25T16:14:01Z,https://github.com/billCaplan/carbon-app-carbon/commit/b7adab9bea06c460cdac3c182cc2619ea990150d
-93828,12403106,billCaplan,419840991,carbon-app-carbon,10369094,jakedex,14319020,martinfrancois,code,2018-03-06T01:56:26Z,https://github.com/billCaplan/carbon-app-carbon/commit/6e8bb18b002e14550ed39a7e7a70060c1be0cf04
 93829,12403106,billCaplan,419840991,carbon-app-carbon,3630346,raphamorim,3630346,raphamorim,code,2018-03-21T04:08:36Z,https://github.com/billCaplan/carbon-app-carbon/commit/7f40e9b4692bbb857d40749ee8d7c44e528755f5
 93830,12403106,billCaplan,419840991,carbon-app-carbon,27292,camflan,27292,camflan,code,2018-04-09T00:48:59Z,https://github.com/billCaplan/carbon-app-carbon/commit/98403b2ad2831f98f66e6b18b2349941b54c4b32
 93831,12403106,billCaplan,419840991,carbon-app-carbon,10078572,briandennis,6516758,ericadamski,code,2018-04-12T15:09:18Z,https://github.com/billCaplan/carbon-app-carbon/commit/fd63008f12684a84af629312407462110fc4afe7
@@ -5286,7 +5263,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 94049,39714731,doczjs,125596489,docz,2029172,pedronauck,2029172,pedronauck,plugin,2018-06-21T06:41:29Z,https://github.com/doczjs/docz/commit/4e38cc8be05f47ed4c32d71998e5f7eced55f362
 94050,39714731,doczjs,125596489,docz,2029172,pedronauck,2029172,pedronauck,review,2018-06-21T06:41:29Z,https://github.com/doczjs/docz/commit/4e38cc8be05f47ed4c32d71998e5f7eced55f362
 94051,39714731,doczjs,125596489,docz,2029172,pedronauck,2029172,pedronauck,test,2018-06-21T06:41:29Z,https://github.com/doczjs/docz/commit/4e38cc8be05f47ed4c32d71998e5f7eced55f362
-94052,39714731,doczjs,125596489,docz,2029172,pedronauck,5435657,marceloavf,bug,2018-07-04T00:58:12Z,https://github.com/doczjs/docz/commit/765d2be91a5870fc02f6301a169299355520a8be
 94053,39714731,doczjs,125596489,docz,2029172,pedronauck,3238901,nicholasess,code,2018-07-04T00:58:12Z,https://github.com/doczjs/docz/commit/765d2be91a5870fc02f6301a169299355520a8be
 94054,39714731,doczjs,125596489,docz,2029172,pedronauck,3238901,nicholasess,doc,2018-07-04T00:58:12Z,https://github.com/doczjs/docz/commit/765d2be91a5870fc02f6301a169299355520a8be
 94055,39714731,doczjs,125596489,docz,2029172,pedronauck,3238901,nicholasess,bug,2018-07-04T00:58:12Z,https://github.com/doczjs/docz/commit/765d2be91a5870fc02f6301a169299355520a8be
@@ -5311,7 +5287,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 94475,798755,adrianoresende,205294275,gatsby-theme-docz,2029172,pedronauck,2029172,pedronauck,plugin,2018-06-21T06:41:29Z,https://github.com/adrianoresende/gatsby-theme-docz/commit/4e38cc8be05f47ed4c32d71998e5f7eced55f362
 94476,798755,adrianoresende,205294275,gatsby-theme-docz,2029172,pedronauck,2029172,pedronauck,review,2018-06-21T06:41:29Z,https://github.com/adrianoresende/gatsby-theme-docz/commit/4e38cc8be05f47ed4c32d71998e5f7eced55f362
 94477,798755,adrianoresende,205294275,gatsby-theme-docz,2029172,pedronauck,2029172,pedronauck,test,2018-06-21T06:41:29Z,https://github.com/adrianoresende/gatsby-theme-docz/commit/4e38cc8be05f47ed4c32d71998e5f7eced55f362
-94478,798755,adrianoresende,205294275,gatsby-theme-docz,2029172,pedronauck,5435657,marceloavf,bug,2018-07-04T00:58:12Z,https://github.com/adrianoresende/gatsby-theme-docz/commit/765d2be91a5870fc02f6301a169299355520a8be
 94479,798755,adrianoresende,205294275,gatsby-theme-docz,2029172,pedronauck,3238901,nicholasess,code,2018-07-04T00:58:12Z,https://github.com/adrianoresende/gatsby-theme-docz/commit/765d2be91a5870fc02f6301a169299355520a8be
 94480,798755,adrianoresende,205294275,gatsby-theme-docz,2029172,pedronauck,3238901,nicholasess,doc,2018-07-04T00:58:12Z,https://github.com/adrianoresende/gatsby-theme-docz/commit/765d2be91a5870fc02f6301a169299355520a8be
 94481,798755,adrianoresende,205294275,gatsby-theme-docz,2029172,pedronauck,3238901,nicholasess,bug,2018-07-04T00:58:12Z,https://github.com/adrianoresende/gatsby-theme-docz/commit/765d2be91a5870fc02f6301a169299355520a8be
@@ -5794,7 +5769,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 122862,15741722,FuelRats,89545818,fuelrats.com,2686824,UncleClapton,2686824,uncleclapton,review,2018-10-19T00:14:20Z,https://github.com/FuelRats/fuelrats.com/commit/3d40a727ff04b6d1b0a7a9705a04285bc835fc5d
 122863,15741722,FuelRats,89545818,fuelrats.com,2686824,UncleClapton,2686824,uncleclapton,infra,2018-10-19T00:16:00Z,https://github.com/FuelRats/fuelrats.com/commit/909c63c35bba09a0f623b7b89629cd77b6ceb527
 122864,15741722,FuelRats,89545818,fuelrats.com,2686824,UncleClapton,2686824,uncleclapton,plugin,2018-10-19T00:16:00Z,https://github.com/FuelRats/fuelrats.com/commit/909c63c35bba09a0f623b7b89629cd77b6ceb527
-122865,15741722,FuelRats,89545818,fuelrats.com,2686824,UncleClapton,442980,trezy,review,2018-10-19T03:45:32Z,https://github.com/FuelRats/fuelrats.com/commit/1dd43b2df031bfda8b628458bc70e460652977b8
 128377,76548974,getmoro,83698159,moro,7697632,albacoretuna,15911342,flouss,code,2018-05-13T18:32:44Z,https://github.com/getmoro/moro/commit/a29f5e223e0c4991533beef2a58068819d0cfbb6
 129210,2344137,macklinu,119087223,react-stringify,2344137,macklinu,2344137,macklinu,code,2018-01-28T21:59:27Z,https://github.com/macklinu/react-stringify/commit/47259dc00a2f6a107ab658da950e0ea1ececc709
 129211,2344137,macklinu,119087223,react-stringify,2344137,macklinu,2344137,macklinu,test,2018-01-28T21:59:27Z,https://github.com/macklinu/react-stringify/commit/47259dc00a2f6a107ab658da950e0ea1ececc709
@@ -6147,7 +6121,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 141685,24504795,azran4u,381819234,ngrx-client-updates,3764868,tomastrajan,3764868,tomastrajan,tutorial,2018-08-12T09:14:30Z,https://github.com/azran4u/ngrx-client-updates/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
 141686,24504795,azran4u,381819234,ngrx-client-updates,3764868,tomastrajan,3764868,tomastrajan,blog,2018-08-12T09:14:30Z,https://github.com/azran4u/ngrx-client-updates/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
 141687,24504795,azran4u,381819234,ngrx-client-updates,3764868,tomastrajan,1336862,shootermv,bug,2018-08-12T09:14:30Z,https://github.com/azran4u/ngrx-client-updates/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
-141688,24504795,azran4u,381819234,ngrx-client-updates,3764868,tomastrajan,14813201,hhubik,doc,2018-08-12T09:14:30Z,https://github.com/azran4u/ngrx-client-updates/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
 141689,24504795,azran4u,381819234,ngrx-client-updates,3764868,tomastrajan,28659384,timdeschryver,code,2018-08-12T09:14:30Z,https://github.com/azran4u/ngrx-client-updates/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
 141690,24504795,azran4u,381819234,ngrx-client-updates,3764868,tomastrajan,28659384,timdeschryver,review,2018-08-12T09:14:30Z,https://github.com/azran4u/ngrx-client-updates/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
 141691,24504795,azran4u,381819234,ngrx-client-updates,3764868,tomastrajan,28659384,timdeschryver,ideas,2018-08-12T09:14:30Z,https://github.com/azran4u/ngrx-client-updates/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
@@ -6185,11 +6158,8 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 141723,24504795,azran4u,381819234,ngrx-client-updates,44722180,huyen1990,44722180,huyen1990,test,2018-11-10T00:37:55Z,https://github.com/azran4u/ngrx-client-updates/commit/2747e0d01a63b7004ed46dc540b873c51af6f66c
 141724,24504795,azran4u,381819234,ngrx-client-updates,5130533,chauey,5130533,chauey,code,2018-11-10T01:43:33Z,https://github.com/azran4u/ngrx-client-updates/commit/ff3921d64860c3ec43c05a1ff57a193c3630303d
 141725,24504795,azran4u,381819234,ngrx-client-updates,5130533,chauey,5130533,chauey,test,2018-11-10T01:43:33Z,https://github.com/azran4u/ngrx-client-updates/commit/ff3921d64860c3ec43c05a1ff57a193c3630303d
-141726,24504795,azran4u,381819234,ngrx-client-updates,5130533,chauey,44722180,huyen1990,test,2018-11-15T07:59:45Z,https://github.com/azran4u/ngrx-client-updates/commit/8afcf4a412ceb08ed969a334b131d6700203f967
 141727,24504795,azran4u,381819234,ngrx-client-updates,3764868,tomastrajan,8947112,ahasall,code,2018-11-16T22:27:11Z,https://github.com/azran4u/ngrx-client-updates/commit/c9b139049513e34f63b429aef513cd2b429e89dc
 141728,24504795,azran4u,381819234,ngrx-client-updates,1913751,Doehl,1913751,doehl,code,2018-11-17T21:24:18Z,https://github.com/azran4u/ngrx-client-updates/commit/88cfdc000e939968a29a3ce46d4da1a1d33ad409
-141729,24504795,azran4u,381819234,ngrx-client-updates,5130533,chauey,5130533,chauey,code,2018-11-21T12:31:54Z,https://github.com/azran4u/ngrx-client-updates/commit/089d84b73fdc837c9b796d738dc5bb7150337343
-141730,24504795,azran4u,381819234,ngrx-client-updates,5130533,chauey,5130533,chauey,test,2018-11-21T12:31:54Z,https://github.com/azran4u/ngrx-client-updates/commit/089d84b73fdc837c9b796d738dc5bb7150337343
 141731,24504795,azran4u,381819234,ngrx-client-updates,6196260,cveld,6196260,cveld,code,2018-12-12T14:33:27Z,https://github.com/azran4u/ngrx-client-updates/commit/76105915a27c2169c00d10ff134217453e325886
 141732,24504795,azran4u,381819234,ngrx-client-updates,6196260,cveld,6196260,cveld,bug,2018-12-12T14:33:27Z,https://github.com/azran4u/ngrx-client-updates/commit/76105915a27c2169c00d10ff134217453e325886
 142377,224711,renderedtext,85574729,render_async,3028124,nikolalsvk,334809,krainboltgreene,code,2018-01-05T20:54:54Z,https://github.com/renderedtext/render_async/commit/eddf58dad8e4e748b12d6228b70decc95a73a9d9
@@ -6534,7 +6504,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 165117,9309050,kasparov112000,477419247,angular-ngrx-material-starter,3764868,tomastrajan,3764868,tomastrajan,tutorial,2018-08-12T09:14:30Z,https://github.com/kasparov112000/angular-ngrx-material-starter/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
 165118,9309050,kasparov112000,477419247,angular-ngrx-material-starter,3764868,tomastrajan,3764868,tomastrajan,blog,2018-08-12T09:14:30Z,https://github.com/kasparov112000/angular-ngrx-material-starter/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
 165119,9309050,kasparov112000,477419247,angular-ngrx-material-starter,3764868,tomastrajan,1336862,shootermv,bug,2018-08-12T09:14:30Z,https://github.com/kasparov112000/angular-ngrx-material-starter/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
-165120,9309050,kasparov112000,477419247,angular-ngrx-material-starter,3764868,tomastrajan,14813201,hhubik,doc,2018-08-12T09:14:30Z,https://github.com/kasparov112000/angular-ngrx-material-starter/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
 165121,9309050,kasparov112000,477419247,angular-ngrx-material-starter,3764868,tomastrajan,28659384,timdeschryver,code,2018-08-12T09:14:30Z,https://github.com/kasparov112000/angular-ngrx-material-starter/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
 165122,9309050,kasparov112000,477419247,angular-ngrx-material-starter,3764868,tomastrajan,28659384,timdeschryver,review,2018-08-12T09:14:30Z,https://github.com/kasparov112000/angular-ngrx-material-starter/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
 165123,9309050,kasparov112000,477419247,angular-ngrx-material-starter,3764868,tomastrajan,28659384,timdeschryver,ideas,2018-08-12T09:14:30Z,https://github.com/kasparov112000/angular-ngrx-material-starter/commit/288759feb92e4530df134203f85b1f9f6a0ca49f
@@ -6572,11 +6541,8 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 165155,9309050,kasparov112000,477419247,angular-ngrx-material-starter,44722180,huyen1990,44722180,huyen1990,test,2018-11-10T00:37:55Z,https://github.com/kasparov112000/angular-ngrx-material-starter/commit/2747e0d01a63b7004ed46dc540b873c51af6f66c
 165156,9309050,kasparov112000,477419247,angular-ngrx-material-starter,5130533,chauey,5130533,chauey,code,2018-11-10T01:43:33Z,https://github.com/kasparov112000/angular-ngrx-material-starter/commit/ff3921d64860c3ec43c05a1ff57a193c3630303d
 165157,9309050,kasparov112000,477419247,angular-ngrx-material-starter,5130533,chauey,5130533,chauey,test,2018-11-10T01:43:33Z,https://github.com/kasparov112000/angular-ngrx-material-starter/commit/ff3921d64860c3ec43c05a1ff57a193c3630303d
-165158,9309050,kasparov112000,477419247,angular-ngrx-material-starter,5130533,chauey,44722180,huyen1990,test,2018-11-15T07:59:45Z,https://github.com/kasparov112000/angular-ngrx-material-starter/commit/8afcf4a412ceb08ed969a334b131d6700203f967
 165159,9309050,kasparov112000,477419247,angular-ngrx-material-starter,3764868,tomastrajan,8947112,ahasall,code,2018-11-16T22:27:11Z,https://github.com/kasparov112000/angular-ngrx-material-starter/commit/c9b139049513e34f63b429aef513cd2b429e89dc
 165160,9309050,kasparov112000,477419247,angular-ngrx-material-starter,1913751,Doehl,1913751,doehl,code,2018-11-17T21:24:18Z,https://github.com/kasparov112000/angular-ngrx-material-starter/commit/88cfdc000e939968a29a3ce46d4da1a1d33ad409
-165161,9309050,kasparov112000,477419247,angular-ngrx-material-starter,5130533,chauey,5130533,chauey,code,2018-11-21T12:31:54Z,https://github.com/kasparov112000/angular-ngrx-material-starter/commit/089d84b73fdc837c9b796d738dc5bb7150337343
-165162,9309050,kasparov112000,477419247,angular-ngrx-material-starter,5130533,chauey,5130533,chauey,test,2018-11-21T12:31:54Z,https://github.com/kasparov112000/angular-ngrx-material-starter/commit/089d84b73fdc837c9b796d738dc5bb7150337343
 165163,9309050,kasparov112000,477419247,angular-ngrx-material-starter,6196260,cveld,6196260,cveld,code,2018-12-12T14:33:27Z,https://github.com/kasparov112000/angular-ngrx-material-starter/commit/76105915a27c2169c00d10ff134217453e325886
 165164,9309050,kasparov112000,477419247,angular-ngrx-material-starter,6196260,cveld,6196260,cveld,bug,2018-12-12T14:33:27Z,https://github.com/kasparov112000/angular-ngrx-material-starter/commit/76105915a27c2169c00d10ff134217453e325886
 167913,5701162,alexjoverm,82070216,typescript-library-starter,5701162,alexjoverm,7407177,cyphercodes,code,2018-03-15T11:21:34Z,https://github.com/alexjoverm/typescript-library-starter/pull/199
@@ -6856,7 +6822,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 203128,140647574,yellowstar0826,674850884,epitath,140647574,yellowstar0826,285899,eliperelman,code,2018-10-03T00:57:14Z,https://github.com/yellowstar0826/epitath/commit/d3087a787dd62ddca36c22c2094609e8b1e848b2
 203129,140647574,yellowstar0826,674850884,epitath,140647574,yellowstar0826,17956325,medson10,code,2018-10-03T00:57:14Z,https://github.com/yellowstar0826/epitath/commit/d3087a787dd62ddca36c22c2094609e8b1e848b2
 203130,140647574,yellowstar0826,674850884,epitath,140647574,yellowstar0826,16995184,georgelima,code,2018-10-03T00:57:14Z,https://github.com/yellowstar0826/epitath/commit/d3087a787dd62ddca36c22c2094609e8b1e848b2
-203131,140647574,yellowstar0826,674850884,epitath,140647574,yellowstar0826,8146889,eliabejr,design,2018-10-03T00:57:14Z,https://github.com/yellowstar0826/epitath/commit/d3087a787dd62ddca36c22c2094609e8b1e848b2
 203132,140647574,yellowstar0826,674850884,epitath,140647574,yellowstar0826,4806269,guilhermedecampo,ideas,2018-10-03T00:58:08Z,https://github.com/yellowstar0826/epitath/commit/7123310442b3c384c3072e133b152d09a251ea8b
 203133,140647574,yellowstar0826,674850884,epitath,140647574,yellowstar0826,8618687,gtkatakura,ideas,2018-10-03T01:00:53Z,https://github.com/yellowstar0826/epitath/commit/b4123ceace36ffef76d540a6a10558ee07f8ea0b
 203134,140647574,yellowstar0826,674850884,epitath,140647574,yellowstar0826,8618687,gtkatakura,question,2018-10-03T01:00:53Z,https://github.com/yellowstar0826/epitath/commit/b4123ceace36ffef76d540a6a10558ee07f8ea0b
@@ -7051,7 +7016,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 221003,4172353,dowjones,89976120,react-dropdown-tree-select,781818,mrchief,4504265,nikolap,bug,2018-10-30T00:56:41Z,https://github.com/dowjones/react-dropdown-tree-select/commit/073c0b58572b9fdc6250cd2324f10f3b78408f6e
 221004,4172353,dowjones,89976120,react-dropdown-tree-select,781818,mrchief,63244634,ramonrf,bug,2018-10-30T00:56:41Z,https://github.com/dowjones/react-dropdown-tree-select/commit/073c0b58572b9fdc6250cd2324f10f3b78408f6e
 221005,4172353,dowjones,89976120,react-dropdown-tree-select,781818,mrchief,10716099,sarada-cheukupalli,ideas,2018-10-30T00:56:41Z,https://github.com/dowjones/react-dropdown-tree-select/commit/073c0b58572b9fdc6250cd2324f10f3b78408f6e
-221006,4172353,dowjones,89976120,react-dropdown-tree-select,781818,mrchief,7589718,priyanshu92,ideas,2018-10-30T01:00:12Z,https://github.com/dowjones/react-dropdown-tree-select/commit/5289562e2ec3770c012bccc12ea0e894a4eadbca
 221007,4172353,dowjones,89976120,react-dropdown-tree-select,781818,mrchief,45608461,dilip025,code,2018-12-06T01:37:56Z,https://github.com/dowjones/react-dropdown-tree-select/commit/24edcd56b7043234c77cb4abae8e68129f6bc36c
 223848,1500684,kentcdodds,160779267,netlify-shortener,2480667,mattferderer,2480667,mattferderer,doc,2018-12-20T04:10:25Z,https://github.com/kentcdodds/netlify-shortener/commit/ed44d8b5a56d4611efb462f4b4eb5bce441cd4ae
 223849,1500684,kentcdodds,160779267,netlify-shortener,25517624,j-f1,25517624,j-f1,example,2018-12-30T18:53:26Z,https://github.com/kentcdodds/netlify-shortener/commit/c66b19ed33be6a3c0673674865cbbc5fb7156cdc
@@ -8208,7 +8172,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 410723,60508036,fzh3816,249425698,yosoro,11556339,IceEnd,8283616,ntsd,code,2018-08-13T17:04:37Z,https://github.com/fzh3816/yosoro/commit/4653c0e5b74aa29ea40e93120897163f648f5159
 410724,60508036,fzh3816,249425698,yosoro,11556339,IceEnd,32113014,austinleath,doc,2018-08-13T17:05:11Z,https://github.com/fzh3816/yosoro/commit/7284e342a1ae085c0cbe967f002076ad0ed25a67
 410725,60508036,fzh3816,249425698,yosoro,11556339,IceEnd,8417583,afractal,doc,2018-08-13T17:05:36Z,https://github.com/fzh3816/yosoro/commit/6d753d9e95ca2a48501d44bb61f8faf891ec451f
-410726,60508036,fzh3816,249425698,yosoro,11556339,IceEnd,11556339,iceend,test,2018-08-13T18:16:57Z,https://github.com/fzh3816/yosoro/commit/1f99b17adc62c83a50466b1dcdd0d82c6e995243
 410727,60508036,fzh3816,249425698,yosoro,11556339,IceEnd,11440779,pixcai,code,2018-11-11T13:09:23Z,https://github.com/fzh3816/yosoro/commit/8f792d58f8548a99e705fcbaf181d2c0ea88cba2
 417551,92599522,KS-Verbosity,719361881,awd-asset-management,197404,snipe,10672546,vcordes79,code,2018-01-17T13:36:15Z,https://github.com/KS-Verbosity/awd-asset-management/commit/9ab05e70376e70319b9ea06e7d685ecdd31f41b6
 417552,92599522,KS-Verbosity,719361881,awd-asset-management,197404,snipe,27958330,fordster78,code,2018-01-17T18:59:00Z,https://github.com/KS-Verbosity/awd-asset-management/commit/b383ebee487ff2be8648d38bec9a80a3115e6adf
@@ -8329,15 +8292,12 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 501746,65702225,wildr-inc,736808325,wildr-graphql-flutter,17142193,HofmannZ,17142193,hofmannz,example,2018-06-15T11:44:21Z,https://github.com/wildr-inc/wildr-graphql-flutter/commit/528bbdaf3b8ccd4384e268eeb5f2475a485a8b8e
 501747,65702225,wildr-inc,736808325,wildr-graphql-flutter,17142193,HofmannZ,17142193,hofmannz,ideas,2018-06-15T11:44:21Z,https://github.com/wildr-inc/wildr-graphql-flutter/commit/528bbdaf3b8ccd4384e268eeb5f2475a485a8b8e
 501748,65702225,wildr-inc,736808325,wildr-graphql-flutter,17142193,HofmannZ,17142193,hofmannz,review,2018-06-15T11:44:21Z,https://github.com/wildr-inc/wildr-graphql-flutter/commit/528bbdaf3b8ccd4384e268eeb5f2475a485a8b8e
-501749,65702225,wildr-inc,736808325,wildr-graphql-flutter,17142193,HofmannZ,17142193,hofmannz,review,2018-06-15T18:01:42Z,https://github.com/wildr-inc/wildr-graphql-flutter/commit/034fff95a7ff363f130dd9067dca1ff2391f3fec
 501750,65702225,wildr-inc,736808325,wildr-graphql-flutter,17142193,HofmannZ,4757453,eusdima,review,2018-06-21T16:07:27Z,https://github.com/wildr-inc/wildr-graphql-flutter/commit/4b57c4131cd29d58f415997bb99f420b823232cf
 501751,65702225,wildr-inc,736808325,wildr-graphql-flutter,17142193,HofmannZ,5178217,camuthig,code,2018-06-25T11:35:42Z,https://github.com/wildr-inc/wildr-graphql-flutter/commit/ff42f38c906ddeeec3e306aaac8bb2d314282aef
 501752,65702225,wildr-inc,736808325,wildr-graphql-flutter,17142193,HofmannZ,5178217,camuthig,doc,2018-06-25T11:35:42Z,https://github.com/wildr-inc/wildr-graphql-flutter/commit/ff42f38c906ddeeec3e306aaac8bb2d314282aef
 501753,65702225,wildr-inc,736808325,wildr-graphql-flutter,17142193,HofmannZ,5178217,camuthig,example,2018-06-25T11:35:42Z,https://github.com/wildr-inc/wildr-graphql-flutter/commit/ff42f38c906ddeeec3e306aaac8bb2d314282aef
 501754,65702225,wildr-inc,736808325,wildr-graphql-flutter,17142193,HofmannZ,5178217,camuthig,ideas,2018-06-25T11:35:42Z,https://github.com/wildr-inc/wildr-graphql-flutter/commit/ff42f38c906ddeeec3e306aaac8bb2d314282aef
-501755,65702225,wildr-inc,736808325,wildr-graphql-flutter,17142193,HofmannZ,4757453,eusdima,review,2018-07-17T13:56:50Z,https://github.com/wildr-inc/wildr-graphql-flutter/commit/58765613d4e8ca8620bb96b105d9b4a5da661250
 501756,65702225,wildr-inc,736808325,wildr-graphql-flutter,17142193,HofmannZ,17142193,hofmannz,infra,2018-07-17T13:56:50Z,https://github.com/wildr-inc/wildr-graphql-flutter/commit/58765613d4e8ca8620bb96b105d9b4a5da661250
-501757,65702225,wildr-inc,736808325,wildr-graphql-flutter,17142193,HofmannZ,17142193,hofmannz,review,2018-07-17T13:56:50Z,https://github.com/wildr-inc/wildr-graphql-flutter/commit/58765613d4e8ca8620bb96b105d9b4a5da661250
 501758,65702225,wildr-inc,736808325,wildr-graphql-flutter,17142193,HofmannZ,7611406,cal-pratt,bug,2018-07-17T13:56:50Z,https://github.com/wildr-inc/wildr-graphql-flutter/commit/58765613d4e8ca8620bb96b105d9b4a5da661250
 501759,65702225,wildr-inc,736808325,wildr-graphql-flutter,17142193,HofmannZ,7611406,cal-pratt,code,2018-07-17T13:56:50Z,https://github.com/wildr-inc/wildr-graphql-flutter/commit/58765613d4e8ca8620bb96b105d9b4a5da661250
 501760,65702225,wildr-inc,736808325,wildr-graphql-flutter,17142193,HofmannZ,7611406,cal-pratt,doc,2018-07-17T13:56:50Z,https://github.com/wildr-inc/wildr-graphql-flutter/commit/58765613d4e8ca8620bb96b105d9b4a5da661250

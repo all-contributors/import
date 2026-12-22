@@ -66,11 +66,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 30556,46410174,all-contributors,52742043,cli,3869412,jfmengels,1500684,kentcdodds,doc,2016-03-02T23:33:48Z,https://github.com/all-contributors/cli/commit/5949ac389b9efe3b5482f08a05f80ba15d7a5bb1
 30557,46410174,all-contributors,52742043,cli,3869412,jfmengels,14871650,jccguimaraes,code,2016-05-11T18:08:33Z,https://github.com/all-contributors/cli/commit/5e9636c374fafbfc8a4c64b1542c13207dd2271d
 30558,46410174,all-contributors,52742043,cli,3869412,jfmengels,1282980,ben-eb,code,2016-06-23T18:57:16Z,https://github.com/all-contributors/cli/commit/7231875b1785b68ebeed3c7741bbbe44a0142264
-30559,46410174,all-contributors,52742043,cli,3869412,jfmengels,3869412,jfmengels,code,2016-06-23T18:58:39Z,https://github.com/all-contributors/cli/commit/f0ba870fa3c5fb7771ee50d6f170b757e33ef6b4
-30560,46410174,all-contributors,52742043,cli,3869412,jfmengels,3869412,jfmengels,doc,2016-06-23T18:58:39Z,https://github.com/all-contributors/cli/commit/f0ba870fa3c5fb7771ee50d6f170b757e33ef6b4
-30561,46410174,all-contributors,52742043,cli,3869412,jfmengels,3869412,jfmengels,test,2016-06-23T18:58:39Z,https://github.com/all-contributors/cli/commit/f0ba870fa3c5fb7771ee50d6f170b757e33ef6b4
-30562,46410174,all-contributors,52742043,cli,3869412,jfmengels,1500684,kentcdodds,doc,2016-06-23T18:58:39Z,https://github.com/all-contributors/cli/commit/f0ba870fa3c5fb7771ee50d6f170b757e33ef6b4
-30563,46410174,all-contributors,52742043,cli,3869412,jfmengels,14871650,jccguimaraes,code,2016-06-23T18:58:39Z,https://github.com/all-contributors/cli/commit/f0ba870fa3c5fb7771ee50d6f170b757e33ef6b4
 33742,4839997,MarkForged,463165798,nps,185649,rowanoulton,185649,rowanoulton,code,2016-05-04T02:34:37Z,https://github.com/MarkForged/nps/commit/bf877ab2390f95440c9ded8231849fdbc4f9f340
 33743,4839997,MarkForged,463165798,nps,185649,rowanoulton,185649,rowanoulton,doc,2016-05-04T02:34:37Z,https://github.com/MarkForged/nps/commit/bf877ab2390f95440c9ded8231849fdbc4f9f340
 33744,4839997,MarkForged,463165798,nps,185649,rowanoulton,185649,rowanoulton,test,2016-05-04T02:34:37Z,https://github.com/MarkForged/nps/commit/bf877ab2390f95440c9ded8231849fdbc4f9f340
@@ -106,9 +101,7 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 57127,949380,sarbbottam,54136306,eslint-find-rules,949380,sarbbottam,949380,sarbbottam,test,2016-03-17T22:02:21Z,https://github.com/sarbbottam/eslint-find-rules/commit/327cdda7770e6a749fc5a05e7444fd6a8d38c504
 57128,949380,sarbbottam,54136306,eslint-find-rules,262436,ta2edchimp,262436,ta2edchimp,code,2016-03-19T11:09:16Z,https://github.com/sarbbottam/eslint-find-rules/commit/297c510c1209bc1e0978811b2feb8f8b0a6ec8a5
 57129,949380,sarbbottam,54136306,eslint-find-rules,262436,ta2edchimp,262436,ta2edchimp,test,2016-03-19T11:09:16Z,https://github.com/sarbbottam/eslint-find-rules/commit/297c510c1209bc1e0978811b2feb8f8b0a6ec8a5
-57130,949380,sarbbottam,54136306,eslint-find-rules,262436,ta2edchimp,262436,ta2edchimp,test,2016-03-19T19:15:37Z,https://github.com/sarbbottam/eslint-find-rules/commit/519b643d5c544f3bd26befe063daf9837d661891
 57131,949380,sarbbottam,54136306,eslint-find-rules,3869412,jfmengels,3869412,jfmengels,doc,2016-03-22T20:19:04Z,https://github.com/sarbbottam/eslint-find-rules/commit/1b18f962e0915d5a3cf54fe6854ea6f5e2b9e0fe
-57132,949380,sarbbottam,54136306,eslint-find-rules,262436,ta2edchimp,949380,sarbbottam,test,2016-04-13T18:15:21Z,https://github.com/sarbbottam/eslint-find-rules/pull/33
 57133,949380,sarbbottam,54136306,eslint-find-rules,262436,ta2edchimp,949380,sarbbottam,review,2016-04-13T18:15:21Z,https://github.com/sarbbottam/eslint-find-rules/pull/33
 57134,949380,sarbbottam,54136306,eslint-find-rules,262436,ta2edchimp,262436,ta2edchimp,review,2016-04-13T18:15:21Z,https://github.com/sarbbottam/eslint-find-rules/pull/33
 57135,949380,sarbbottam,54136306,eslint-find-rules,1500684,kentcdodds,2449282,dustinspecker,code,2016-04-15T00:42:34Z,https://github.com/sarbbottam/eslint-find-rules/pull/40
@@ -192,7 +185,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 91774,1500684,kentcdodds,54026492,eslint-find-new-rules,949380,sarbbottam,949380,sarbbottam,test,2016-03-17T22:02:21Z,https://github.com/kentcdodds/eslint-find-new-rules/commit/327cdda7770e6a749fc5a05e7444fd6a8d38c504
 91775,1500684,kentcdodds,54026492,eslint-find-new-rules,262436,ta2edchimp,262436,ta2edchimp,code,2016-03-19T11:09:16Z,https://github.com/kentcdodds/eslint-find-new-rules/commit/297c510c1209bc1e0978811b2feb8f8b0a6ec8a5
 91776,1500684,kentcdodds,54026492,eslint-find-new-rules,262436,ta2edchimp,262436,ta2edchimp,test,2016-03-19T11:09:16Z,https://github.com/kentcdodds/eslint-find-new-rules/commit/297c510c1209bc1e0978811b2feb8f8b0a6ec8a5
-91777,1500684,kentcdodds,54026492,eslint-find-new-rules,262436,ta2edchimp,262436,ta2edchimp,test,2016-03-19T19:15:37Z,https://github.com/kentcdodds/eslint-find-new-rules/commit/519b643d5c544f3bd26befe063daf9837d661891
 91778,1500684,kentcdodds,54026492,eslint-find-new-rules,3869412,jfmengels,3869412,jfmengels,doc,2016-03-22T20:19:04Z,https://github.com/kentcdodds/eslint-find-new-rules/commit/1b18f962e0915d5a3cf54fe6854ea6f5e2b9e0fe
 92981,1432186,reustonium,71950801,uptime-sentry,1432186,reustonium,1432186,reustonium,code,2016-12-30T21:34:02Z,https://github.com/reustonium/uptime-sentry/commit/b8f6da2d40a48c752f400a4faa5a789e91cfa25b
 92982,1432186,reustonium,71950801,uptime-sentry,1432186,reustonium,1432186,reustonium,doc,2016-12-30T21:34:02Z,https://github.com/reustonium/uptime-sentry/commit/b8f6da2d40a48c752f400a4faa5a789e91cfa25b
