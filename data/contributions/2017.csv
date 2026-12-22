@@ -25,7 +25,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 3155,197404,snipe,14346979,snipe-it,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/snipe/snipe-it/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 3156,197404,snipe,14346979,snipe-it,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/snipe/snipe-it/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 3157,197404,snipe,14346979,snipe-it,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/snipe/snipe-it/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-3158,197404,snipe,14346979,snipe-it,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/snipe/snipe-it/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 3159,197404,snipe,14346979,snipe-it,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/snipe/snipe-it/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 3160,197404,snipe,14346979,snipe-it,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/snipe/snipe-it/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 3161,197404,snipe,14346979,snipe-it,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/snipe/snipe-it/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
@@ -115,7 +114,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 4294,32880324,codesandbox,77455983,codesandbox-client,587016,CompuIves,23088,robbyoconnor,infra,2017-09-02T14:56:15Z,https://github.com/codesandbox/codesandbox-client/pull/149
 4295,32880324,codesandbox,77455983,codesandbox-client,587016,CompuIves,6177621,bogas04,code,2017-09-19T09:18:40Z,https://github.com/codesandbox/codesandbox-client/pull/190
 4296,32880324,codesandbox,77455983,codesandbox-client,587016,CompuIves,5249539,jsonnull,code,2017-10-10T11:05:51Z,https://github.com/codesandbox/codesandbox-client/pull/215
-4297,32880324,codesandbox,77455983,codesandbox-client,587016,CompuIves,1854763,tushkiz,code,2017-10-13T11:04:41Z,https://github.com/codesandbox/codesandbox-client/pull/237
 4298,32880324,codesandbox,77455983,codesandbox-client,587016,CompuIves,1854763,tushkiz,doc,2017-10-13T11:04:41Z,https://github.com/codesandbox/codesandbox-client/pull/237
 4299,32880324,codesandbox,77455983,codesandbox-client,587016,CompuIves,1854763,tushkiz,ideas,2017-10-13T11:04:41Z,https://github.com/codesandbox/codesandbox-client/pull/237
 4300,32880324,codesandbox,77455983,codesandbox-client,587016,CompuIves,2678610,valentinh,code,2017-10-16T00:03:34Z,https://github.com/codesandbox/codesandbox-client/pull/245
@@ -294,7 +292,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 10339,113008512,shahedmadni78,568492820,Snipe-IT-APP,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/shahedmadni78/Snipe-IT-APP/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 10340,113008512,shahedmadni78,568492820,Snipe-IT-APP,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/shahedmadni78/Snipe-IT-APP/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 10341,113008512,shahedmadni78,568492820,Snipe-IT-APP,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/shahedmadni78/Snipe-IT-APP/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-10342,113008512,shahedmadni78,568492820,Snipe-IT-APP,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/shahedmadni78/Snipe-IT-APP/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 10343,113008512,shahedmadni78,568492820,Snipe-IT-APP,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/shahedmadni78/Snipe-IT-APP/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 10344,113008512,shahedmadni78,568492820,Snipe-IT-APP,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/shahedmadni78/Snipe-IT-APP/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 10345,113008512,shahedmadni78,568492820,Snipe-IT-APP,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/shahedmadni78/Snipe-IT-APP/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
@@ -394,7 +391,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 14451,113008512,shahedmadni78,569274172,HelloShahed-Code,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/shahedmadni78/HelloShahed-Code/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 14452,113008512,shahedmadni78,569274172,HelloShahed-Code,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/shahedmadni78/HelloShahed-Code/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 14453,113008512,shahedmadni78,569274172,HelloShahed-Code,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/shahedmadni78/HelloShahed-Code/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-14454,113008512,shahedmadni78,569274172,HelloShahed-Code,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/shahedmadni78/HelloShahed-Code/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 14455,113008512,shahedmadni78,569274172,HelloShahed-Code,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/shahedmadni78/HelloShahed-Code/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 14456,113008512,shahedmadni78,569274172,HelloShahed-Code,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/shahedmadni78/HelloShahed-Code/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 14457,113008512,shahedmadni78,569274172,HelloShahed-Code,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/shahedmadni78/HelloShahed-Code/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
@@ -494,7 +490,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 14852,61221079,Reena221289,568385478,cloudsnipeIT,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/Reena221289/cloudsnipeIT/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 14853,61221079,Reena221289,568385478,cloudsnipeIT,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/Reena221289/cloudsnipeIT/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 14854,61221079,Reena221289,568385478,cloudsnipeIT,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/Reena221289/cloudsnipeIT/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-14855,61221079,Reena221289,568385478,cloudsnipeIT,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/Reena221289/cloudsnipeIT/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 14856,61221079,Reena221289,568385478,cloudsnipeIT,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/Reena221289/cloudsnipeIT/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 14857,61221079,Reena221289,568385478,cloudsnipeIT,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/Reena221289/cloudsnipeIT/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 14858,61221079,Reena221289,568385478,cloudsnipeIT,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/Reena221289/cloudsnipeIT/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
@@ -594,7 +589,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 15253,86839948,Tarique-B-DevOps,569299983,Snipe-IT-GH-EC2,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/Tarique-B-DevOps/Snipe-IT-GH-EC2/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 15254,86839948,Tarique-B-DevOps,569299983,Snipe-IT-GH-EC2,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/Tarique-B-DevOps/Snipe-IT-GH-EC2/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 15255,86839948,Tarique-B-DevOps,569299983,Snipe-IT-GH-EC2,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/Tarique-B-DevOps/Snipe-IT-GH-EC2/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-15256,86839948,Tarique-B-DevOps,569299983,Snipe-IT-GH-EC2,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/Tarique-B-DevOps/Snipe-IT-GH-EC2/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 15257,86839948,Tarique-B-DevOps,569299983,Snipe-IT-GH-EC2,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/Tarique-B-DevOps/Snipe-IT-GH-EC2/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 15258,86839948,Tarique-B-DevOps,569299983,Snipe-IT-GH-EC2,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/Tarique-B-DevOps/Snipe-IT-GH-EC2/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 15259,86839948,Tarique-B-DevOps,569299983,Snipe-IT-GH-EC2,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/Tarique-B-DevOps/Snipe-IT-GH-EC2/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
@@ -694,7 +688,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 15654,109648525,jayadeep3,562460014,Snipe-IT,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/jayadeep3/Snipe-IT/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 15655,109648525,jayadeep3,562460014,Snipe-IT,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/jayadeep3/Snipe-IT/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 15656,109648525,jayadeep3,562460014,Snipe-IT,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/jayadeep3/Snipe-IT/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-15657,109648525,jayadeep3,562460014,Snipe-IT,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/jayadeep3/Snipe-IT/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 15658,109648525,jayadeep3,562460014,Snipe-IT,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/jayadeep3/Snipe-IT/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 15659,109648525,jayadeep3,562460014,Snipe-IT,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/jayadeep3/Snipe-IT/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 15660,109648525,jayadeep3,562460014,Snipe-IT,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/jayadeep3/Snipe-IT/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
@@ -777,12 +770,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 16038,1617169,processing,8424040,p5.js,3926730,Jared-Sprague,3926730,jared-sprague,financial,2017-10-26T13:47:10Z,https://github.com/processing/p5.js/commit/6f3f865a99417cf16fbe0ce71b89135a22be9f65
 16039,1617169,processing,8424040,p5.js,3926730,Jared-Sprague,3926730,jared-sprague,test,2017-10-26T13:47:10Z,https://github.com/processing/p5.js/commit/6f3f865a99417cf16fbe0ce71b89135a22be9f65
 16040,1617169,processing,8424040,p5.js,3926730,Jared-Sprague,3926730,jared-sprague,bug,2017-10-26T13:47:10Z,https://github.com/processing/p5.js/commit/6f3f865a99417cf16fbe0ce71b89135a22be9f65
-16041,1617169,processing,8424040,p5.js,191056,lmccart,3926730,jared-sprague,code,2017-10-26T14:46:00Z,https://github.com/processing/p5.js/commit/9465f487bd741b2399ad1301fef75cef4fb000cf
-16042,1617169,processing,8424040,p5.js,191056,lmccart,3926730,jared-sprague,doc,2017-10-26T14:46:00Z,https://github.com/processing/p5.js/commit/9465f487bd741b2399ad1301fef75cef4fb000cf
-16043,1617169,processing,8424040,p5.js,191056,lmccart,3926730,jared-sprague,example,2017-10-26T14:46:00Z,https://github.com/processing/p5.js/commit/9465f487bd741b2399ad1301fef75cef4fb000cf
-16044,1617169,processing,8424040,p5.js,191056,lmccart,3926730,jared-sprague,financial,2017-10-26T14:46:00Z,https://github.com/processing/p5.js/commit/9465f487bd741b2399ad1301fef75cef4fb000cf
-16045,1617169,processing,8424040,p5.js,191056,lmccart,3926730,jared-sprague,test,2017-10-26T14:46:00Z,https://github.com/processing/p5.js/commit/9465f487bd741b2399ad1301fef75cef4fb000cf
-16046,1617169,processing,8424040,p5.js,191056,lmccart,3926730,jared-sprague,bug,2017-10-26T14:46:00Z,https://github.com/processing/p5.js/commit/9465f487bd741b2399ad1301fef75cef4fb000cf
 16047,1617169,processing,8424040,p5.js,703744,alterebro,703744,alterebro,bug,2017-10-26T20:45:12Z,https://github.com/processing/p5.js/commit/94c12aad9b76feae4b68035c6cd651cb96815d28
 16048,1617169,processing,8424040,p5.js,703744,alterebro,703744,alterebro,code,2017-10-26T20:45:12Z,https://github.com/processing/p5.js/commit/94c12aad9b76feae4b68035c6cd651cb96815d28
 16049,1617169,processing,8424040,p5.js,703744,alterebro,703744,alterebro,doc,2017-10-26T20:45:12Z,https://github.com/processing/p5.js/commit/94c12aad9b76feae4b68035c6cd651cb96815d28
@@ -854,7 +841,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 20147,2083930,lbogdan,188287300,codesandbox-client-drone,587016,CompuIves,23088,robbyoconnor,infra,2017-09-02T14:56:14Z,https://github.com/lbogdan/codesandbox-client-drone/commit/c0f0276b4b1fcc176083e368c552035c2a206413
 20148,2083930,lbogdan,188287300,codesandbox-client-drone,587016,CompuIves,6177621,bogas04,code,2017-09-19T09:18:39Z,https://github.com/lbogdan/codesandbox-client-drone/commit/4bb25fb3355b2d6e86b6ce75edccfcc8a1482b61
 20149,2083930,lbogdan,188287300,codesandbox-client-drone,587016,CompuIves,5249539,jsonnull,code,2017-10-10T11:05:50Z,https://github.com/lbogdan/codesandbox-client-drone/commit/0cfcaa569337b6410286f4c649bd2830231b363b
-20150,2083930,lbogdan,188287300,codesandbox-client-drone,587016,CompuIves,1854763,tushkiz,code,2017-10-13T11:04:40Z,https://github.com/lbogdan/codesandbox-client-drone/commit/b1043aa82187882cf115ca88e4c75bc13084ba7f
 20151,2083930,lbogdan,188287300,codesandbox-client-drone,587016,CompuIves,1854763,tushkiz,doc,2017-10-13T11:04:40Z,https://github.com/lbogdan/codesandbox-client-drone/commit/b1043aa82187882cf115ca88e4c75bc13084ba7f
 20152,2083930,lbogdan,188287300,codesandbox-client-drone,587016,CompuIves,1854763,tushkiz,ideas,2017-10-13T11:04:40Z,https://github.com/lbogdan/codesandbox-client-drone/commit/b1043aa82187882cf115ca88e4c75bc13084ba7f
 20153,2083930,lbogdan,188287300,codesandbox-client-drone,587016,CompuIves,2678610,valentinh,code,2017-10-16T00:03:34Z,https://github.com/lbogdan/codesandbox-client-drone/commit/f5f95d400226bba49073927fa4735b8cbb597a9a
@@ -894,31 +880,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 22900,678638,paralect,95674758,stack,681396,anorsich,11842784,nastya-kostyukova,code,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/2a9c4ad1ba07e73d9dd06060361b5a00d39ebe44
 22901,678638,paralect,95674758,stack,681396,anorsich,11842784,nastya-kostyukova,doc,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/2a9c4ad1ba07e73d9dd06060361b5a00d39ebe44
 22902,678638,paralect,95674758,stack,681396,anorsich,11842784,nastya-kostyukova,example,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/2a9c4ad1ba07e73d9dd06060361b5a00d39ebe44
-24123,20520755,udacityalumni,65381967,udacity-alumni-fe,19292575,ghoshabhi,19292575,ghoshabhi,doc,2017-01-11T02:16:07Z,https://github.com/udacityalumni/udacity-alumni-fe/commit/5b22348e7996302e215930664f0bb73059944db0
-24124,20520755,udacityalumni,65381967,udacity-alumni-fe,19292575,ghoshabhi,19292575,ghoshabhi,talk,2017-01-11T02:16:07Z,https://github.com/udacityalumni/udacity-alumni-fe/commit/5b22348e7996302e215930664f0bb73059944db0
-24392,678638,paralect,95674758,stack,681396,anorsich,14125982,kuhart,code,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24393,678638,paralect,95674758,stack,681396,anorsich,14125982,kuhart,doc,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24394,678638,paralect,95674758,stack,681396,anorsich,14125982,kuhart,example,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24395,678638,paralect,95674758,stack,681396,anorsich,6461311,ezhivitsa,code,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24396,678638,paralect,95674758,stack,681396,anorsich,6461311,ezhivitsa,doc,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24397,678638,paralect,95674758,stack,681396,anorsich,6461311,ezhivitsa,example,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24398,678638,paralect,95674758,stack,681396,anorsich,6461311,ezhivitsa,ideas,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24399,678638,paralect,95674758,stack,681396,anorsich,12069883,nesterenkonikita,code,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24400,678638,paralect,95674758,stack,681396,anorsich,2302873,iharkrasnik,bug,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24401,678638,paralect,95674758,stack,681396,anorsich,2302873,iharkrasnik,code,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24402,678638,paralect,95674758,stack,681396,anorsich,2302873,iharkrasnik,doc,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24403,678638,paralect,95674758,stack,681396,anorsich,2302873,iharkrasnik,ideas,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24404,678638,paralect,95674758,stack,681396,anorsich,2989199,umitskevich,code,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24405,678638,paralect,95674758,stack,681396,anorsich,22181943,eugenleshchov,code,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24406,678638,paralect,95674758,stack,681396,anorsich,9166217,tsapa44,code,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24407,678638,paralect,95674758,stack,681396,anorsich,681396,anorsich,question,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24408,678638,paralect,95674758,stack,681396,anorsich,681396,anorsich,code,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24409,678638,paralect,95674758,stack,681396,anorsich,681396,anorsich,doc,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24410,678638,paralect,95674758,stack,681396,anorsich,681396,anorsich,ideas,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24411,678638,paralect,95674758,stack,681396,anorsich,681396,anorsich,review,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24412,678638,paralect,95674758,stack,681396,anorsich,11842784,nastya-kostyukova,code,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24413,678638,paralect,95674758,stack,681396,anorsich,11842784,nastya-kostyukova,doc,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
-24414,678638,paralect,95674758,stack,681396,anorsich,11842784,nastya-kostyukova,example,2017-12-26T10:39:19Z,https://github.com/paralect/stack/commit/c916c136f269d9a6404618ce8d420c7d38e659bc
 25570,27498486,the-heap,99001681,beacon,12987958,teesloane,4494382,broneks,code,2017-08-08T12:46:53Z,https://github.com/the-heap/beacon/pull/6
 25571,27498486,the-heap,99001681,beacon,12987958,teesloane,4494382,broneks,review,2017-08-08T12:46:53Z,https://github.com/the-heap/beacon/pull/6
 25572,27498486,the-heap,99001681,beacon,12987958,teesloane,563301,mihok,question,2017-08-08T12:46:53Z,https://github.com/the-heap/beacon/pull/6
@@ -930,7 +891,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 25578,27498486,the-heap,99001681,beacon,12987958,teesloane,1454246,jbydeley,review,2017-08-09T14:32:55Z,https://github.com/the-heap/beacon/pull/10
 25579,27498486,the-heap,99001681,beacon,12987958,teesloane,6310728,benjmarshall,code,2017-08-09T14:32:55Z,https://github.com/the-heap/beacon/pull/10
 25580,27498486,the-heap,99001681,beacon,12987958,teesloane,6310728,benjmarshall,review,2017-08-09T14:32:55Z,https://github.com/the-heap/beacon/pull/10
-25581,27498486,the-heap,99001681,beacon,12987958,teesloane,1454246,jbydeley,review,2017-08-12T12:23:49Z,https://github.com/the-heap/beacon/pull/26
 26635,52179379,carbon-app,94498635,carbon,14703164,yeskunall,10078572,briandennis,code,2017-10-05T03:13:00Z,https://github.com/carbon-app/carbon/commit/4bc3353399721ed04b8be5771cff1f63859040e7
 26636,52179379,carbon-app,94498635,carbon,14703164,yeskunall,10078572,briandennis,doc,2017-10-05T03:13:00Z,https://github.com/carbon-app/carbon/commit/4bc3353399721ed04b8be5771cff1f63859040e7
 26637,52179379,carbon-app,94498635,carbon,14703164,yeskunall,10078572,briandennis,infra,2017-10-05T03:13:00Z,https://github.com/carbon-app/carbon/commit/4bc3353399721ed04b8be5771cff1f63859040e7
@@ -1490,7 +1450,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 43312,64242470,naushad2007,432487469,csi,587016,CompuIves,23088,robbyoconnor,infra,2017-09-02T14:56:14Z,https://github.com/naushad2007/csi/commit/c0f0276b4b1fcc176083e368c552035c2a206413
 43313,64242470,naushad2007,432487469,csi,587016,CompuIves,6177621,bogas04,code,2017-09-19T09:18:39Z,https://github.com/naushad2007/csi/commit/4bb25fb3355b2d6e86b6ce75edccfcc8a1482b61
 43314,64242470,naushad2007,432487469,csi,587016,CompuIves,5249539,jsonnull,code,2017-10-10T11:05:50Z,https://github.com/naushad2007/csi/commit/0cfcaa569337b6410286f4c649bd2830231b363b
-43315,64242470,naushad2007,432487469,csi,587016,CompuIves,1854763,tushkiz,code,2017-10-13T11:04:40Z,https://github.com/naushad2007/csi/commit/b1043aa82187882cf115ca88e4c75bc13084ba7f
 43316,64242470,naushad2007,432487469,csi,587016,CompuIves,1854763,tushkiz,doc,2017-10-13T11:04:40Z,https://github.com/naushad2007/csi/commit/b1043aa82187882cf115ca88e4c75bc13084ba7f
 43317,64242470,naushad2007,432487469,csi,587016,CompuIves,1854763,tushkiz,ideas,2017-10-13T11:04:40Z,https://github.com/naushad2007/csi/commit/b1043aa82187882cf115ca88e4c75bc13084ba7f
 43318,64242470,naushad2007,432487469,csi,587016,CompuIves,2678610,valentinh,code,2017-10-16T00:03:34Z,https://github.com/naushad2007/csi/commit/f5f95d400226bba49073927fa4735b8cbb597a9a
@@ -1519,7 +1478,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 45569,35375385,status-board,110161242,status-board,794161,jameswlane,29791463,fossabot,doc,2017-12-13T21:23:18Z,https://github.com/status-board/status-board/commit/c4f9c7ff8369e345901fc109edfe7cb9a00755f4
 45570,35375385,status-board,110161242,status-board,794161,jameswlane,14790466,greenkeeperio-bot,plugin,2017-12-13T21:23:41Z,https://github.com/status-board/status-board/commit/2d4b3c92751e1654319e126bf09fcc67dbfdaec1
 45571,35375385,status-board,110161242,status-board,794161,jameswlane,6710107,swamikalagiri,code,2017-12-21T03:09:10Z,https://github.com/status-board/status-board/commit/5cd4ace1aa4c1ad61ce7cc3b7833d169d83be1ae
-45572,35375385,status-board,110161242,status-board,794161,jameswlane,794161,jameswlane,tool,2017-12-29T01:03:57Z,https://github.com/status-board/status-board/commit/d6603b1dcda672e782e678719f1f5f174877ae5c
 45573,35375385,status-board,110161242,status-board,794161,jameswlane,6710107,swamikalagiri,test,2017-12-29T01:03:57Z,https://github.com/status-board/status-board/commit/d6603b1dcda672e782e678719f1f5f174877ae5c
 47265,8036315,aravindballa,112467346,node-gister,8036315,aravindballa,8036315,aravindballa,code,2017-12-09T10:29:23Z,https://github.com/aravindballa/node-gister/commit/1afcb81791be81717ae85f3e3b7db841c0d1c5a8
 47266,8036315,aravindballa,112467346,node-gister,8036315,aravindballa,8036315,aravindballa,ideas,2017-12-09T10:29:23Z,https://github.com/aravindballa/node-gister/commit/1afcb81791be81717ae85f3e3b7db841c0d1c5a8
@@ -1533,7 +1491,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 47359,73492049,ossf-cve-benchmark,317487286,CVE-2019-15479,794161,jameswlane,29791463,fossabot,doc,2017-12-13T21:23:18Z,https://github.com/ossf-cve-benchmark/CVE-2019-15479/commit/c4f9c7ff8369e345901fc109edfe7cb9a00755f4
 47360,73492049,ossf-cve-benchmark,317487286,CVE-2019-15479,794161,jameswlane,14790466,greenkeeperio-bot,plugin,2017-12-13T21:23:41Z,https://github.com/ossf-cve-benchmark/CVE-2019-15479/commit/2d4b3c92751e1654319e126bf09fcc67dbfdaec1
 47361,73492049,ossf-cve-benchmark,317487286,CVE-2019-15479,794161,jameswlane,6710107,swamikalagiri,code,2017-12-21T03:09:10Z,https://github.com/ossf-cve-benchmark/CVE-2019-15479/commit/5cd4ace1aa4c1ad61ce7cc3b7833d169d83be1ae
-47362,73492049,ossf-cve-benchmark,317487286,CVE-2019-15479,794161,jameswlane,794161,jameswlane,tool,2017-12-29T01:03:57Z,https://github.com/ossf-cve-benchmark/CVE-2019-15479/commit/d6603b1dcda672e782e678719f1f5f174877ae5c
 47363,73492049,ossf-cve-benchmark,317487286,CVE-2019-15479,794161,jameswlane,6710107,swamikalagiri,test,2017-12-29T01:03:57Z,https://github.com/ossf-cve-benchmark/CVE-2019-15479/commit/d6603b1dcda672e782e678719f1f5f174877ae5c
 47364,73492049,ossf-cve-benchmark,317487284,CVE-2019-15478,794161,jameswlane,794161,jameswlane,code,2017-12-13T21:20:57Z,https://github.com/ossf-cve-benchmark/CVE-2019-15478/commit/f26f818a5e77435167271be842aebd0b762964e9
 47365,73492049,ossf-cve-benchmark,317487284,CVE-2019-15478,794161,jameswlane,794161,jameswlane,infra,2017-12-13T21:20:57Z,https://github.com/ossf-cve-benchmark/CVE-2019-15478/commit/f26f818a5e77435167271be842aebd0b762964e9
@@ -1542,7 +1499,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 47368,73492049,ossf-cve-benchmark,317487284,CVE-2019-15478,794161,jameswlane,29791463,fossabot,doc,2017-12-13T21:23:18Z,https://github.com/ossf-cve-benchmark/CVE-2019-15478/commit/c4f9c7ff8369e345901fc109edfe7cb9a00755f4
 47369,73492049,ossf-cve-benchmark,317487284,CVE-2019-15478,794161,jameswlane,14790466,greenkeeperio-bot,plugin,2017-12-13T21:23:41Z,https://github.com/ossf-cve-benchmark/CVE-2019-15478/commit/2d4b3c92751e1654319e126bf09fcc67dbfdaec1
 47370,73492049,ossf-cve-benchmark,317487284,CVE-2019-15478,794161,jameswlane,6710107,swamikalagiri,code,2017-12-21T03:09:10Z,https://github.com/ossf-cve-benchmark/CVE-2019-15478/commit/5cd4ace1aa4c1ad61ce7cc3b7833d169d83be1ae
-47371,73492049,ossf-cve-benchmark,317487284,CVE-2019-15478,794161,jameswlane,794161,jameswlane,tool,2017-12-29T01:03:57Z,https://github.com/ossf-cve-benchmark/CVE-2019-15478/commit/d6603b1dcda672e782e678719f1f5f174877ae5c
 47372,73492049,ossf-cve-benchmark,317487284,CVE-2019-15478,794161,jameswlane,6710107,swamikalagiri,test,2017-12-29T01:03:57Z,https://github.com/ossf-cve-benchmark/CVE-2019-15478/commit/d6603b1dcda672e782e678719f1f5f174877ae5c
 48729,5698860,venuu,50169934,jsonapi-authorization,482561,valscion,482561,valscion,code,2017-03-01T18:58:04Z,https://github.com/venuu/jsonapi-authorization/pull/49
 48730,5698860,venuu,50169934,jsonapi-authorization,482561,valscion,482561,valscion,doc,2017-03-01T18:58:04Z,https://github.com/venuu/jsonapi-authorization/pull/49
@@ -1609,7 +1565,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 49813,4118351,MikeTRose,482587476,snipe-it-mtr,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/MikeTRose/snipe-it-mtr/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 49814,4118351,MikeTRose,482587476,snipe-it-mtr,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/MikeTRose/snipe-it-mtr/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 49815,4118351,MikeTRose,482587476,snipe-it-mtr,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/MikeTRose/snipe-it-mtr/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-49816,4118351,MikeTRose,482587476,snipe-it-mtr,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/MikeTRose/snipe-it-mtr/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 49817,4118351,MikeTRose,482587476,snipe-it-mtr,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/MikeTRose/snipe-it-mtr/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 49818,4118351,MikeTRose,482587476,snipe-it-mtr,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/MikeTRose/snipe-it-mtr/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 49819,4118351,MikeTRose,482587476,snipe-it-mtr,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/MikeTRose/snipe-it-mtr/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
@@ -1929,7 +1884,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 71762,4060187,jaredpalmer,106959954,react-fns,4060187,jaredpalmer,5314713,skvale,code,2017-11-17T15:23:26Z,https://github.com/jaredpalmer/react-fns/commit/4763a855d3a0cc23181c20643b8dae287c19da80
 71763,4060187,jaredpalmer,106959954,react-fns,4060187,jaredpalmer,7615,rpowell,code,2017-11-17T15:24:01Z,https://github.com/jaredpalmer/react-fns/commit/29640452231c8a6488e7abbeb949b4069e97b489
 71764,4060187,jaredpalmer,106959954,react-fns,4060187,jaredpalmer,5678122,jreinhold,doc,2017-11-23T03:25:59Z,https://github.com/jaredpalmer/react-fns/pull/36
-71765,4060187,jaredpalmer,106959954,react-fns,4060187,jaredpalmer,5678122,jreinhold,doc,2017-12-13T02:09:06Z,https://github.com/jaredpalmer/react-fns/pull/54
 71769,31571793,transform-it,102514998,transform-svg-to-native,5389035,ritz078,5389035,ritz078,code,2017-09-05T18:16:04Z,https://github.com/transform-it/transform-svg-to-native/commit/c230a8aecc5e620675dfd32e50b51cd7109d533b
 71782,1500684,kentcdodds,96484031,babel-plugin-macros,11481355,emmatown,113688540,mitchellhamilton,code,2017-09-09T04:21:07Z,https://github.com/kentcdodds/babel-plugin-macros/commit/6cf7f7c76c7aa9cbed5da83ef21a6fb98eef82d9
 71783,1500684,kentcdodds,96484031,babel-plugin-macros,11481355,emmatown,113688540,mitchellhamilton,test,2017-09-09T04:21:07Z,https://github.com/kentcdodds/babel-plugin-macros/commit/6cf7f7c76c7aa9cbed5da83ef21a6fb98eef82d9
@@ -2021,7 +1975,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 73295,88749643,Uvacoder,562085746,uva-tooltransform,5389035,ritz078,383212,brikou,code,2017-10-03T15:23:00Z,https://github.com/Uvacoder/uva-tooltransform/commit/684e7847fdff997722fc503006713da0729a0d81
 73296,88749643,Uvacoder,562085746,uva-tooltransform,5389035,ritz078,1174278,satya164,code,2017-11-30T19:32:37Z,https://github.com/Uvacoder/uva-tooltransform/commit/bdc29bf0d3613ca71b02952bc07d8993e02773f2
 74581,1057324,spirosikmd,79856839,all-contributors-webhook,1057324,spirosikmd,1057324,spirosikmd,code,2017-01-23T22:52:15Z,https://github.com/spirosikmd/all-contributors-webhook/commit/30b9a2ea177db37c1832ea3ffda2f690ecced3f0
-74582,1057324,spirosikmd,79856839,all-contributors-webhook,1057324,spirosikmd,1057324,spirosikmd,code,2017-02-02T18:11:19Z,https://github.com/spirosikmd/all-contributors-webhook/commit/5f8171d59b5af74f5986a71b9800621890d677e4
 76434,24388431,livinggoods,125333613,snipe,197404,snipe,36335,uberbrady,code,2017-03-11T14:48:49Z,https://github.com/livinggoods/snipe/commit/4c2bba873458c7c80be61f76a7f17a4672eb201f
 76435,24388431,livinggoods,125333613,snipe,197404,snipe,36335,uberbrady,doc,2017-03-11T14:48:49Z,https://github.com/livinggoods/snipe/commit/4c2bba873458c7c80be61f76a7f17a4672eb201f
 76436,24388431,livinggoods,125333613,snipe,197404,snipe,36335,uberbrady,infra,2017-03-11T14:48:49Z,https://github.com/livinggoods/snipe/commit/4c2bba873458c7c80be61f76a7f17a4672eb201f
@@ -2048,7 +2001,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 76457,24388431,livinggoods,125333613,snipe,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/livinggoods/snipe/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 76458,24388431,livinggoods,125333613,snipe,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/livinggoods/snipe/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 76459,24388431,livinggoods,125333613,snipe,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/livinggoods/snipe/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-76460,24388431,livinggoods,125333613,snipe,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/livinggoods/snipe/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 76461,24388431,livinggoods,125333613,snipe,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/livinggoods/snipe/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 76462,24388431,livinggoods,125333613,snipe,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/livinggoods/snipe/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 76463,24388431,livinggoods,125333613,snipe,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/livinggoods/snipe/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
@@ -2260,7 +2212,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 78197,119666277,jonasjohannesen,661590011,snipeit,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/jonasjohannesen/snipeit/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 78198,119666277,jonasjohannesen,661590011,snipeit,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/jonasjohannesen/snipeit/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 78199,119666277,jonasjohannesen,661590011,snipeit,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/jonasjohannesen/snipeit/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-78200,119666277,jonasjohannesen,661590011,snipeit,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/jonasjohannesen/snipeit/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 78201,119666277,jonasjohannesen,661590011,snipeit,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/jonasjohannesen/snipeit/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 78202,119666277,jonasjohannesen,661590011,snipeit,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/jonasjohannesen/snipeit/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 78203,119666277,jonasjohannesen,661590011,snipeit,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/jonasjohannesen/snipeit/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
@@ -2375,7 +2326,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 81298,99457481,EdsonACortese,565350710,codesandbox-cliente,587016,CompuIves,23088,robbyoconnor,infra,2017-09-02T14:56:14Z,https://github.com/EdsonACortese/codesandbox-cliente/commit/c0f0276b4b1fcc176083e368c552035c2a206413
 81299,99457481,EdsonACortese,565350710,codesandbox-cliente,587016,CompuIves,6177621,bogas04,code,2017-09-19T09:18:39Z,https://github.com/EdsonACortese/codesandbox-cliente/commit/4bb25fb3355b2d6e86b6ce75edccfcc8a1482b61
 81300,99457481,EdsonACortese,565350710,codesandbox-cliente,587016,CompuIves,5249539,jsonnull,code,2017-10-10T11:05:50Z,https://github.com/EdsonACortese/codesandbox-cliente/commit/0cfcaa569337b6410286f4c649bd2830231b363b
-81301,99457481,EdsonACortese,565350710,codesandbox-cliente,587016,CompuIves,1854763,tushkiz,code,2017-10-13T11:04:40Z,https://github.com/EdsonACortese/codesandbox-cliente/commit/b1043aa82187882cf115ca88e4c75bc13084ba7f
 81302,99457481,EdsonACortese,565350710,codesandbox-cliente,587016,CompuIves,1854763,tushkiz,doc,2017-10-13T11:04:40Z,https://github.com/EdsonACortese/codesandbox-cliente/commit/b1043aa82187882cf115ca88e4c75bc13084ba7f
 81303,99457481,EdsonACortese,565350710,codesandbox-cliente,587016,CompuIves,1854763,tushkiz,ideas,2017-10-13T11:04:40Z,https://github.com/EdsonACortese/codesandbox-cliente/commit/b1043aa82187882cf115ca88e4c75bc13084ba7f
 81304,99457481,EdsonACortese,565350710,codesandbox-cliente,587016,CompuIves,2678610,valentinh,code,2017-10-16T00:03:34Z,https://github.com/EdsonACortese/codesandbox-cliente/commit/f5f95d400226bba49073927fa4735b8cbb597a9a
@@ -2679,7 +2629,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 96714,50300245,AltijdShawn,334397037,codesandbox-client-edit,587016,CompuIves,23088,robbyoconnor,infra,2017-09-02T14:56:14Z,https://github.com/AltijdShawn/codesandbox-client-edit/commit/c0f0276b4b1fcc176083e368c552035c2a206413
 96715,50300245,AltijdShawn,334397037,codesandbox-client-edit,587016,CompuIves,6177621,bogas04,code,2017-09-19T09:18:39Z,https://github.com/AltijdShawn/codesandbox-client-edit/commit/4bb25fb3355b2d6e86b6ce75edccfcc8a1482b61
 96716,50300245,AltijdShawn,334397037,codesandbox-client-edit,587016,CompuIves,5249539,jsonnull,code,2017-10-10T11:05:50Z,https://github.com/AltijdShawn/codesandbox-client-edit/commit/0cfcaa569337b6410286f4c649bd2830231b363b
-96717,50300245,AltijdShawn,334397037,codesandbox-client-edit,587016,CompuIves,1854763,tushkiz,code,2017-10-13T11:04:40Z,https://github.com/AltijdShawn/codesandbox-client-edit/commit/b1043aa82187882cf115ca88e4c75bc13084ba7f
 96718,50300245,AltijdShawn,334397037,codesandbox-client-edit,587016,CompuIves,1854763,tushkiz,doc,2017-10-13T11:04:40Z,https://github.com/AltijdShawn/codesandbox-client-edit/commit/b1043aa82187882cf115ca88e4c75bc13084ba7f
 96719,50300245,AltijdShawn,334397037,codesandbox-client-edit,587016,CompuIves,1854763,tushkiz,ideas,2017-10-13T11:04:40Z,https://github.com/AltijdShawn/codesandbox-client-edit/commit/b1043aa82187882cf115ca88e4c75bc13084ba7f
 96720,50300245,AltijdShawn,334397037,codesandbox-client-edit,587016,CompuIves,2678610,valentinh,code,2017-10-16T00:03:34Z,https://github.com/AltijdShawn/codesandbox-client-edit/commit/f5f95d400226bba49073927fa4735b8cbb597a9a
@@ -3179,7 +3128,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 170124,86839948,Tarique-B-DevOps,563797757,Snipe-IT-DBS,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/Tarique-B-DevOps/Snipe-IT-DBS/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 170125,86839948,Tarique-B-DevOps,563797757,Snipe-IT-DBS,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/Tarique-B-DevOps/Snipe-IT-DBS/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 170126,86839948,Tarique-B-DevOps,563797757,Snipe-IT-DBS,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/Tarique-B-DevOps/Snipe-IT-DBS/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-170127,86839948,Tarique-B-DevOps,563797757,Snipe-IT-DBS,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/Tarique-B-DevOps/Snipe-IT-DBS/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 170128,86839948,Tarique-B-DevOps,563797757,Snipe-IT-DBS,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/Tarique-B-DevOps/Snipe-IT-DBS/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 170129,86839948,Tarique-B-DevOps,563797757,Snipe-IT-DBS,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/Tarique-B-DevOps/Snipe-IT-DBS/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 170130,86839948,Tarique-B-DevOps,563797757,Snipe-IT-DBS,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/Tarique-B-DevOps/Snipe-IT-DBS/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
@@ -3278,7 +3226,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 173549,116334515,PearlThoughts-Platform,574783715,Snipe-IT-ECS,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/PearlThoughts-Platform/Snipe-IT-ECS/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 173550,116334515,PearlThoughts-Platform,574783715,Snipe-IT-ECS,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/PearlThoughts-Platform/Snipe-IT-ECS/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 173551,116334515,PearlThoughts-Platform,574783715,Snipe-IT-ECS,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/PearlThoughts-Platform/Snipe-IT-ECS/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-173552,116334515,PearlThoughts-Platform,574783715,Snipe-IT-ECS,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/PearlThoughts-Platform/Snipe-IT-ECS/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 173553,116334515,PearlThoughts-Platform,574783715,Snipe-IT-ECS,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/PearlThoughts-Platform/Snipe-IT-ECS/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 173554,116334515,PearlThoughts-Platform,574783715,Snipe-IT-ECS,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/PearlThoughts-Platform/Snipe-IT-ECS/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 173555,116334515,PearlThoughts-Platform,574783715,Snipe-IT-ECS,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/PearlThoughts-Platform/Snipe-IT-ECS/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
@@ -3429,7 +3376,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 218777,128520390,dandepan303,680658983,BugSlayer,587016,CompuIves,23088,robbyoconnor,infra,2017-09-02T14:56:14Z,https://github.com/dandepan303/BugSlayer/commit/c0f0276b4b1fcc176083e368c552035c2a206413
 218778,128520390,dandepan303,680658983,BugSlayer,587016,CompuIves,6177621,bogas04,code,2017-09-19T09:18:39Z,https://github.com/dandepan303/BugSlayer/commit/4bb25fb3355b2d6e86b6ce75edccfcc8a1482b61
 218779,128520390,dandepan303,680658983,BugSlayer,587016,CompuIves,5249539,jsonnull,code,2017-10-10T11:05:50Z,https://github.com/dandepan303/BugSlayer/commit/0cfcaa569337b6410286f4c649bd2830231b363b
-218780,128520390,dandepan303,680658983,BugSlayer,587016,CompuIves,1854763,tushkiz,code,2017-10-13T11:04:40Z,https://github.com/dandepan303/BugSlayer/commit/b1043aa82187882cf115ca88e4c75bc13084ba7f
 218781,128520390,dandepan303,680658983,BugSlayer,587016,CompuIves,1854763,tushkiz,doc,2017-10-13T11:04:40Z,https://github.com/dandepan303/BugSlayer/commit/b1043aa82187882cf115ca88e4c75bc13084ba7f
 218782,128520390,dandepan303,680658983,BugSlayer,587016,CompuIves,1854763,tushkiz,ideas,2017-10-13T11:04:40Z,https://github.com/dandepan303/BugSlayer/commit/b1043aa82187882cf115ca88e4c75bc13084ba7f
 218783,128520390,dandepan303,680658983,BugSlayer,587016,CompuIves,2678610,valentinh,code,2017-10-16T00:03:34Z,https://github.com/dandepan303/BugSlayer/commit/f5f95d400226bba49073927fa4735b8cbb597a9a
@@ -3472,7 +3418,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 225167,31737171,doanvngearinc,685346104,assettracker,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/doanvngearinc/assettracker/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 225168,31737171,doanvngearinc,685346104,assettracker,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/doanvngearinc/assettracker/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 225169,31737171,doanvngearinc,685346104,assettracker,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/doanvngearinc/assettracker/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-225170,31737171,doanvngearinc,685346104,assettracker,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/doanvngearinc/assettracker/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 225171,31737171,doanvngearinc,685346104,assettracker,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/doanvngearinc/assettracker/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 225172,31737171,doanvngearinc,685346104,assettracker,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/doanvngearinc/assettracker/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 225173,31737171,doanvngearinc,685346104,assettracker,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/doanvngearinc/assettracker/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
@@ -3689,7 +3634,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 305448,33203305,kipkiruitoo,225327014,asyana,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/kipkiruitoo/asyana/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 305449,33203305,kipkiruitoo,225327014,asyana,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/kipkiruitoo/asyana/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 305450,33203305,kipkiruitoo,225327014,asyana,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/kipkiruitoo/asyana/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-305451,33203305,kipkiruitoo,225327014,asyana,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/kipkiruitoo/asyana/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 305452,33203305,kipkiruitoo,225327014,asyana,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/kipkiruitoo/asyana/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 305453,33203305,kipkiruitoo,225327014,asyana,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/kipkiruitoo/asyana/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 305454,33203305,kipkiruitoo,225327014,asyana,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/kipkiruitoo/asyana/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
@@ -3798,7 +3742,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 311586,18605133,grokability,700551231,jerm-it,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/grokability/jerm-it/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 311587,18605133,grokability,700551231,jerm-it,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/grokability/jerm-it/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 311588,18605133,grokability,700551231,jerm-it,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/grokability/jerm-it/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-311589,18605133,grokability,700551231,jerm-it,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/grokability/jerm-it/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 311590,18605133,grokability,700551231,jerm-it,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/grokability/jerm-it/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 311591,18605133,grokability,700551231,jerm-it,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/grokability/jerm-it/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 311592,18605133,grokability,700551231,jerm-it,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/grokability/jerm-it/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
@@ -3978,7 +3921,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 363768,87310169,azharism,569150001,github-1-action,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/azharism/github-1-action/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 363769,87310169,azharism,569150001,github-1-action,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/azharism/github-1-action/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 363770,87310169,azharism,569150001,github-1-action,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/azharism/github-1-action/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-363771,87310169,azharism,569150001,github-1-action,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/azharism/github-1-action/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 363772,87310169,azharism,569150001,github-1-action,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/azharism/github-1-action/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 363773,87310169,azharism,569150001,github-1-action,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/azharism/github-1-action/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 363774,87310169,azharism,569150001,github-1-action,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/azharism/github-1-action/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
@@ -4077,7 +4019,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 364168,87310169,azharism,564441926,Snipe-it-cloud,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/azharism/Snipe-it-cloud/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 364169,87310169,azharism,564441926,Snipe-it-cloud,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/azharism/Snipe-it-cloud/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 364170,87310169,azharism,564441926,Snipe-it-cloud,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/azharism/Snipe-it-cloud/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-364171,87310169,azharism,564441926,Snipe-it-cloud,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/azharism/Snipe-it-cloud/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 364172,87310169,azharism,564441926,Snipe-it-cloud,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/azharism/Snipe-it-cloud/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 364173,87310169,azharism,564441926,Snipe-it-cloud,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/azharism/Snipe-it-cloud/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 364174,87310169,azharism,564441926,Snipe-it-cloud,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/azharism/Snipe-it-cloud/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
@@ -4176,7 +4117,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 366852,128164887,andrelucassr,615445831,snipe-it,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/andrelucassr/snipe-it/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 366853,128164887,andrelucassr,615445831,snipe-it,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/andrelucassr/snipe-it/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 366854,128164887,andrelucassr,615445831,snipe-it,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/andrelucassr/snipe-it/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-366855,128164887,andrelucassr,615445831,snipe-it,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/andrelucassr/snipe-it/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 366856,128164887,andrelucassr,615445831,snipe-it,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/andrelucassr/snipe-it/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 366857,128164887,andrelucassr,615445831,snipe-it,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/andrelucassr/snipe-it/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 366858,128164887,andrelucassr,615445831,snipe-it,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/andrelucassr/snipe-it/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
@@ -4303,7 +4243,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 385197,87310169,azharism,564458651,Snipe-iT-Cloud-1,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/azharism/Snipe-iT-Cloud-1/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 385198,87310169,azharism,564458651,Snipe-iT-Cloud-1,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/azharism/Snipe-iT-Cloud-1/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 385199,87310169,azharism,564458651,Snipe-iT-Cloud-1,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/azharism/Snipe-iT-Cloud-1/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-385200,87310169,azharism,564458651,Snipe-iT-Cloud-1,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/azharism/Snipe-iT-Cloud-1/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 385201,87310169,azharism,564458651,Snipe-iT-Cloud-1,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/azharism/Snipe-iT-Cloud-1/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 385202,87310169,azharism,564458651,Snipe-iT-Cloud-1,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/azharism/Snipe-iT-Cloud-1/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 385203,87310169,azharism,564458651,Snipe-iT-Cloud-1,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/azharism/Snipe-iT-Cloud-1/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
@@ -4402,7 +4341,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 417475,92599522,KS-Verbosity,719361881,awd-asset-management,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/KS-Verbosity/awd-asset-management/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 417476,92599522,KS-Verbosity,719361881,awd-asset-management,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/KS-Verbosity/awd-asset-management/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 417477,92599522,KS-Verbosity,719361881,awd-asset-management,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/KS-Verbosity/awd-asset-management/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-417478,92599522,KS-Verbosity,719361881,awd-asset-management,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/KS-Verbosity/awd-asset-management/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 417479,92599522,KS-Verbosity,719361881,awd-asset-management,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/KS-Verbosity/awd-asset-management/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 417480,92599522,KS-Verbosity,719361881,awd-asset-management,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/KS-Verbosity/awd-asset-management/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 417481,92599522,KS-Verbosity,719361881,awd-asset-management,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/KS-Verbosity/awd-asset-management/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
@@ -4560,7 +4498,6 @@ seq,owner_id,owner_login,repo_id,repo_name,creator_user_id,creator_user_login,re
 552393,115948238,bc210422179ash,746762268,snipe-it,197404,snipe,2389047,rystaf,code,2017-03-11T15:14:20Z,https://github.com/bc210422179ash/snipe-it/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 552394,115948238,bc210422179ash,746762268,snipe-it,197404,snipe,10345935,ehanlon,code,2017-03-11T15:14:20Z,https://github.com/bc210422179ash/snipe-it/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
 552395,115948238,bc210422179ash,746762268,snipe-it,197404,snipe,441924,zjean,code,2017-03-11T15:14:20Z,https://github.com/bc210422179ash/snipe-it/commit/5854c62cd48b32ab1036a32d11d536949ac73b34
-552396,115948238,bc210422179ash,746762268,snipe-it,197404,snipe,10640152,kpawelski,code,2017-03-11T15:27:22Z,https://github.com/bc210422179ash/snipe-it/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 552397,115948238,bc210422179ash,746762268,snipe-it,197404,snipe,15633547,itsupportcmsukorg,bug,2017-03-11T15:27:22Z,https://github.com/bc210422179ash/snipe-it/commit/114e064326939e31fb764fb509fcc8a91b872fb5
 552398,115948238,bc210422179ash,746762268,snipe-it,197404,snipe,10802313,tiagom62,infra,2017-03-11T15:28:15Z,https://github.com/bc210422179ash/snipe-it/commit/8c6aa6d9009b59e9efda31b59df643711cead8dc
 552399,115948238,bc210422179ash,746762268,snipe-it,197404,snipe,3767518,opsydev,code,2017-03-11T15:29:05Z,https://github.com/bc210422179ash/snipe-it/commit/c355ff8fb7accff6a41361113ccb631041de2ab3
