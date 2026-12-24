@@ -2,8 +2,7 @@
 #
 # Searches GitHub code search (split by file size past the 1,000-result
 # cap) and adds each new file to data/source-files.csv with empty history
-# columns. It never changes anyone's files and loads no credits: the
-# Update credits workflow fills in dates and credits later.
+# columns. We split queries because of GitHub's 1,000-result limit on code search.
 name: Find config files
 
 "on":
