@@ -1,0 +1,105 @@
+# Update All Contributors credits from known .all-contributorsrc files.
+#
+# Rechecks every file in data/source-files.csv (it never changes them),
+# including new ones added by the Find config files workflow, and loads
+# their history and credits. Commits data/source-files.csv,
+# data/endorsements.csv and data/removed-files.csv when any change, and
+# notifies subscribed repos when there are new credits.
+"on":
+  schedule:
+    - cron: "0 12 * * 0" # Sunday
+  workflow_dispatch: {}
+name: Update credits
+
+# shared with find-config-files.yml so the two never write the CSVs at once
+concurrency:
+  group: import-data
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    outputs:
+      hasUpdate: ${{ steps.update.outputs.hasUpdate }}
+      startSeq: ${{ steps.update.outputs.startSeq }}
+      endSeq: ${{ steps.update.outputs.endSeq }}
+      hasNewCredits: ${{ steps.update.outputs.hasNewCredits }}
+    steps:
+      - uses: $/.github/actions/setup
+      - run: node bin/cli.js --credits-only
+        id: update
+        env:
+          GITHUB_APP_ID: ${{ vars.ALL_CONTRIBUTORS_IMPORT_APP_ID }}
+          GITHUB_PRIVATE_KEY:
+            ${{ secrets.ALL_CONTRIBUTORS_IMPORT_APP_PRIVATE_KEY }}
+      - if: steps.update.outputs.hasUpdate
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: endorsements.csv
+          path: data/endorsements.csv
+      - if: steps.update.outputs.hasUpdate
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: source-files.csv
+          path: data/source-files.csv
+      - if: steps.update.outputs.hasUpdate
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: removed-files.csv
+          path: data/removed-files.csv
+  handleUpdate:
+    needs: update
+    if: ${{ needs.update.outputs.hasUpdate }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: $/.github/actions/setup
+      # only the CSVs: plain rm fails on the data/contributions folder
+      - run: rm data/*.csv
+      - uses: actions/download-artifact@v8.0.2
+        with:
+          name: endorsements.csv
+          path: data
+      - uses: actions/download-artifact@v8.0.2
+        with:
+          name: source-files.csv
+          path: data
+      - uses: actions/download-artifact@v8.0.2
+        with:
+          name: removed-files.csv
+          path: data
+      # test data integrity
+      - run: pnpm test
+      # Branch protection blocks direct pushes to main. The a-c-slater app
+      # is on the ruleset's bypass list, so push with its token.
+      - name: Create a token for a-c-slater
+        id: slater-token
+        uses: actions/create-github-app-token@v3.4.0
+        with:
+          client-id: ${{ vars.RELEASEBOT_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RELEASEBOT_APP_PRIVATE_KEY }}
+          permission-contents: write
+      # pushes to the branch the run started on (main when scheduled)
+      - name: Commit the CSV files
+        env:
+          GH_TOKEN: ${{ steps.slater-token.outputs.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/*.csv
+          if git diff --staged --quiet; then
+            echo "No data changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(data): update credits for $(date -u +%F)"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:$GITHUB_REF_NAME"
+      # tell subscribed repos about new credits
+      - if: needs.update.outputs.hasNewCredits
+        run: node scripts/notify.js
+        env:
+          GITHUB_APP_ID: ${{ vars.ALL_CONTRIBUTORS_IMPORT_APP_ID }}
+          GITHUB_APP_PRIVATE_KEY:
+            ${{ secrets.ALL_CONTRIBUTORS_IMPORT_APP_PRIVATE_KEY }}
+          START_SEQ: ${{ needs.update.outputs.startSeq }}
+          END_SEQ: ${{ needs.update.outputs.endSeq }}

@@ -10,7 +10,12 @@ const app = new App({
   privateKey: process.env.GITHUB_PRIVATE_KEY,
 });
 
-run(app).then(
+// --search-only: only look for new .all-contributorsrc files
+// --credits-only: only recheck known files for new credits
+const searchOnly = process.argv.includes("--search-only");
+const creditsOnly = process.argv.includes("--credits-only");
+
+run(app, undefined, { searchOnly, creditsOnly }).then(
   () => {
     process.exitCode = 0;
   },
