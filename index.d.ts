@@ -11,7 +11,8 @@ export type SourceFilesColumnKeys = [
   "path",
   "last_commit_sha",
   "last_updated_at",
-  "last_file_sha"
+  "last_file_sha",
+  "created_at"
 ];
 
 export type SourceFile = {
@@ -23,6 +24,8 @@ export type SourceFile = {
   lastCommitSha?: string;
   lastUpdatedAt?: string;
   lastFileSha?: string;
+  /** When the file was first committed, from its oldest commit. */
+  createdAt?: string;
 };
 
 export type DatabaseColumnKeys = [

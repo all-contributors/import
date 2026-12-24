@@ -12,9 +12,8 @@
     "all-contributors-import": "./bin/cli.js"
   },
   "dependencies": {
-    "@octokit/plugin-paginate-graphql": "^2.0.1",
     "json-difference": "^1.9.1",
-    "octokit": "^2.1.0",
+    "octokit": "^5.0.7",
     "pino": "^8.14.1"
   },
   "devDependencies": {
@@ -24,6 +23,8 @@
   "repository": "github:all-contributors/import",
   "scripts": {
     "import": "node ./import.js | pino-pretty",
+    "find-files": "node bin/cli.js --search-only | pino-pretty",
+    "update-credits": "node bin/cli.js --credits-only | pino-pretty",
     "test": "node test.js",
     "test:unit": "node --test 'lib/**/*.test.js'"
   },

@@ -9,6 +9,8 @@ import { findRepositoryFileEndorsements } from "./lib/find-repository-file-endor
 import {
   SOURCE_FILES_COLUMNS,
   SOURCE_FILES_PATH,
+  REMOVED_FILES_COLUMNS,
+  REMOVED_FILES_PATH,
   ENDORSEMENTS_COLUMNS,
   ENDORSEMENTS_PATH,
 } from "./lib/constants.js";
@@ -16,11 +18,23 @@ import { endorsementToUniqueKey } from "./lib/endorsement-to-unique-key.js";
 import { keepNewEndorsements } from "./lib/keep-new-endorsements.js";
 import { sourceFilesToUniqueKey } from "./lib/source-file-to-unique-key.js";
 import { MAX_RETRY_COUNT } from "./lib/octokit.js";
+import { searchSourceFiles } from "./lib/search-source-files.js";
 
 /**
- * @param {InstanceType<typeof import('./lib/octokit.js').default>} app
+ * Recheck known .all-contributorsrc files and search for new ones.
+ *
+ * @param {InstanceType<typeof import('./lib/octokit.js').default>} app - The import GitHub App.
+ * @param {import("pino").Logger} [logger] - Where to log progress.
+ * @param {object} [options] - Run options.
+ * @param {boolean} [options.searchOnly] - Only search for new files and add them without history or credits.
+ * @param {boolean} [options.creditsOnly] - Only recheck known files for new credits; skip the search.
+ * @returns {Promise<void>}
  */
-export default async function run(app, logger = pino()) {
+export default async function run(
+  app,
+  logger = pino(),
+  { searchOnly = false, creditsOnly = false } = {}
+) {
   const mainLogger = logger.child({ name: "main" });
 
   const octokit = await app.getInstallationOctokit(39496318);
@@ -53,6 +67,14 @@ export default async function run(app, logger = pino()) {
   if (!knownSourceFilesData) {
     await writeFile(SOURCE_FILES_PATH, SOURCE_FILES_COLUMNS.join(",") + "\n");
   }
+  const removedFilesData = await readFile(REMOVED_FILES_PATH, "utf8").catch(
+    () => ""
+  );
+  if (!removedFilesData) {
+    await writeFile(REMOVED_FILES_PATH, REMOVED_FILES_COLUMNS.join(",") + "\n");
+  }
+  const initialSourceFilesData = await readFile(SOURCE_FILES_PATH, "utf8");
+  const initialRemovedFilesData = await readFile(REMOVED_FILES_PATH, "utf8");
   if (!currentEndorsementsData) {
     await writeFile(ENDORSEMENTS_PATH, ENDORSEMENTS_COLUMNS.join(",") + "\n");
   }
@@ -79,6 +101,7 @@ export default async function run(app, logger = pino()) {
         lastCommitSha: lineObject["last_commit_sha"],
         lastUpdatedAt: lineObject["last_updated_at"],
         lastFileSha: lineObject["last_file_sha"],
+        createdAt: lineObject["created_at"],
       };
 
       const key = sourceFilesToUniqueKey(sourceFile);
@@ -127,8 +150,9 @@ export default async function run(app, logger = pino()) {
   }
 
   // iterate through all known source files and load only new changes
-  // iterate through every found .all-contributorsrc file
-  for (const sourceFile of Object.values(knownSourceFiles)) {
+  // (skipped in search-only mode)
+  if (searchOnly) mainLogger.info("Search-only mode: skipping known source files");
+  for (const sourceFile of searchOnly ? [] : Object.values(knownSourceFiles)) {
     const sourceFileLogger = mainLogger.child({
       owner: sourceFile.owner,
       repo: sourceFile.repo,
@@ -173,13 +197,17 @@ export default async function run(app, logger = pino()) {
       });
 
     if (!checkResponse) {
-      // remove current line from source files
-      knownSourceFilesData = knownSourceFilesData.replace(
-        new RegExp(`.*${uniqueLineMatchString}.*\\n`, "gm"),
-        ""
-      );
+      // move the line from source-files.csv to removed-files.csv
+      const removedLineRegex = new RegExp(`.*${uniqueLineMatchString}.*\\n`, "gm");
+      const removedLines = knownSourceFilesData.match(removedLineRegex) ?? [];
+      knownSourceFilesData = knownSourceFilesData.replace(removedLineRegex, "");
       await writeFile(SOURCE_FILES_PATH, knownSourceFilesData);
-      sourceFileLogger.info(`Source file no longer exists, removing`);
+
+      const removedAt = new Date().toISOString();
+      for (const line of removedLines) {
+        await appendFile(REMOVED_FILES_PATH, `${line.trimEnd()},${removedAt}\n`);
+      }
+      sourceFileLogger.info(`Source file no longer exists, moved to ${REMOVED_FILES_PATH}`);
       continue;
     }
 
@@ -207,20 +235,24 @@ export default async function run(app, logger = pino()) {
       continue;
     }
 
-    const { endorsements, lastCommitSha, lastUpdatedAt, lastFileSha } = result;
-
-    if (endorsements.length === 0) {
-      continue;
-    }
+    const { endorsements, lastCommitSha, lastUpdatedAt, lastFileSha, createdAt } =
+      result;
 
     const updateFileShaRegex = new RegExp(`${uniqueLineMatchString}[^\\n]+`);
 
     // update source files file with new last commit sha
     knownSourceFilesData = knownSourceFilesData.replace(
       updateFileShaRegex,
-      `${uniqueLineMatchString},${lastUpdatedAt},${lastFileSha}`
+      // rebuild the row so last_commit_sha gets the new value, not the old one
+      `${sourceFile.repoId},${sourceFile.repo},${sourceFile.path},${lastCommitSha},${lastUpdatedAt},${lastFileSha},${sourceFile.createdAt || createdAt || ""}`
     );
     await writeFile(SOURCE_FILES_PATH, knownSourceFilesData);
+
+    // save the dates above even when the file has no credits, so its
+    // full history isn't reloaded on every run
+    if (endorsements.length === 0) {
+      continue;
+    }
 
     if (lastCommitSha === sourceFile.lastCommitSha) {
       sourceFileLogger.info(`No new changes found`);
@@ -259,74 +291,43 @@ export default async function run(app, logger = pino()) {
     );
   }
 
-  // search for ".all-contributorsrc" files
+  // search for ".all-contributorsrc" files, split by size past the 1,000-result cap
+  // (skipped in credits-only mode)
+  if (creditsOnly) mainLogger.info("Credits-only mode: skipping search");
   // https://docs.github.com/rest/search#search-code
-  const searchIterator = octokit.paginate.iterator("GET /search/code", {
-    q: "filename:all-contributorsrc",
-    per_page: 100,
-  });
-
-  let numTotalSearchResults;
   let numSearchResults = 0;
-  for await (const response of searchIterator) {
-    if (!numTotalSearchResults) {
-      numTotalSearchResults = response.data.total_count;
-      mainLogger.info(
-        { numTotalSearchResults },
-        `search results for .all-contributorsrc files`
-      );
+  const searchResults = creditsOnly
+    ? []
+    : searchSourceFiles(octokit, mainLogger);
+  for await (const searchResult of searchResults) {
+    numSearchResults += 1;
+    if (numSearchResults % 100 === 0) {
+      mainLogger.info({ numSearchResults }, "Handling search results");
     }
 
-    numSearchResults += 1;
-    const {
-      data: {
-        resources: { search, core },
-      },
-    } = await octokit.request("GET /rate_limit");
-    mainLogger.info(
-      {
-        resultNumber: numSearchResults,
-        searchRateRemaining: search.remaining,
-        rateLimitRemaining: core.remaining,
-      },
-      "Handling search result"
-    );
+    const sourceFileLogger = mainLogger.child({
+      owner: searchResult.repository.owner.login,
+      repo: searchResult.repository.name,
+      path: searchResult.path,
+    });
+    /** @type {import(".").SourceFile} */
+    const sourceFile = {
+      owner: searchResult.repository.owner.login,
+      ownerId: searchResult.repository.owner.id,
+      repo: searchResult.repository.name,
+      repoId: searchResult.repository.id,
+      path: searchResult.path,
+    };
 
-    // iterate through every found .all-contributorsrc file
-    for (const searchResult of response.data) {
-      const sourceFileLogger = mainLogger.child({
-        owner: searchResult.repository.owner.login,
-        repo: searchResult.repository.name,
-        path: searchResult.path,
-      });
-      /** @type {import(".").SourceFile} */
-      const sourceFile = {
-        owner: searchResult.repository.owner.login,
-        ownerId: searchResult.repository.owner.id,
-        repo: searchResult.repository.name,
-        repoId: searchResult.repository.id,
-        path: searchResult.path,
-      };
+    const key = sourceFilesToUniqueKey(sourceFile);
 
-      const key = sourceFilesToUniqueKey(sourceFile);
+    if (state.knownSourceFiles[key]) {
+      sourceFileLogger.info(`Skipping known source file`);
+      continue;
+    }
 
-      if (state.knownSourceFiles[key]) {
-        sourceFileLogger.info(`Skipping known source file`);
-        continue;
-      }
-
-      const result = await findRepositoryFileEndorsements(
-        octokit,
-        mainLogger,
-        state,
-        sourceFile
-      );
-
-      if (!result) continue;
-
-      const { endorsements, lastCommitSha, lastUpdatedAt, lastFileSha } =
-        result;
-
+    if (searchOnly) {
+      // add the file with empty history columns; the credits run fills them in
       await appendFile(
         SOURCE_FILES_PATH,
         [
@@ -335,47 +336,94 @@ export default async function run(app, logger = pino()) {
           searchResult.repository.id,
           searchResult.repository.name,
           searchResult.path,
-          lastCommitSha,
-          lastUpdatedAt,
-          lastFileSha,
+          "", // last_commit_sha
+          "", // last_updated_at
+          "", // last_file_sha
+          "", // created_at
         ].join(",") + "\n"
       );
+      state.knownSourceFiles[key] = sourceFile;
+      sourceFileLogger.info(`New source file added`);
+      continue;
+    }
 
-      const uniqueEndorsements = keepNewEndorsements(
-        endorsements,
-        state.knownEndorsements
-      ).map((endorsement) =>
-        [
-          ++seq,
-          ...ENDORSEMENTS_COLUMNS.slice(1).map((column) => endorsement[column]),
-        ].join(",")
-      );
+    const result = await findRepositoryFileEndorsements(
+      octokit,
+      mainLogger,
+      state,
+      sourceFile
+    );
 
-      if (uniqueEndorsements.length > 0) {
-        await appendFile(
-          ENDORSEMENTS_PATH,
-          uniqueEndorsements.join("\n") + "\n"
-        );
-      }
+    if (!result) continue;
 
-      sourceFileLogger.info(
-        `${endorsements.length} endorsements (${uniqueEndorsements.length} new) found`
+    const {
+      endorsements,
+      lastCommitSha,
+      lastUpdatedAt,
+      lastFileSha,
+      createdAt,
+    } = result;
+
+    await appendFile(
+      SOURCE_FILES_PATH,
+      [
+        searchResult.repository.owner.id,
+        searchResult.repository.owner.login,
+        searchResult.repository.id,
+        searchResult.repository.name,
+        searchResult.path,
+        lastCommitSha,
+        lastUpdatedAt,
+        lastFileSha,
+        createdAt ?? "",
+      ].join(",") + "\n"
+    );
+
+    const uniqueEndorsements = keepNewEndorsements(
+      endorsements,
+      state.knownEndorsements
+    ).map((endorsement) =>
+      [
+        ++seq,
+        ...ENDORSEMENTS_COLUMNS.slice(1).map((column) => endorsement[column]),
+      ].join(",")
+    );
+
+    if (uniqueEndorsements.length > 0) {
+      await appendFile(
+        ENDORSEMENTS_PATH,
+        uniqueEndorsements.join("\n") + "\n"
       );
     }
+
+    sourceFileLogger.info(
+      `${endorsements.length} endorsements (${uniqueEndorsements.length} new) found`
+    );
   }
 
-  if (seq < startSeq) {
+  // commit when any CSV changed, not only when there are new credits
+  const sourceFilesChanged =
+    (await readFile(SOURCE_FILES_PATH, "utf8")) !== initialSourceFilesData;
+  const removedFilesChanged =
+    (await readFile(REMOVED_FILES_PATH, "utf8")) !== initialRemovedFilesData;
+  const hasNewCredits = seq >= startSeq;
+
+  if (!hasNewCredits && !sourceFilesChanged && !removedFilesChanged) {
     mainLogger.info("No new changes");
     return;
   }
 
   // set outputs
   await appendFile(String(process.env.GITHUB_OUTPUT), `hasUpdate=1${EOL}`);
-  await appendFile(
-    String(process.env.GITHUB_OUTPUT),
-    `startSeq=${startSeq}${EOL}`
-  );
-  await appendFile(String(process.env.GITHUB_OUTPUT), `endSeq=${seq}${EOL}`);
+  if (hasNewCredits) {
+    // notify.js only runs when there are new credits to send
+    await appendFile(String(process.env.GITHUB_OUTPUT), `hasNewCredits=1${EOL}`);
+    await appendFile(
+      String(process.env.GITHUB_OUTPUT),
+      `startSeq=${startSeq}${EOL}`
+    );
+    await appendFile(String(process.env.GITHUB_OUTPUT), `endSeq=${seq}${EOL}`);
+  }
 
   mainLogger.info({ startSeq, endSeq: seq }, "done");
 }

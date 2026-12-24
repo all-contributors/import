@@ -20,6 +20,31 @@ The owner name must match `owner_login` in `data/source-files.csv`, including ca
 
 The new contributions are saved to `.results/new-contributions-<owner>.csv`. To save them somewhere else, add a path as a second argument.
 
+## Searching for new config files with your own GitHub login
+
+This runs the same search as the Find config files workflow, signed in as you instead of the app. You don't need the app's private key, only the [GitHub CLI](https://cli.github.com/) signed in with `gh auth login`.
+
+From the root of this repo:
+
+```sh
+gh auth login   # once, if you aren't signed in
+pnpm install
+pnpm find-files
+```
+
+`pnpm find-files` runs `node bin/cli.js --search-only`. With no app credentials set, the collector signs in with your `gh` login. It skips rechecking known files and adds new ones to `data/source-files.csv` with only the owner, repo and path. The Update credits workflow fills in their dates and credits later. The run's outputs go to `import-output.txt` in your system's temp folder.
+
+The search is split into file-size ranges, so it can read past GitHub's 1,000-result limit. Each range shows up in the logs as a `search range` line with its query and `total`. GitHub allows about 10 code searches a minute, so the collector pauses and retries when it hits that limit. Expect the run to take a while.
+
+When it's done, see how many files were added, then undo the change. The workflow commits data itself:
+
+```sh
+git diff --stat data/source-files.csv
+git checkout data/
+```
+
+`pnpm update-credits` does the other half: it rechecks known files and loads their credits, which takes much longer.
+
 ## Running the collector locally
 
 Run the collector on your own computer to test a change before it reaches the daily workflow. Examples: a code change, a Node upgrade, or new app credentials.
