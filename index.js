@@ -16,6 +16,7 @@ import { endorsementToUniqueKey } from "./lib/endorsement-to-unique-key.js";
 import { keepNewEndorsements } from "./lib/keep-new-endorsements.js";
 import { sourceFilesToUniqueKey } from "./lib/source-file-to-unique-key.js";
 import { MAX_RETRY_COUNT } from "./lib/octokit.js";
+import { searchSourceFiles } from "./lib/search-source-files.js";
 
 /**
  * @param {InstanceType<typeof import('./lib/octokit.js').default>} app
@@ -79,6 +80,7 @@ export default async function run(app, logger = pino()) {
         lastCommitSha: lineObject["last_commit_sha"],
         lastUpdatedAt: lineObject["last_updated_at"],
         lastFileSha: lineObject["last_file_sha"],
+        createdAt: lineObject["created_at"],
       };
 
       const key = sourceFilesToUniqueKey(sourceFile);
@@ -218,7 +220,8 @@ export default async function run(app, logger = pino()) {
     // update source files file with new last commit sha
     knownSourceFilesData = knownSourceFilesData.replace(
       updateFileShaRegex,
-      `${uniqueLineMatchString},${lastUpdatedAt},${lastFileSha}`
+      // rebuild the row so last_commit_sha gets the new value, not the old one
+      `${sourceFile.repoId},${sourceFile.repo},${sourceFile.path},${lastCommitSha},${lastUpdatedAt},${lastFileSha},${sourceFile.createdAt ?? ""}`
     );
     await writeFile(SOURCE_FILES_PATH, knownSourceFilesData);
 
@@ -259,109 +262,88 @@ export default async function run(app, logger = pino()) {
     );
   }
 
-  // search for ".all-contributorsrc" files
+  // search for ".all-contributorsrc" files, split by size past the 1,000-result cap
   // https://docs.github.com/rest/search#search-code
-  const searchIterator = octokit.paginate.iterator("GET /search/code", {
-    q: "filename:all-contributorsrc",
-    per_page: 100,
-  });
-
-  let numTotalSearchResults;
   let numSearchResults = 0;
-  for await (const response of searchIterator) {
-    if (!numTotalSearchResults) {
-      numTotalSearchResults = response.data.total_count;
-      mainLogger.info(
-        { numTotalSearchResults },
-        `search results for .all-contributorsrc files`
-      );
+  for await (const searchResult of searchSourceFiles(octokit, mainLogger)) {
+    numSearchResults += 1;
+    if (numSearchResults % 100 === 0) {
+      mainLogger.info({ numSearchResults }, "Handling search results");
     }
 
-    numSearchResults += 1;
-    const {
-      data: {
-        resources: { search, core },
-      },
-    } = await octokit.request("GET /rate_limit");
-    mainLogger.info(
-      {
-        resultNumber: numSearchResults,
-        searchRateRemaining: search.remaining,
-        rateLimitRemaining: core.remaining,
-      },
-      "Handling search result"
+    const sourceFileLogger = mainLogger.child({
+      owner: searchResult.repository.owner.login,
+      repo: searchResult.repository.name,
+      path: searchResult.path,
+    });
+    /** @type {import(".").SourceFile} */
+    const sourceFile = {
+      owner: searchResult.repository.owner.login,
+      ownerId: searchResult.repository.owner.id,
+      repo: searchResult.repository.name,
+      repoId: searchResult.repository.id,
+      path: searchResult.path,
+    };
+
+    const key = sourceFilesToUniqueKey(sourceFile);
+
+    if (state.knownSourceFiles[key]) {
+      sourceFileLogger.info(`Skipping known source file`);
+      continue;
+    }
+
+    const result = await findRepositoryFileEndorsements(
+      octokit,
+      mainLogger,
+      state,
+      sourceFile
     );
 
-    // iterate through every found .all-contributorsrc file
-    for (const searchResult of response.data) {
-      const sourceFileLogger = mainLogger.child({
-        owner: searchResult.repository.owner.login,
-        repo: searchResult.repository.name,
-        path: searchResult.path,
-      });
-      /** @type {import(".").SourceFile} */
-      const sourceFile = {
-        owner: searchResult.repository.owner.login,
-        ownerId: searchResult.repository.owner.id,
-        repo: searchResult.repository.name,
-        repoId: searchResult.repository.id,
-        path: searchResult.path,
-      };
+    if (!result) continue;
 
-      const key = sourceFilesToUniqueKey(sourceFile);
+    const {
+      endorsements,
+      lastCommitSha,
+      lastUpdatedAt,
+      lastFileSha,
+      createdAt,
+    } = result;
 
-      if (state.knownSourceFiles[key]) {
-        sourceFileLogger.info(`Skipping known source file`);
-        continue;
-      }
+    await appendFile(
+      SOURCE_FILES_PATH,
+      [
+        searchResult.repository.owner.id,
+        searchResult.repository.owner.login,
+        searchResult.repository.id,
+        searchResult.repository.name,
+        searchResult.path,
+        lastCommitSha,
+        lastUpdatedAt,
+        lastFileSha,
+        createdAt ?? "",
+      ].join(",") + "\n"
+    );
 
-      const result = await findRepositoryFileEndorsements(
-        octokit,
-        mainLogger,
-        state,
-        sourceFile
-      );
+    const uniqueEndorsements = keepNewEndorsements(
+      endorsements,
+      state.knownEndorsements
+    ).map((endorsement) =>
+      [
+        ++seq,
+        ...ENDORSEMENTS_COLUMNS.slice(1).map((column) => endorsement[column]),
+      ].join(",")
+    );
 
-      if (!result) continue;
-
-      const { endorsements, lastCommitSha, lastUpdatedAt, lastFileSha } =
-        result;
-
+    if (uniqueEndorsements.length > 0) {
       await appendFile(
-        SOURCE_FILES_PATH,
-        [
-          searchResult.repository.owner.id,
-          searchResult.repository.owner.login,
-          searchResult.repository.id,
-          searchResult.repository.name,
-          searchResult.path,
-          lastCommitSha,
-          lastUpdatedAt,
-          lastFileSha,
-        ].join(",") + "\n"
-      );
-
-      const uniqueEndorsements = keepNewEndorsements(
-        endorsements,
-        state.knownEndorsements
-      ).map((endorsement) =>
-        [
-          ++seq,
-          ...ENDORSEMENTS_COLUMNS.slice(1).map((column) => endorsement[column]),
-        ].join(",")
-      );
-
-      if (uniqueEndorsements.length > 0) {
-        await appendFile(
-          ENDORSEMENTS_PATH,
-          uniqueEndorsements.join("\n") + "\n"
-        );
-      }
-
-      sourceFileLogger.info(
-        `${endorsements.length} endorsements (${uniqueEndorsements.length} new) found`
+        ENDORSEMENTS_PATH,
+        uniqueEndorsements.join("\n") + "\n"
       );
     }
+
+    sourceFileLogger.info(
+      `${endorsements.length} endorsements (${uniqueEndorsements.length} new) found`
+    );
   }
 
   if (seq < startSeq) {
