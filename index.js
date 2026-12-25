@@ -19,6 +19,7 @@ import { keepNewEndorsements } from "./lib/keep-new-endorsements.js";
 import { sourceFilesToUniqueKey } from "./lib/source-file-to-unique-key.js";
 import { MAX_RETRY_COUNT } from "./lib/octokit.js";
 import { searchSourceFiles } from "./lib/search-source-files.js";
+import { getRemovedReason } from "./lib/get-removed-reason.js";
 import {
   getFileDates,
   BATCH_SIZE as DATES_BATCH_SIZE,
@@ -195,17 +196,24 @@ export default async function run(
       });
 
     if (!checkResponse) {
-      // move the line from source-files.csv to removed-files.csv
+      // Move the line from source-files.csv to removed-files.csv. Look up the
+      // reason and write removed-files.csv first: if anything fails, the line
+      // is in both files rather than lost from both.
+      const removedReason = await getRemovedReason(octokit, sourceFile);
+      const removedAt = new Date().toISOString();
       const removedLineRegex = new RegExp(`.*${uniqueLineMatchString}.*\\n`, "gm");
       const removedLines = knownSourceFilesData.match(removedLineRegex) ?? [];
+      for (const line of removedLines) {
+        await appendFile(
+          REMOVED_FILES_PATH,
+          `${line.trimEnd()},${removedAt},${removedReason},\n`
+        );
+      }
       knownSourceFilesData = knownSourceFilesData.replace(removedLineRegex, "");
       await writeFile(SOURCE_FILES_PATH, knownSourceFilesData);
-
-      const removedAt = new Date().toISOString();
-      for (const line of removedLines) {
-        await appendFile(REMOVED_FILES_PATH, `${line.trimEnd()},${removedAt}\n`);
-      }
-      sourceFileLogger.info(`Source file no longer exists, moved to ${REMOVED_FILES_PATH}`);
+      sourceFileLogger.info(
+        `Source file no longer exists (${removedReason}), moved to ${REMOVED_FILES_PATH}`
+      );
       continue;
     }
 
