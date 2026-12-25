@@ -20,6 +20,7 @@ import { sourceFilesToUniqueKey } from "./lib/source-file-to-unique-key.js";
 import { MAX_RETRY_COUNT } from "./lib/octokit.js";
 import { searchSourceFiles } from "./lib/search-source-files.js";
 import { getRemovedReason } from "./lib/get-removed-reason.js";
+import { removedFileKeys } from "./lib/removed-file-keys.js";
 import {
   getFileDates,
   BATCH_SIZE as DATES_BATCH_SIZE,
@@ -302,6 +303,9 @@ export default async function run(
   if (creditsOnly) mainLogger.info("Credits-only mode: skipping search");
   // https://docs.github.com/rest/search#search-code
   let numSearchResults = 0;
+  // files moved to removed-files.csv (deleted repos, copies) stay out of source-files.csv
+  const removedKeys = removedFileKeys(initialRemovedFilesData);
+  let numSkippedRemoved = 0;
   /** @type {import(".").SourceFile[]} new files waiting for their dates (search-only mode) */
   const newSourceFiles = [];
   const searchResults = creditsOnly
@@ -331,6 +335,11 @@ export default async function run(
 
     if (state.knownSourceFiles[key]) {
       sourceFileLogger.info(`Skipping known source file`);
+      continue;
+    }
+
+    if (removedKeys.has(key)) {
+      numSkippedRemoved += 1;
       continue;
     }
 
@@ -397,6 +406,13 @@ export default async function run(
 
     sourceFileLogger.info(
       `${endorsements.length} endorsements (${uniqueEndorsements.length} new) found`
+    );
+  }
+
+  if (!creditsOnly) {
+    mainLogger.info(
+      { numSkippedRemoved },
+      `Skipped ${numSkippedRemoved} search results listed in ${REMOVED_FILES_PATH}`
     );
   }
 
