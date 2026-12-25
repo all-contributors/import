@@ -218,6 +218,45 @@ Nothing is deleted. Copies stay in `source-files.csv`. If a copy is edited
 later, its blob SHA changes, it no longer matches the original, and its credits
 are loaded like any other file's.
 
+## How this repo relates to the dashboard repo
+
+All Contributors usage data is collected in two repositories today:
+
+- **This repo (`import`)** collects credits from `.all-contributorsrc` files:
+  which repositories use All Contributors and which contributions they record.
+- **[`dashboard`](https://github.com/all-contributors/dashboard)** collects
+  usage of the All Contributors app (installations, repositories, stars, and
+  the pull requests the bot opens) and publishes it as a dashboard on GitHub
+  Pages.
+
+These two repos happened by accident rather than being strategically designed
+to work together. App usage used to be collected by the `stats.yml` workflow in
+the [app repo](https://github.com/all-contributors/app). That workflow ran for
+hours, and its upload to Logflare was failing, so the data was never saved
+anywhere! We moved stats collection into a new `dashboard` repo and rewrote the
+workflow to be much more efficient (hours went to 30 minutes!!).
+
+The import repo was found AFTER that work was done. The name `import` didn't
+imply data collection, so it was missed.
+
+The dashboard repo already has its tooling in place, which is why we might
+prefer moving in that direction. Before adding tooling to import, it might make
+more sense to:
+
+1. Rewrite import in TypeScript.
+2. Move it over to the dashboard repo.
+
+The dashboard repo could get a different name if we want (or not?).
+
+The license here is ISC, and the dashboard repo is BSD-3-Clause. Both are
+permissive, so it should be OK to merge the two repos, but the merged repo
+needs to pick one license.
+
+> [!NOTE]
+> **Proposal:** move import into the dashboard repo. The
+> dashboard would display both app usage and the credits data collected here.
+> do this after the data structure is figured out here to avoid huge files in the dashboard repo bloating git history.
+
 ## License
 
 [ISC](LICENSE)
