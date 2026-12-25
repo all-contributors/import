@@ -1,8 +1,10 @@
 # Find new .all-contributorsrc files across public GitHub.
 #
 # Searches GitHub code search (split by file size past the 1,000-result
-# cap) and adds each new file to data/source-files.csv with empty history
-# columns. We split queries because of GitHub's 1,000-result limit on code search.
+# cap) and adds each new file to data/source-files.csv with its blob SHA
+# and its created and last-updated dates (looked up 50 files per GraphQL
+# request). last_commit_sha stays empty until the Update credits workflow
+# loads the file's history. We split queries because of GitHub's 1,000-result limit on code search.
 name: Find config files
 
 "on":

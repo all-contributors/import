@@ -19,6 +19,10 @@ import { keepNewEndorsements } from "./lib/keep-new-endorsements.js";
 import { sourceFilesToUniqueKey } from "./lib/source-file-to-unique-key.js";
 import { MAX_RETRY_COUNT } from "./lib/octokit.js";
 import { searchSourceFiles } from "./lib/search-source-files.js";
+import {
+  getFileDates,
+  BATCH_SIZE as DATES_BATCH_SIZE,
+} from "./lib/get-file-dates.js";
 
 /**
  * Recheck known .all-contributorsrc files and search for new ones.
@@ -26,7 +30,7 @@ import { searchSourceFiles } from "./lib/search-source-files.js";
  * @param {InstanceType<typeof import('./lib/octokit.js').default>} app - The import GitHub App.
  * @param {import("pino").Logger} [logger] - Where to log progress.
  * @param {object} [options] - Run options.
- * @param {boolean} [options.searchOnly] - Only search for new files and add them without history or credits.
+ * @param {boolean} [options.searchOnly] - Only search for new files and add them with their SHA and dates, without credits.
  * @param {boolean} [options.creditsOnly] - Only recheck known files for new credits; skip the search.
  * @returns {Promise<void>}
  */
@@ -164,15 +168,9 @@ export default async function run(
 
     const uniqueLineMatchString = `${sourceFile.repoId},${sourceFile.repo},${sourceFile.path},${sourceFile.lastCommitSha}`;
 
-    // unfortunately HEAD requests don't seem to support conditional requests
-    // see https://docs.github.com/en/rest/overview/resources-in-the-rest-api#conditional-requests
-    // Otherwise we could add this header and check for a 304 response
-    //
-    //     headers: {
-    //       "If-None-Match": `"${sourceFile.lastFileSha}"`,
-    //     },
+    // GET (not HEAD) so the response body has the file's blob `sha`
     const checkResponse = await octokit
-      .request("HEAD /repos/{owner}/{repo}/contents/{path}", {
+      .request("GET /repos/{owner}/{repo}/contents/{path}", {
         owner: sourceFile.owner,
         repo: sourceFile.repo,
         path: sourceFile.path,
@@ -211,13 +209,13 @@ export default async function run(
       continue;
     }
 
-    const {
-      headers: { etag },
-    } = checkResponse;
-
+    // A file with no last_commit_sha was added by the Find workflow and its
+    // history was never loaded. Otherwise compare its Git blob hash with the
+    // one saved last time.
     const hasChanges =
-      // `headers.etag` usually looks like this: W/"8f39bae6a3b630823ddee0476c82463015e93232"
-      etag.replace(/(^(\w\/)?"|"$)/g, "") !== sourceFile.lastFileSha;
+      !sourceFile.lastCommitSha ||
+      // @ts-expect-error - a file path returns one object, not a directory list
+      checkResponse.data.sha !== sourceFile.lastFileSha;
 
     if (!hasChanges) {
       sourceFileLogger.info(`No new changes found`);
@@ -296,6 +294,8 @@ export default async function run(
   if (creditsOnly) mainLogger.info("Credits-only mode: skipping search");
   // https://docs.github.com/rest/search#search-code
   let numSearchResults = 0;
+  /** @type {import(".").SourceFile[]} new files waiting for their dates (search-only mode) */
+  const newSourceFiles = [];
   const searchResults = creditsOnly
     ? []
     : searchSourceFiles(octokit, mainLogger);
@@ -327,23 +327,14 @@ export default async function run(
     }
 
     if (searchOnly) {
-      // add the file with empty history columns; the credits run fills them in
-      await appendFile(
-        SOURCE_FILES_PATH,
-        [
-          searchResult.repository.owner.id,
-          searchResult.repository.owner.login,
-          searchResult.repository.id,
-          searchResult.repository.name,
-          searchResult.path,
-          "", // last_commit_sha
-          "", // last_updated_at
-          "", // last_file_sha
-          "", // created_at
-        ].join(",") + "\n"
-      );
+      // hold new files until there are enough to look up their dates together
+      sourceFile.lastFileSha = searchResult.sha;
+      newSourceFiles.push(sourceFile);
       state.knownSourceFiles[key] = sourceFile;
-      sourceFileLogger.info(`New source file added`);
+      sourceFileLogger.info(`New source file found`);
+      if (newSourceFiles.length >= DATES_BATCH_SIZE) {
+        await addNewSourceFiles(octokit, newSourceFiles.splice(0));
+      }
       continue;
     }
 
@@ -401,6 +392,9 @@ export default async function run(
     );
   }
 
+  // add the last new files that didn't fill a whole batch
+  await addNewSourceFiles(octokit, newSourceFiles.splice(0));
+
   // commit when any CSV changed, not only when there are new credits
   const sourceFilesChanged =
     (await readFile(SOURCE_FILES_PATH, "utf8")) !== initialSourceFilesData;
@@ -426,4 +420,38 @@ export default async function run(
   }
 
   mainLogger.info({ startSeq, endSeq: seq }, "done");
+}
+
+/**
+ * Look up the dates of new source files and add them to source-files.csv.
+ *
+ * Used by the Find workflow (search-only mode). It fills in last_updated_at,
+ * last_file_sha and created_at, but leaves last_commit_sha empty: that tells
+ * the credits run the file's history was never loaded.
+ *
+ * @param {any} octokit - An authenticated client.
+ * @param {import(".").SourceFile[]} sourceFiles - New files, each with lastFileSha set.
+ * @returns {Promise<void>}
+ */
+async function addNewSourceFiles(octokit, sourceFiles) {
+  if (sourceFiles.length === 0) return;
+
+  const dates = await getFileDates(octokit, sourceFiles);
+
+  const lines = sourceFiles.map((sourceFile) => {
+    const fileDates = dates.get(sourceFile);
+    return [
+      sourceFile.ownerId,
+      sourceFile.owner,
+      sourceFile.repoId,
+      sourceFile.repo,
+      sourceFile.path,
+      "", // last_commit_sha: filled in by the credits run
+      fileDates?.lastUpdatedAt ?? "",
+      sourceFile.lastFileSha, // the file's Git blob hash
+      fileDates?.createdAt ?? "",
+    ].join(",");
+  });
+
+  await appendFile(SOURCE_FILES_PATH, lines.join("\n") + "\n");
 }
