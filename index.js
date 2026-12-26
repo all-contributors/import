@@ -307,6 +307,7 @@ export default async function run(
   // files moved to removed-files.csv (deleted repos, copies) stay out of source-files.csv
   const removedKeys = removedFileKeys(initialRemovedFilesData);
   let numSkippedRemoved = 0;
+  let numSkippedKnown = 0;
   // a new file with the same content as a known file is a copy
   const duplicates = createDuplicateFinder(
     octokit,
@@ -341,8 +342,9 @@ export default async function run(
 
     const key = sourceFilesToUniqueKey(sourceFile);
 
+    // counted, not logged one by one: most search results are known files
     if (state.knownSourceFiles[key]) {
-      sourceFileLogger.info(`Skipping known source file`);
+      numSkippedKnown += 1;
       continue;
     }
 
@@ -446,6 +448,10 @@ export default async function run(
   }
 
   if (!creditsOnly) {
+    mainLogger.info(
+      { numSkippedKnown },
+      `Skipped ${numSkippedKnown} search results already in ${SOURCE_FILES_PATH}`
+    );
     mainLogger.info(
       { numSkippedRemoved },
       `Skipped ${numSkippedRemoved} search results listed in ${REMOVED_FILES_PATH}`
