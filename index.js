@@ -21,7 +21,7 @@ import { MAX_RETRY_COUNT } from "./lib/octokit.js";
 import { searchSourceFiles } from "./lib/search-source-files.js";
 import { getRemovedReason } from "./lib/get-removed-reason.js";
 import { removedFileKeys } from "./lib/removed-file-keys.js";
-import { duplicateOfValue, findDuplicateOf, indexBySha } from "./lib/find-duplicate-of.js";
+import { createDuplicateFinder } from "./lib/find-duplicate-of.js";
 import {
   getFileDates,
   BATCH_SIZE as DATES_BATCH_SIZE,
@@ -307,8 +307,12 @@ export default async function run(
   // files moved to removed-files.csv (deleted repos, copies) stay out of source-files.csv
   const removedKeys = removedFileKeys(initialRemovedFilesData);
   let numSkippedRemoved = 0;
-  // a new file with the same content as a known file is a copy (see lib/find-duplicate-of.js)
-  const knownBySha = indexBySha(Object.values(state.knownSourceFiles));
+  // a new file with the same content as a known file is a copy
+  const duplicates = createDuplicateFinder(
+    octokit,
+    mainLogger,
+    Object.values(state.knownSourceFiles)
+  );
   let numDuplicates = 0;
   /** @type {import(".").SourceFile[]} new files waiting for their dates (search-only mode) */
   const newSourceFiles = [];
@@ -348,38 +352,34 @@ export default async function run(
     }
 
     // a copy goes straight to removed-files.csv, so it never gets credits
-    const duplicateOf = await findDuplicateOf(octokit, sourceFile, searchResult.sha, knownBySha);
+    const duplicateOf = await duplicates.findDuplicateOf(
+      sourceFile,
+      searchResult.sha
+    );
     if (duplicateOf) {
+      // never loaded, so last_commit_sha and the dates stay empty
+      const columns = sourceFileColumns({
+        ...sourceFile,
+        lastFileSha: searchResult.sha,
+      });
+      const removedAt = new Date().toISOString();
       await appendFile(
         REMOVED_FILES_PATH,
-        [
-          sourceFile.ownerId,
-          sourceFile.owner,
-          sourceFile.repoId,
-          sourceFile.repo,
-          sourceFile.path,
-          "", // last_commit_sha: never loaded
-          "", // last_updated_at
-          searchResult.sha,
-          "", // created_at
-          new Date().toISOString(),
-          "duplicate",
-          duplicateOf,
-        ].join(",") + "\n"
+        [...columns, removedAt, "duplicate", duplicateOf].join(",") + "\n"
       );
       removedKeys.add(key);
       numDuplicates += 1;
-      sourceFileLogger.info(`Copy of ${duplicateOf}, added to ${REMOVED_FILES_PATH}`);
+      sourceFileLogger.info(
+        `Copy of ${duplicateOf}, added to ${REMOVED_FILES_PATH}`
+      );
       continue;
-    }
-    // later copies of this file in the same run point to it
-    if (searchResult.sha && !knownBySha.has(searchResult.sha)) {
-      knownBySha.set(searchResult.sha, duplicateOfValue(sourceFile));
     }
 
     if (searchOnly) {
       // hold new files until there are enough to look up their dates together
       sourceFile.lastFileSha = searchResult.sha;
+      // later copies of this file in the same run point to it
+      duplicates.add(sourceFile, searchResult.sha);
       newSourceFiles.push(sourceFile);
       state.knownSourceFiles[key] = sourceFile;
       sourceFileLogger.info(`New source file found`);
@@ -420,6 +420,8 @@ export default async function run(
         createdAt ?? "",
       ].join(",") + "\n"
     );
+    // later copies of this file in the same run point to it
+    duplicates.add(sourceFile, lastFileSha);
 
     const uniqueEndorsements = keepNewEndorsements(
       endorsements,
@@ -502,18 +504,36 @@ async function addNewSourceFiles(octokit, sourceFiles) {
 
   const lines = sourceFiles.map((sourceFile) => {
     const fileDates = dates.get(sourceFile);
-    return [
-      sourceFile.ownerId,
-      sourceFile.owner,
-      sourceFile.repoId,
-      sourceFile.repo,
-      sourceFile.path,
-      "", // last_commit_sha: filled in by the credits run
-      fileDates?.lastUpdatedAt ?? "",
-      sourceFile.lastFileSha, // the file's Git blob hash
-      fileDates?.createdAt ?? "",
-    ].join(",");
+    // last_commit_sha stays empty: the credits run fills it in
+    return sourceFileColumns({
+      ...sourceFile,
+      lastCommitSha: "",
+      lastUpdatedAt: fileDates?.lastUpdatedAt,
+      createdAt: fileDates?.createdAt,
+    }).join(",");
   });
 
   await appendFile(SOURCE_FILES_PATH, lines.join("\n") + "\n");
+}
+
+/**
+ * Make a file's source-files.csv columns, in SOURCE_FILES_COLUMNS order.
+ *
+ * Fields that aren't set become empty columns.
+ *
+ * @param {import(".").SourceFile} sourceFile - The file.
+ * @returns {string[]} The 9 column values.
+ */
+function sourceFileColumns(sourceFile) {
+  return [
+    sourceFile.ownerId,
+    sourceFile.owner,
+    sourceFile.repoId,
+    sourceFile.repo,
+    sourceFile.path,
+    sourceFile.lastCommitSha,
+    sourceFile.lastUpdatedAt,
+    sourceFile.lastFileSha, // the file's Git blob hash
+    sourceFile.createdAt,
+  ].map((value) => (value === undefined || value === null ? "" : String(value)));
 }

@@ -5,6 +5,8 @@
 # and its created and last-updated dates (looked up 50 files per GraphQL
 # request). last_commit_sha stays empty until the Update credits workflow
 # loads the file's history. We split queries because of GitHub's 1,000-result limit on code search.
+# A new file with the same blob SHA as a known file, in another repo, is a
+# copy: it goes to data/removed-files.csv as `duplicate` instead.
 name: Find config files
 
 "on":
@@ -48,11 +50,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/source-files.csv
+          # removed-files.csv gets the copies Find skips (see lib/find-duplicate-of.js)
+          git add data/source-files.csv data/removed-files.csv
           if git diff --staged --quiet; then
             echo "No data changes to commit."
             exit 0
           fi
-          git commit -m "chore(data): add new config files for $(date -u +%F)"
+          git commit -m "chore(data): add new config files and copies for $(date -u +%F)"
           git pull --rebase origin "$GITHUB_REF_NAME"
           git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:$GITHUB_REF_NAME"
