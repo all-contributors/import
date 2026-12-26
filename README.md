@@ -43,8 +43,8 @@ git restore data/
 The other command, `pnpm update-credits`, loads new credits from every known
 file. It's a work in progress while we optimize it: for now, a run takes hours.
 
-See [DEVELOPMENT.md](DEVELOPMENT.md) for more on both commands, testing a change
-on a few repositories, and other ways to sign in.
+See [DEVELOPMENT.md](DEVELOPMENT.md) for more on both commands and other ways to
+sign in.
 
 ## How it works
 
@@ -57,8 +57,50 @@ Two GitHub Actions workflows collect the data and commit it to [data/](data):
    given a new contribution type.
 
 The data comes only from the config files, so it includes contributions added
-with the bot, with the CLI or by hand. For the details, see
-[How the import works](DEVELOPMENT.md#how-the-import-works).
+with the bot, with the CLI or by hand.
+
+```mermaid
+flowchart TD
+    subgraph find["Find config files (Saturday)"]
+        A["Search GitHub code for<br/>filename:all-contributorsrc"] --> B{"Already in source-files.csv<br/>or removed-files.csv?"}
+        B -- yes --> B1["Skip"]
+        B -- no --> CP{"Same blob SHA as a known file<br/>in another repo, and a real config?"}
+        CP -- yes --> R2[("data/removed-files.csv<br/>as a duplicate")]
+        CP -- no --> C["Save blob SHA from the search result<br/>and look up created and last-updated dates"]
+        C --> S[("data/source-files.csv")]
+    end
+
+    subgraph credits["Update credits (Sunday)"]
+        S --> D{"File still exists?"}
+        D -- no --> R[("data/removed-files.csv")]
+        D -- yes --> E{"History loaded before?<br/>(last_commit_sha set)"}
+        E -- no --> F["Load the file's full history"]
+        E -- yes --> G{"Blob SHA changed?"}
+        G -- no --> G1["Skip"]
+        G -- yes --> H["Load commits since last_updated_at"]
+        F --> I["Compare each version with the one before<br/>and record each added contribution"]
+        H --> I
+        I --> J["Drop credits already in the data"]
+        J --> K[("data/endorsements.csv")]
+    end
+```
+
+### How we spot duplicate contrib files
+
+People copy config files when they fork a repository, start from a template, or
+paste one project into another. Counting each copy would inflate the data.
+
+Two files with the same **blob SHA** (a hash of the file's contents) are identical.
+When a new file matches a known file in another repository, we list it in
+`data/removed-files.csv` as a `duplicate` instead. Blank and broken config files
+don't count as copies, because many unrelated projects start from the same
+template.
+
+### How we count credits
+
+We compare each version of a config file with the one before it. Each added
+contribution type is one credit, and removals are ignored. Changes that were never
+merged aren't counted, and neither are people whose GitHub accounts no longer exist.
 
 ## The data
 
@@ -108,8 +150,8 @@ This file has the same columns as `source-files.csv`, plus:
 
 ## Documentation
 
-- [DEVELOPMENT.md](DEVELOPMENT.md): how to run, test and change the import, and
-  how it works
+- [DEVELOPMENT.md](DEVELOPMENT.md): how to set up, run and test the import on your
+  computer
 - [DEV-PLAN.md](DEV-PLAN.md): what we're working on next, the decisions we've
   made, and the history of the project
 

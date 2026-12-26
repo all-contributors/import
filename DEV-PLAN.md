@@ -22,9 +22,10 @@ Each step is one pull request, and updates the docs for what it changes. Phases 
 | | 1b | Read config files in subfolders from the right place | To do |
 | | 1c | Fix three bugs in how Update credits saves its progress | To do |
 | | 1d | Agree with the other maintainers on the dashboard merge and TypeScript | To do |
+| | 1e | Let `check-new-contributions.js` use your `gh` login and check one repo | To do |
 | 2. Make the code easier to change, and move to TypeScript | 2a | Remove code we don't need, and set up TypeScript | To do |
 | | 2b | Read and write every CSV with the same code, in TypeScript | To do |
-| | 2c | Give each workflow its own script, with tests, in TypeScript | To do |
+| | 2c | Give each workflow its own script that can run on one repo, with tests, in TypeScript | To do |
 | | 2d | Convert the remaining files to TypeScript | To do |
 | 3. Get Update credits running again | 3a | Save credits to the yearly files, and delete `endorsements.csv` | To do |
 | | 3b | Load credits in small daily runs that save as they go | To do |
@@ -51,8 +52,12 @@ Each step is one pull request, and updates the docs for what it changes. Phases 
   - **Credits can be lost.** The row is updated before the credits are saved, so a crash in between skips them for good. Fix: save the credits first.
   - **One bad file stops the whole run**, such as a config with an invalid username. Fix: log the error and move on to the next file.
 - **1d. Agree on two things with the other maintainers**, before we set up any tooling in 2a:
-  - **Merging this repo into the dashboard repo.** If we agree, set up the tooling in 2a to match the dashboard repo's. The move itself waits until after phase 3. See [the proposal](#proposal-move-import-into-the-dashboard-repo).
+  - **Merging this repo into the dashboard repo.** If we agree, set up the tooling in 2a to match the dashboard repo's. The move itself waits until after phase 3.
   - **Moving to TypeScript** in phase 2.
+- **1e. Let `check-new-contributions.js` use your `gh` login and check one repo.** This script shows the credits we'd add for one owner without changing `data/`, so it's the best way to test 1b and 1c. Do it before them.
+  - **Problem:** it only works with the import app's private key, which needs admin access, and it can only check a whole owner.
+  - **Fix:** sign in with `gh`, as `pnpm find-files` does, and accept `owner/repo` as well as an owner.
+  - **Docs:** add the script to DEVELOPMENT.md once it works. It's left out for now.
 
 ### Phase 2: Make the code easier to change, and move to TypeScript
 
@@ -65,7 +70,10 @@ We move to TypeScript a step at a time, writing new files in it as we go. JavaSc
   - **Add:** the TypeScript config and a type check in CI. It also checks the JavaScript files we haven't converted yet.
   - **Update the test command** to find `.test.ts` files too. Today it only looks for `.test.js`, so new tests would be skipped without any warning.
 - **2b. Read and write every CSV with the same code.** Today, scripts each split rows on commas in their own way, so a file path containing a comma would break the row. Write one shared TypeScript module that handles commas correctly, and use it everywhere. Existing rows shouldn't change.
-- **2c. Give each workflow its own script.** One long function in `index.js` runs both Find config files and Update credits, and it has no tests. Split it into two TypeScript scripts that share the code for reading and saving data, and test both. Also test the code that compares versions of a config file to find new credits, because it decides what we record.
+- **2c. Give each workflow its own script that can run on one repo.** One long function in `index.js` runs both Find config files and Update credits, and it has no tests.
+  - **Split it** into two TypeScript scripts that share the code for reading and saving data.
+  - **Add a `--repo owner/name` option** to both, so we can test a change on one repo in seconds or minutes. Today they always run on everything.
+  - **Test** both scripts, and the code that compares versions of a config file to find new credits, because it decides what we record.
 - **2d. Convert the remaining files to TypeScript.** This is whatever is left in `lib/` and `scripts/`, plus `test.js` and the types in `index.d.ts`.
 
 ### Phase 3: Get the Update credits workflow running again
@@ -106,7 +114,7 @@ These can wait until Update credits is running again.
 
 ## Proposal: move import into the dashboard repo
 
-All Contributors usage data is collected in two repos, which happened by accident (see [Why there are two data repos](#why-there-are-two-data-repos)):
+All Contributors usage data is collected in two repos, which happened by accident:
 
 - **This repo (`import`)** collects credits from `.all-contributorsrc` files.
 - **[`dashboard`](https://github.com/all-contributors/dashboard)** collects usage of the All Contributors app (installations, repositories, stars, and the pull requests the bot opens) and publishes it on GitHub Pages.
@@ -143,7 +151,7 @@ A few things worked differently from today:
 
 ### What we've fixed since December 2026
 
-The data is useful, but the workflows had problems. What's left to fix is in the [current plan](#current-plan).
+The data is useful, but the workflows had problems. What's left to fix is in the current plan above.
 
 | Problem | Fix | Result | PR |
 | ------- | --- | ------ | -- |
@@ -174,7 +182,7 @@ We only found the import repo after that work was done. The name `import` didn't
 
 ## Decisions made
 
-For how the copy check works, see [How copies are spotted](DEVELOPMENT.md#how-copies-are-spotted).
+For how the copy check works, see [How we spot duplicate contrib files](README.md#how-we-spot-duplicate-contrib-files).
 
 ### How we pick the original in a group of copies
 

@@ -7,8 +7,8 @@ description: Work in the all-contributors/import repo, which collects credits fr
 
 Read these at the repo root first:
 
-- `README.md`: what the repo is, and the CSV columns.
-- `DEVELOPMENT.md`: running and testing the import, and how it works.
+- `README.md`: what the repo is, how the import works, and the CSV columns.
+- `DEVELOPMENT.md`: how to set up, run and test the import, and what each script outputs.
 - `DEV-PLAN.md`: what's next, known bugs, decisions, and the project's history.
 
 ## Key facts
