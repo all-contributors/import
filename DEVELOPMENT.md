@@ -45,7 +45,7 @@ pnpm update-credits   # what the Update credits workflow runs
   10 code searches a minute, so it pauses and retries when it hits that limit.
   Expect it to take a while.
 - **`pnpm update-credits`** checks every file in `data/source-files.csv` and
-  loads new credits, so it takes hours. To test a change on a few repositories
+  loads new credits, so it takes hours. We suggest you do NOT try to run this workflow as is right now. To test a change on a few repositories
   first, see
   [Check one owner's repositories](#check-one-owners-repositories-without-changing-the-data).
 
