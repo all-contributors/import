@@ -26,7 +26,7 @@
     "find-files": "node bin/cli.js --search-only | pino-pretty",
     "update-credits": "node bin/cli.js --credits-only | pino-pretty",
     "test": "node test.js",
-    "test:unit": "node --test 'lib/**/*.test.js'"
+    "test:run": "node --test 'lib/**/*.test.js'"
   },
   "release": {
     "branches": [

@@ -25,3 +25,12 @@ jobs:
           gh actions-lock --verify
         env:
           GH_TOKEN: ${{ github.token }}
+
+  unit_tests:
+    name: Unit tests
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: $/.github/actions/setup
+      - run: pnpm test:run
