@@ -7,13 +7,15 @@ tools are used in public GitHub repositories. We track both the repositories
 that have an `.all-contributorsrc` file and how often those files are updated
 to add contributors and contribution types.
 
-- Contribution data: [data/endorsements.csv](data/endorsements.csv)
+- Contribution data, one file per year: [data/contributions/](data/contributions)
 - Config files we've found: [data/source-files.csv](data/source-files.csv)
+- Config files we've set aside (copies, deleted repos): [data/removed-files.csv](data/removed-files.csv)
 
 > [!IMPORTANT]
-> **Work in progress:** the credits data is also being split into one file per
-> year in [data/contributions/](data/contributions). The import still reads and
-> writes `data/endorsements.csv`, and the two don't match yet.
+> **Work in progress:** the Update credits workflow is turned off while we fix
+> the collector, so the credits data stops at 2024-02-05. The collector still
+> reads and writes the older `data/endorsements.csv`, which is being replaced by
+> the yearly files. See [DEV-PLAN.md](DEV-PLAN.md) for the plan and history.
 
 ## Usage
 
@@ -94,18 +96,20 @@ commit the results to [data/](data):
 
 | Workflow | When | What it does | Writes |
 | -------- | ---- | ------------ | ------ |
-| [Find config files](.github/workflows/find-config-files.yml) | Mon, Wed, Fri | Finds new `.all-contributorsrc` files | `data/source-files.csv` |
-| [Update credits](.github/workflows/update-credits.yml) | Sunday | Loads new credits from every known file | `data/endorsements.csv`, `data/source-files.csv`, `data/removed-files.csv` |
+| [Find config files](.github/workflows/find-config-files.yml) | Saturday | Finds new `.all-contributorsrc` files | `data/source-files.csv`, `data/removed-files.csv` |
+| [Update credits](.github/workflows/update-credits.yml) | Sunday (turned off for now) | Loads new credits from every known file | `data/endorsements.csv`, `data/source-files.csv`, `data/removed-files.csv` |
 
 The two workflows share a concurrency group, so they never write the CSV files
 at the same time.
 
 ```mermaid
 flowchart TD
-    subgraph find["Find config files (Mon, Wed, Fri)"]
-        A["Search GitHub code for<br/>filename:all-contributorsrc"] --> B{"Already in<br/>source-files.csv?"}
+    subgraph find["Find config files (Saturday)"]
+        A["Search GitHub code for<br/>filename:all-contributorsrc"] --> B{"Already in source-files.csv<br/>or removed-files.csv?"}
         B -- yes --> B1["Skip"]
-        B -- no --> C["Save blob SHA from the search result<br/>and look up created and last-updated dates"]
+        B -- no --> CP{"Same blob SHA as a known file<br/>in another repo, and a real config?"}
+        CP -- yes --> R2[("data/removed-files.csv<br/>as a duplicate")]
+        CP -- no --> C["Save blob SHA from the search result<br/>and look up created and last-updated dates"]
         C --> S[("data/source-files.csv")]
     end
 
@@ -126,11 +130,6 @@ flowchart TD
 
 ### How source files are collected
 
-> [!IMPORTANT]
-> **Work in progress:** saving the blob SHA and dates for new files (step 3
-> below) is in an open pull request. Until it merges, new files are added with
-> only the owner, repository and path.
-
 The [Find config files](.github/workflows/find-config-files.yml) workflow runs
 `node bin/cli.js --search-only`:
 
@@ -139,9 +138,13 @@ The [Find config files](.github/workflows/find-config-files.yml) workflow runs
    `filename:all-contributorsrc`. Code search returns at most 1,000 results per
    query, so the search is split by file size into ranges that each return fewer
    than 1,000 ([lib/search-source-files.js](lib/search-source-files.js)).
-2. It skips files already in `data/source-files.csv`. A file is identified by its
-   repository ID and path, so a renamed or transferred repository still matches.
-3. It adds each new file to `data/source-files.csv` with:
+2. It skips files already in `data/source-files.csv` or `data/removed-files.csv`.
+   A file is identified by its repository ID and path, so a renamed or
+   transferred repository still matches.
+3. It checks whether a new file is a copy of a known file (see
+   [How we spot duplicate config files](#how-we-spot-duplicate-config-files)).
+   A copy goes to `data/removed-files.csv` instead.
+4. It adds each other new file to `data/source-files.csv` with:
    - `last_file_sha`: the file's blob SHA, taken from the search result at no
      extra cost
    - `created_at` and `last_updated_at`: the dates of the file's oldest and newest
@@ -162,15 +165,15 @@ The [Find config files](.github/workflows/find-config-files.yml) workflow runs
 | `last_file_sha` | The file's blob SHA, a hash of its contents. Used to tell whether the file changed and to spot copies. | Both |
 | `created_at` | The date of the file's oldest commit | Both |
 
-`removed-files.csv` has the same columns plus `removed_at`, the date the file
-was found to be gone.
+`removed-files.csv` has the same columns plus:
+
+| Column | What it holds |
+| ------ | ------------- |
+| `removed_at` | When the file was set aside |
+| `removed_reason` | `duplicate` (a copy of another file), `deleted` (the repo is gone), `blocked` (GitHub blocked the repo) or `file-removed` (the repo exists but the file doesn't) |
+| `duplicate_of` | For a copy, the original's `repo_id/path`. Empty otherwise. |
 
 ### How credits are loaded
-
-> [!IMPORTANT]
-> **Work in progress:** comparing blob SHAs and treating an empty
-> `last_commit_sha` as "never loaded" (steps 2 and 3 below) are in an open pull
-> request. Until it merges, the workflow compares the file's `etag` instead.
 
 The [Update credits](.github/workflows/update-credits.yml) workflow runs
 `node bin/cli.js --credits-only` and checks every file in
@@ -194,68 +197,34 @@ The [Update credits](.github/workflows/update-credits.yml) workflow runs
 
 ## How we spot duplicate config files
 
-> [!IMPORTANT]
-> **Work in progress:** skipping duplicates isn't built yet. Today every copy
-> is still loaded and counted.
-
 The same `.all-contributorsrc` file often appears in more than one repository.
-This happens when someone:
-
-- downloads a repository and commits it into another one, or creates a new
-  repository from it (common with courses and templates)
-- forks a repository (code search leaves out most forks, but some get through,
-  and some forks grow into separate projects)
-
-Without a check, each copy would count as a separate project using All
-Contributors, and its contributors would be credited again in the credits data.
+This happens when someone copies a repository into another one, creates a new
+repository from a template or course, or forks a repository. Without a check,
+each copy would count as a separate project using All Contributors, and its
+contributors would be credited again.
 
 To find copies, we use each file's **blob SHA**: a hash of the file's exact
 contents. Two files with the same blob SHA are byte-for-byte identical, wherever
-they live. Among identical files, the one with the **earliest `created_at`** is
-treated as the original, and the others are skipped when credits are loaded.
+they live.
 
-Nothing is deleted. Copies stay in `source-files.csv`. If a copy is edited
-later, its blob SHA changes, it no longer matches the original, and its credits
-are loaded like any other file's.
+- When Find sees a new file with the same blob SHA as a known file in another
+  repository, and the file is a real config (valid JSON with a `projectName`
+  and at least one contributor), it adds the new file to
+  `data/removed-files.csv` as a `duplicate`, with `duplicate_of` pointing to
+  the original. Blank templates and broken files aren't treated as copies,
+  because many unrelated repositories start from the same one.
+- Nothing is deleted. A copy stays in `removed-files.csv`, so it isn't added
+  again, and it can be brought back if it becomes its own project.
 
-## How this repo relates to the dashboard repo
+How the original is picked in each group, and the limits of this check, are in
+[DEV-PLAN.md](DEV-PLAN.md#decisions-made).
 
-All Contributors usage data is collected in two repositories today:
+## Related repositories
 
-- **This repo (`import`)** collects credits from `.all-contributorsrc` files:
-  which repositories use All Contributors and which contributions they record.
-- **[`dashboard`](https://github.com/all-contributors/dashboard)** collects
-  usage of the All Contributors app (installations, repositories, stars, and
-  the pull requests the bot opens) and publishes it as a dashboard on GitHub
-  Pages.
-
-These two repos happened by accident rather than being strategically designed
-to work together. App usage used to be collected by the `stats.yml` workflow in
-the [app repo](https://github.com/all-contributors/app). That workflow ran for
-hours, and its upload to Logflare was failing, so the data was never saved
-anywhere! We moved stats collection into a new `dashboard` repo and rewrote the
-workflow to be much more efficient (hours went to 30 minutes!!).
-
-The import repo was found AFTER that work was done. The name `import` didn't
-imply data collection, so it was missed.
-
-The dashboard repo already has its tooling in place, which is why we might
-prefer moving in that direction. Before adding tooling to import, it might make
-more sense to:
-
-1. Rewrite import in TypeScript.
-2. Move it over to the dashboard repo.
-
-The dashboard repo could get a different name if we want (or not?).
-
-The license here is ISC, and the dashboard repo is BSD-3-Clause. Both are
-permissive, so it should be OK to merge the two repos, but the merged repo
-needs to pick one license.
-
-> [!NOTE]
-> **Proposal:** move import into the dashboard repo. The
-> dashboard would display both app usage and the credits data collected here.
-> do this after the data structure is figured out here to avoid huge files in the dashboard repo bloating git history.
+The [`dashboard`](https://github.com/all-contributors/dashboard) repo collects
+usage of the All Contributors app (installations, stars, and the pull requests
+the bot opens). There's a proposal to move this repo into it; see
+[DEV-PLAN.md](DEV-PLAN.md#proposal-move-import-into-the-dashboard-repo).
 
 ## License
 
