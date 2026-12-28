@@ -6,89 +6,98 @@ This file is the plan: what we're working on, what we've fixed, the decisions be
 
 ## Where things stand
 
-As of 2026-12-26:
+As of 2026-12-27:
 
-- **Find config files** runs every Saturday and adds new config files to `data/source-files.csv`. Copies of known files go to `data/removed-files.csv` instead.
-- **Update credits** is turned off in GitHub until the collector is fixed (phase 1) and writes the yearly files instead of one huge `endorsements.csv` file (phase 3). Credits stored in the data stop at 2024-02-05 when the workflow stopped running.
-- **Subscribe** is turned off, and will be removed as a feature. Subscribe sent notifications to people who had the app installed - this is not needed.
+- **Find config files** works. It runs every Saturday and adds new config files to `data/source-files.csv`. Copies of known files go to `data/removed-files.csv` instead. After the 2026-12-26 run, there are 12,952 config files and 6,154 removed ones.
+- **Update credits** is turned off in GitHub until phase 3. Credits stored in the data stop at 2024-02-05, when the workflow stopped running.
+- **Subscribe** is turned off, and will be removed as a feature. It sent notifications to people who had the app installed, which is not needed.
 
 ## Current plan
 
-Each step is one pull request, and updates the docs for what it changes. Phases 1 to 3 are critical: phase 1 fixes bugs that corrupt the data, phase 2 makes the code easier to change and moves it to TypeScript, and phase 3 gets the "credits" run (previously called endorsements) working again. Phase 4 can wait.
+We finish one workflow at a time, then move it to the [dashboard repo](https://github.com/all-contributors/dashboard). Find config files goes first (phases 1 and 2). Update credits waits until that's done.
+
+Each step is one pull request, and updates the docs for what it changes.
 
 | Phase | Step | What | Status |
 | ----- | ---- | ---- | ------ |
-| 1. Stop the damage | 1a | Check the latest Find config files run, and check the CSV files before the Find config files workflow commits them | Next |
-| | 1b | Read config files in subfolders from the right place | To do |
-| | 1c | Fix three bugs in how Update credits saves its progress | To do |
-| | 1d | Agree with the other maintainers on the dashboard merge and TypeScript | To do |
-| | 1e | Let `check-new-contributions.js` use your `gh` login and check one repo | To do |
-| 2. Make the code easier to change, and move to TypeScript | 2a | Remove code we don't need, and set up TypeScript | To do |
-| | 2b | Read and write every CSV with the same code, in TypeScript | To do |
-| | 2c | Give each workflow its own script that can run on one repo, with tests, in TypeScript | To do |
-| | 2d | Convert the remaining files to TypeScript | To do |
-| 3. Get Update credits running again | 3a | Save credits to the yearly files, and delete `endorsements.csv` | To do |
-| | 3b | Load credits in small daily runs that save as they go | To do |
-| | 3c | Turn Update credits back on | To do |
-| | 3d | Remove credits that came from copied files | To do |
-| 4. Improvements | 4a | Check for changes and load history faster | To do |
-| | 4b | Handle the leftover cases with copied, blank and broken files, and renamed repos | To do |
-| | 4c | Make the logs shorter | To do |
+| 1. Get Find config files ready to move | 1a | Clean up the code: move the search into its own script, and test a full run | Next |
+| | 1b | Check the CSV files before the workflow commits them | To do |
+| 2. Move Find config files to the dashboard repo | 2a | Copy the workflow and its data to the dashboard repo | To do |
+| | 2b | Turn off the workflow in this repo | To do |
+| 3. Get Update credits running again, then move it | 3a | Remove code we don't need | Later |
+| | 3b | Let `check-new-contributions.js` use your `gh` login and check one repo | Later |
+| | 3c | Read config files in subfolders from the right place | Later |
+| | 3d | Fix three bugs in how Update credits saves its progress | Later |
+| | 3e | Save credits to the yearly files, and delete `endorsements.csv` | Later |
+| | 3f | Give the workflow its own TypeScript script, with tests | Later |
+| | 3g | Load credits in small daily runs that save as they go | Later |
+| | 3h | Move Update credits to the dashboard repo and turn it on | Later |
+| | 3i | Remove credits that came from copied files | Later |
+| 4. Improvements | 4a | Check for changes and load history faster | Later |
+| | 4b | Handle the leftover cases with copied, blank and broken files, and renamed repos | Later |
+| | 4c | Make the logs shorter | Later |
 
-### Phase 1: Stop the damage
+### Phase 1: Get Find config files ready to move
 
-- **1a. Check the CSV files before the Find config files workflow commits them.** Every Saturday, this workflow adds new config files to the CSVs and commits them straight to `main`, with nothing checking them first. Add a script that runs before the commit and checks `source-files.csv` and `removed-files.csv`. If any check fails, the workflow stops and nothing is committed:
-  - **Header:** the column names match the lists in `lib/constants.js`.
-  - **Columns:** every row has the same number of columns as the header.
-  - **No repeats:** each config file (`repo_id` + `path`) appears only once in a CSV.
-  - **No overlap:** no config file is in both CSVs.
-  - **Size:** each CSV is under 50 MB.
-- **1b. Read config files in subfolders from the right place.** Some repos keep their config file in a subfolder, such as `docs/.all-contributorsrc`. The Update credits workflow always reads `.all-contributorsrc` from the repo's top folder instead, so it records the wrong credits or misses them.
-  - **Cause:** `lib/find-repository-file-endorsements.js` hard-codes the path. The bug has been there since the first version.
-  - **Fix:** use the file's real path, and add a test with a file in a subfolder.
-  - **Impacts:** 1,631 files in `source-files.csv` are in subfolders. We haven't loaded credits for 1,132 of them yet, so fix this before turning Update credits back on. The other 499 were loaded with the bug, so decide whether to reload them.
-- **1c. Fix three bugs in how the Update credits workflow saves its progress.** After loading a config file's credits, it updates that file's row in `source-files.csv`, so the next run knows where to start.
-  - **Some rows never update.** Special characters in a path, such as `+` or `(`, break the search for the file's row. The file is reloaded every run, or the run stops. Fix: match on `repo_id` and path.
-  - **Credits can be lost.** The row is updated before the credits are saved, so a crash in between skips them for good. Fix: save the credits first.
-  - **One bad file stops the whole run**, such as a config with an invalid username. Fix: log the error and move on to the next file.
-- **1d. Agree on two things with the other maintainers**, before we set up any tooling in 2a:
-  - **Merging this repo into the dashboard repo.** If we agree, set up the tooling in 2a to match the dashboard repo's. The move itself waits until after phase 3.
-  - **Moving to TypeScript** in phase 2.
-- **1e. Let `check-new-contributions.js` use your `gh` login and check one repo.** This script shows the credits we'd add for one owner without changing `data/`, so it's the best way to test 1b and 1c. Do it before them.
+The workflow already works. This phase cleans up its code, tests it and checks its data, so that phase 2 is mostly a copy. It's done when both steps are merged and a scheduled Saturday run passes.
+
+Before starting, check that the other maintainers agree with using TypeScript and moving to the dashboard repo.
+
+- **1a. Clean up the code: move the search into its own script, and test a full run.** The search does the same job as before and writes to the same two CSVs.
+  - **Problem:** one long function in `index.js` runs both Find config files and Update credits, so we can't test or move the search by itself. The helpers it uses in `lib/` are already small, and most have tests.
+  - **Move the search** out of `index.js` into its own TypeScript script, and convert the helpers it uses and their tests.
+  - **Test a full run** with made-up GitHub results: a new file is added, known and removed files are skipped, a copy goes to `removed-files.csv`, and existing rows don't change.
+  - **Stop if either CSV is missing or empty.** Today the run would start a new, empty list and treat every known file as new.
+  - **Handle commas in folder names.** Today a comma would split the path into two columns and break the row.
+  - **Setup:** only update the test command to find `.test.ts` files too. Node runs TypeScript directly, and the dashboard repo already checks types, linting and formatting, so we don't set that up here.
+- **1b. Check the CSV files before the workflow commits them.** The workflow commits straight to `main`, and nothing checks the data first. TypeScript can't help here, because it checks our code and not what's in the files. Add a script that stops the workflow if any of these fail:
+  - **Existing rows are unchanged:** new rows are only added at the end.
+  - **Header and columns:** the header matches `lib/constants`, and every row has the same number of columns.
+  - **No repeats:** each config file (`repo_id` + `path`) is listed once, and never in both CSVs.
+  - **New rows are filled in:** each has a `repo_id`, `path` and `last_file_sha`.
+
+  Run the same script in CI for pull requests, without the first check, because cleanup pull requests change existing rows on purpose.
+
+### Phase 2: Move Find config files to the dashboard repo
+
+- **2a. Copy the workflow and its data to the dashboard repo.** Copy the files without their git history, which is over 100 MB because of `endorsements.csv`. Then run the workflow by hand and check the commit.
+  - **Code:** the script, its helpers and tests, the data check and the workflow file. The dashboard repo's CI checks types, linting and formatting, so fix anything it finds. It doesn't run tests yet, so add that.
+  - **Data:** put the two CSVs in a subfolder, such as `data/config-files/`. The dashboard repo publishes every CSV directly inside `data/` on its website.
+  - **Sign-in:** add the import app's ID and private key to the dashboard repo under new names. Its `APP_ID` is for a different app. This needs admin access.
+  - **License:** this repo uses ISC and the dashboard repo uses BSD-3-Clause. Keep the ISC copyright notice with the copied code.
+- **2b. Turn off the workflow in this repo**, on the same day, so only one repo adds to the list. Delete its workflow file and script, and link to the new location in the README. Keep the two CSVs here as a frozen copy for testing Update credits, and delete them in 3h.
+
+### Phase 3: Get Update credits running again, then move it
+
+We fix the workflow here, using the frozen copy of the config file list, and move it once the credits data is in small files.
+
+- **3a. Remove code we don't need:** the notification feature (`scripts/notify.js` and the Subscribe workflow) and code nothing uses.
+- **3b. Let `check-new-contributions.js` use your `gh` login and check one repo.** This script shows the credits we'd add for one owner without changing `data/`, so it's the best way to test 3c and 3d.
   - **Problem:** it only works with the import app's private key, which needs admin access, and it can only check a whole owner.
   - **Fix:** sign in with `gh`, as `pnpm find-files` does, and accept `owner/repo` as well as an owner.
   - **Docs:** add the script to DEVELOPMENT.md once it works. It's left out for now.
-
-### Phase 2: Make the code easier to change, and move to TypeScript
-
-These steps make the bigger changes in phase 3 easier and safer. The data should come out the same as before.
-
-We move to TypeScript a step at a time, writing new files in it as we go. JavaScript and TypeScript files can import each other, and Node runs both directly, so there's no build step and the workflows keep working throughout. The other maintainers need to agree first (1d).
-
-- **2a. Remove code we don't need, and set up TypeScript.**
-  - **Remove:** the notification feature (`scripts/notify.js` and the Subscribe workflow) and code nothing uses.
-  - **Add:** the TypeScript config and a type check in CI. It also checks the JavaScript files we haven't converted yet.
-  - **Update the test command** to find `.test.ts` files too. Today it only looks for `.test.js`, so new tests would be skipped without any warning.
-- **2b. Read and write every CSV with the same code.** Today, scripts each split rows on commas in their own way, so a file path containing a comma would break the row. Write one shared TypeScript module that handles commas correctly, and use it everywhere. Existing rows shouldn't change.
-- **2c. Give each workflow its own script that can run on one repo.** One long function in `index.js` runs both Find config files and Update credits, and it has no tests.
-  - **Split it** into two TypeScript scripts that share the code for reading and saving data.
-  - **Add a `--repo owner/name` option** to both, so we can test a change on one repo in seconds or minutes. Today they always run on everything.
-  - **Test** both scripts, and the code that compares versions of a config file to find new credits, because it decides what we record.
-- **2d. Convert the remaining files to TypeScript.** This is whatever is left in `lib/` and `scripts/`, plus `test.js` and the types in `index.d.ts`.
-
-### Phase 3: Get the Update credits workflow running again
-
-- **3a. Save credits to the yearly files.** The Update credits workflow still writes to `data/endorsements.csv`, which is about to pass GitHub's 100 MB file limit. After that, GitHub would reject the commit.
+- **3c. Read config files in subfolders from the right place.** Some repos keep their config file in a subfolder, such as `docs/.all-contributorsrc`. The Update credits workflow always reads `.all-contributorsrc` from the repo's top folder instead, so it records the wrong credits or misses them.
+  - **Cause:** `lib/find-repository-file-endorsements.js` hard-codes the path. The bug has been there since the first version.
+  - **Fix:** use the file's real path, and add a test with a file in a subfolder.
+  - **Impacts:** 1,631 files in `source-files.csv` are in subfolders. We haven't loaded credits for 1,132 of them yet, so fix this before turning Update credits back on. The other 499 were loaded with the bug, so decide whether to reload them.
+- **3d. Fix three bugs in how the Update credits workflow saves its progress.** After loading a config file's credits, it updates that file's row in `source-files.csv`, so the next run knows where to start.
+  - **Some rows never update.** Special characters in a path, such as `+` or `(`, break the search for the file's row. The file is reloaded every run, or the run stops. Fix: match on `repo_id` and path.
+  - **Credits can be lost.** The row is updated before the credits are saved, so a crash in between skips them for good. Fix: save the credits first.
+  - **One bad file stops the whole run**, such as a config with an invalid username. Fix: log the error and move on to the next file.
+- **3e. Save credits to the yearly files.** The Update credits workflow still writes to `data/endorsements.csv`, which is about to pass GitHub's 100 MB file limit. After that, GitHub would reject the commit.
   - **Change:** write new credits to `data/contributions/YYYY.csv`, where each file is under 10 MB.
   - **Fix the row numbers (`seq`):** new numbers come from counting rows. The yearly files have gaps, so counting would reuse old numbers.
   - **Delete `endorsements.csv`**, after checking that all its unique credits are in the yearly files. Git history keeps a copy.
-- **3b. Load credits in small daily runs that save as they go.** Today, one run checks all 12,900 or so files and commits only at the end. More than 7,500 files have never been loaded, so the first run would hit GitHub's 6-hour limit and lose everything. Instead, each run should:
+- **3f. Give the workflow its own TypeScript script, with tests.** Convert what's left in `index.js`, `lib/` and `scripts/`.
+  - **Add a `--repo owner/name` option**, so we can test a change on one repo in seconds or minutes. Today it always runs on everything.
+  - **Test** the script, and the code that compares versions of a config file to find new credits, because it decides what we record.
+- **3g. Load credits in small daily runs that save as they go.** Today, one run checks all 12,900 or so files and commits only at the end. More than 7,500 files have never been loaded, so the first run would hit GitHub's 6-hour limit and lose everything. Instead, each run should:
   - **Load a limited number of files:** first those never loaded, then those we haven't checked for the longest time. This needs a new `last_checked_at` column.
   - **Commit every few hundred files**, so a failed run loses only its latest batch.
   - **Stop after a set time**, such as 60 minutes, and commit what's done, so a slow batch can't run for hours.
   - **Run daily.** We should catch up in about a week.
-- **3c. Turn the Update credits workflow back on.** Run it by hand with a few files and check the commit, then turn on the schedule.
-- **3d. Remove credits that came from copied config files**, so they aren't counted twice. Do this only after every original file is loaded, about a week after 3c. Otherwise we'd lose credits that so far we've only loaded from a copy.
+- **3h. Move Update credits to the dashboard repo and turn it on.** Copy it over with the yearly files, and use the live config file list there. Update the check from 1b, because Update credits changes existing rows. Run it by hand with a few files and check the commit, then turn on the schedule.
+- **3i. Remove credits that came from copied config files**, so they aren't counted twice. Do this only after every original file is loaded, about a week after 3h. Otherwise we'd lose credits that so far we've only loaded from a copy.
 
 ### Phase 4: Improvements
 
@@ -107,26 +116,19 @@ These can wait until Update credits is running again.
 ### Later
 
 - **Rename "endorsement" to "contribution" in the code**, to match the docs.
-- **Lint and format like the cli and contribution-types repos**, then turn on Renovate auto-merge.
+- **Turn on Renovate auto-merge**, once CI checks more.
 - **Label each credit by how it was added** (`app`, `cli` or `manual`), from the commit message and PR branch, which each tool writes differently.
 - **Decide whether to keep `release.yml`.** It runs `semantic-release`, but the package is private.
 - **Record who asked for a credit.** Today "creator" is whoever merged the PR or made the commit, not the person who asked the bot.
 
-## Proposal: move import into the dashboard repo
+## Why we're moving to the dashboard repo
 
 All Contributors usage data is collected in two repos, which happened by accident:
 
 - **This repo (`import`)** collects credits from `.all-contributorsrc` files.
 - **[`dashboard`](https://github.com/all-contributors/dashboard)** collects usage of the All Contributors app (installations, repositories, stars, and the pull requests the bot opens) and publishes it on GitHub Pages.
 
-**Why merge them:** one dashboard could show both app usage and credits, and the dashboard repo already has its tooling in place.
-
-**When:** decide in phase 1 (1d), and move after phase 3. By then the code is in TypeScript and the data is in small yearly files, so large files don't bloat the dashboard repo's git history.
-
-**Still to decide:**
-
-- The name of the merged repo.
-- Its license. This repo uses ISC and the dashboard repo uses BSD-3-Clause. Both are permissive, so merging should be fine, but the merged repo needs to pick one.
+In one repo, one dashboard could show both app usage and credits, and we'd maintain one set of tooling. We still need to decide the name of the merged repo.
 
 ## History: how this workflow evolved (only read if interested :)
 
@@ -182,7 +184,7 @@ We only found the import repo after that work was done. The name `import` didn't
 
 ## Decisions made
 
-For how the copy check works, see [How we spot duplicate contrib files](README.md#how-we-spot-duplicate-contrib-files).
+For how the copy check works, see [How we spot duplicate config files](README.md#how-we-spot-duplicate-config-files).
 
 ### How we pick the original in a group of copies
 

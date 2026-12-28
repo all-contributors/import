@@ -50,16 +50,22 @@ were skipped and how many were copies.
 pnpm update-credits
 ```
 
-This scripts checks every file in `data/source-files.csv` for new contributions. It takes many hours to run and is a work in progress. We suggest that you don't test this out yet.
+Checks every file in `data/source-files.csv` for new credits. It takes many hours to run
+and is a work in progress. We suggest that you don't test this out yet.
 
 **Output:** new credits are added to `data/endorsements.csv`, and each changed file's
 row is updated in `data/source-files.csv`. Files that no longer exist move to
-`data/removed-files.csv`. We are moving to a data by year structure and so this section will be rewritten in the near future.
+`data/removed-files.csv`. We're moving to one data file per year, so this will change
+soon.
 
 ### Don't commit the data
 
-Both scripts change your data locally. Be sure to avoid committing
-those changes as the actions will do that for us.
+Both scripts change your data locally. Don't commit those changes, because the GitHub
+Actions workflows do that for us. To undo them:
+
+```sh
+git restore data/
+```
 
 ## Run the tests
 

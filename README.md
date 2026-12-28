@@ -13,7 +13,7 @@ to add contributors and contribution types.
 
 > [!IMPORTANT]
 > **Work in progress:** the Update credits workflow is turned off while we fix
-> the collector, so the credits data stops at 2024-02-05. The collector still
+> the import script, so the credits data stops at 2024-02-05. The script still
 > reads and writes the older `data/endorsements.csv`, which is being replaced by
 > the yearly files. See [DEV-PLAN.md](DEV-PLAN.md) for the plan and history.
 
@@ -85,7 +85,7 @@ flowchart TD
     end
 ```
 
-### How we spot duplicate contrib files
+### How we spot duplicate config files
 
 People copy config files when they fork a repository, start from a template, or
 paste one project into another. Counting each copy would inflate the data.
@@ -159,8 +159,8 @@ This file has the same columns as `source-files.csv`, plus:
 
 The [`dashboard`](https://github.com/all-contributors/dashboard) repo collects
 usage of the All Contributors app (installations, stars, and the pull requests
-the bot opens). There's a proposal to move this repo into it; see
-[DEV-PLAN.md](DEV-PLAN.md#proposal-move-import-into-the-dashboard-repo).
+the bot opens). We plan to move this repo's workflows into it, one
+at a time; see [DEV-PLAN.md](DEV-PLAN.md).
 
 ## License
 
