@@ -16,20 +16,24 @@ Read these at the repo root first:
 - The repo collects credits by reading the history of `.all-contributorsrc` files in public repos. It is not connected to the bot and cannot tell bot, CLI, and hand edits apart.
 - "Endorsement" in the code means a credit: one row per person + contribution type + repo.
 - `creator_user_login` is whoever merged the PR, or the committer if there was no PR. It is not necessarily the person who asked for the credit.
-- Locally, the collector signs in with your `gh` login, or `GITHUB_TOKEN` if set. The workflows sign in as the all-contributors-import GitHub App with `GITHUB_APP_ID` and `GITHUB_PRIVATE_KEY`. Installation `39496318` is hard-coded in `index.js`.
+- Locally, the collector signs in with your `gh` login, or `GITHUB_TOKEN` if set. The workflows sign in as the all-contributors-import GitHub App with `GITHUB_APP_ID` and `GITHUB_PRIVATE_KEY`. Installation `39496318` is hard-coded in `lib/sign-in.ts`.
 - The Update credits workflow is turned off in GitHub for now. See `DEV-PLAN.md`.
 
 ## Layout
 
 | Path | What it is |
 | ---- | ---------- |
-| `bin/cli.js` | Entry point. Signs in and calls `index.js`. `--search-only` is the Find run, `--credits-only` is the Update credits run. |
-| `index.js` | Rechecks known files, searches for new ones, and writes the CSVs. |
-| `lib/search-source-files.js` | Code search, split by file size to get past the 1,000-result limit. |
-| `lib/find-duplicate-of.js` | Spots new files that are copies of a known file. |
+| `scripts/find-config-files.ts` | Entry point for the Find config files workflow. Signs in and calls `lib/find-config-files.ts`. |
+| `lib/find-config-files.ts` | Searches for new config files and adds them, and copies of known files, to the end of the CSVs. |
+| `lib/search-source-files.ts` | Code search, split by file size to get past the 1,000-result limit. |
+| `lib/find-duplicate-of.ts` | Spots new files that are copies of a known file. |
+| `lib/csv.ts` | Reads and writes CSV rows, for Find config files. Stops if a CSV is missing or empty. |
+| `lib/sign-in.ts` | Signs in to GitHub, for both workflows. |
+| `bin/cli.js` | Entry point for the Update credits workflow. Signs in and calls `index.js`. |
+| `index.js` | Rechecks known files, and saves their new credits. |
 | `lib/get-all-commits-for-file.js` | GraphQL history for one file. Picks the creator and follows renames. |
 | `lib/find-repository-file-endorsements.js` | Compares each version to the one before and builds the rows. |
-| `lib/*.test.js` | Unit tests (`pnpm test:run`). |
+| `lib/*.test.{js,ts}` | Unit tests (`pnpm test:run`). `lib/find-config-files.test.ts` tests a full run with made-up GitHub results. |
 | `test.js` | Data check (`pnpm test`): column count and no gaps in `seq` in `endorsements.csv`. |
 | `scripts/notify.js` | Sends a dispatch event to every repo with the app installed. Planned for removal. |
 | `.github/workflows/find-config-files.yml` | Finds new config files. Saturdays, plus `workflow_dispatch`. |
@@ -44,10 +48,15 @@ pnpm find-files       # search for new config files
 pnpm update-credits   # check every known file; takes hours
 ```
 
-- The run rewrites `data/*.csv` and deletes and recreates `.results/`. Don't commit data from a local run. Restore it with `git checkout data/`.
+- Both change `data/*.csv`, and `pnpm update-credits` also deletes and recreates `.results/`. Don't commit data from a local run. Restore it with `git checkout data/`.
 - Never run `scripts/notify.js` locally. It sends real events to every repo with the app installed.
 - To test a change on one owner's repos, use `scripts/check-new-contributions.js`. It needs the app's private key.
 - Keep the private key outside the repo, and don't print it.
+
+## Changing code
+
+- The code Find config files uses is TypeScript, and Update credits is still JavaScript. Write new code in TypeScript, and import files with their real extension (`.ts` or `.js`). Node runs TypeScript directly, so there's no build step.
+- This repo has no type check, lint or formatter. Format `.ts` files like the dashboard repo, because this code is moving there. See `DEV-PLAN.md`.
 
 ## Changing workflows
 
