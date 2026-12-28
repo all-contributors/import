@@ -74,6 +74,20 @@ pnpm test:run   # unit tests, also run in CI
 pnpm test       # checks the rows in data/endorsements.csv
 ```
 
+## Check the data
+
+```sh
+pnpm check-data
+```
+
+Checks `data/source-files.csv` and `data/removed-files.csv` for wrong columns, config files
+listed twice and missing values. Run it after you edit either file by hand. CI runs it
+too, and so does the Find config files workflow before it pushes new data.
+
+**Output:** a list of problems, or a message that there are none. It doesn't change any
+files. A row with the wrong number of columns hides other problems in the same file, so
+run it again after you fix one.
+
 ## For maintainers
 
 ### Sign in as the import app

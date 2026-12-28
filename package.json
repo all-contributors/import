@@ -25,6 +25,7 @@
     "import": "node ./import.js | pino-pretty",
     "find-files": "node scripts/find-config-files.ts | pino-pretty",
     "update-credits": "node bin/cli.js | pino-pretty",
+    "check-data": "node scripts/check-data.ts",
     "test": "node test.js",
     "test:run": "node --test 'lib/**/*.test.{js,ts}'"
   },
