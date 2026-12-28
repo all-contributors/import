@@ -28,13 +28,14 @@ Read these at the repo root first:
 | `lib/search-source-files.ts` | Code search, split by file size to get past the 1,000-result limit. |
 | `lib/find-duplicate-of.ts` | Spots new files that are copies of a known file. |
 | `lib/csv.ts` | Reads and writes CSV rows, for Find config files. Stops if a CSV is missing or empty. |
+| `lib/check-data.ts` | Checks `source-files.csv` and `removed-files.csv` for wrong columns, repeats and missing values (`pnpm check-data`). Runs in CI and before Find config files pushes. |
 | `lib/sign-in.ts` | Signs in to GitHub, for both workflows. |
 | `bin/cli.js` | Entry point for the Update credits workflow. Signs in and calls `index.js`. |
 | `index.js` | Rechecks known files, and saves their new credits. |
 | `lib/get-all-commits-for-file.js` | GraphQL history for one file. Picks the creator and follows renames. |
 | `lib/find-repository-file-endorsements.js` | Compares each version to the one before and builds the rows. |
 | `lib/*.test.{js,ts}` | Unit tests (`pnpm test:run`). `lib/find-config-files.test.ts` tests a full run with made-up GitHub results. |
-| `test.js` | Data check (`pnpm test`): column count and no gaps in `seq` in `endorsements.csv`. |
+| `test.js` | Older check of the credits (`pnpm test`): column count and no gaps in `seq` in `endorsements.csv`. |
 | `scripts/notify.js` | Sends a dispatch event to every repo with the app installed. Planned for removal. |
 | `.github/workflows/find-config-files.yml` | Finds new config files. Saturdays, plus `workflow_dispatch`. |
 | `.github/workflows/update-credits.yml` | Loads new credits. Turned off in GitHub for now. |

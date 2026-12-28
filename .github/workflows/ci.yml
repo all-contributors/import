@@ -34,3 +34,12 @@ jobs:
     steps:
       - uses: $/.github/actions/setup
       - run: pnpm test:run
+
+  check_data:
+    name: Check data
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: $/.github/actions/setup
+      - run: pnpm check-data
