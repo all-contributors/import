@@ -14,10 +14,10 @@ import type { SourceFile } from './source-file.ts';
  * @param sourceFile - The original file.
  * @returns "repo_id/path".
  * @example
- * duplicateOfValue({ repoId: 123, path: ".all-contributorsrc" }); // "123/.all-contributorsrc"
+ * duplicateOfValue({ repoId: "123", path: ".all-contributorsrc" }); // "123/.all-contributorsrc"
  */
 export function duplicateOfValue(sourceFile: Pick<SourceFile, 'path' | 'repoId'>): string {
-  return `${String(sourceFile.repoId)}/${sourceFile.path}`;
+  return `${sourceFile.repoId}/${sourceFile.path}`;
 }
 
 /** Which file, in which repo. */
@@ -86,7 +86,7 @@ export function createDuplicateFinder(
       entry = { duplicateOf: duplicateOfValue(file), repoIds: new Set(), names: new Set() };
       bySha.set(sha, entry);
     }
-    entry.repoIds.add(String(file.repoId));
+    entry.repoIds.add(file.repoId);
     entry.names.add(`${file.owner}/${file.repo}`.toLowerCase());
   }
 
@@ -135,7 +135,7 @@ export function createDuplicateFinder(
     if (!sha) return null;
     const entry = bySha.get(sha);
     if (!entry) return null;
-    if (entry.repoIds.has(String(file.repoId))) return null;
+    if (entry.repoIds.has(file.repoId)) return null;
     if (entry.names.has(`${file.owner}/${file.repo}`.toLowerCase())) return null;
     return (await isRealConfig(file, sha)) ? entry.duplicateOf : null;
   }

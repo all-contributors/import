@@ -77,6 +77,9 @@ export async function findConfigFiles(
       repoId: String(result.repository.id),
       path: result.path,
       lastFileSha: result.sha,
+      lastCommitSha: null,
+      lastUpdatedAt: null,
+      createdAt: null,
     };
     const key = sourceFilesToUniqueKey(file);
 

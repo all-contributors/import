@@ -13,7 +13,7 @@ import { sourceFilesToUniqueKey } from './source-file-to-unique-key.ts';
  * @returns One key per removed file.
  * @example
  * const removedKeys = removedFileKeys(await readCsv(REMOVED_FILES_PATH, REMOVED_FILES_COLUMNS));
- * removedKeys.has(sourceFilesToUniqueKey({ repoId: 123, path: ".all-contributorsrc" }));
+ * removedKeys.has(sourceFilesToUniqueKey({ repoId: "123", path: ".all-contributorsrc" }));
  */
 export function removedFileKeys(records: readonly CsvRecord[]): Set<string> {
   return new Set(
