@@ -65,7 +65,7 @@ test('a config file in both CSVs is a problem', async (t) => {
 test('missing or invalid values in source-files.csv are a problem', async (t) => {
   const bad = '3,amy,undefined,app,,,,,\n';
   assert.deepEqual(await check(t, SOURCE_HEADER + JANE + bad), [
-    'amy/app  (repo_id undefined) has a missing or invalid repo_id, path, last_file_sha in source-files.csv',
+    "amy/app  (repo_id undefined) in source-files.csv: repoId must be a number, path can't be blank, lastFileSha must be a Git hash",
   ]);
 });
 

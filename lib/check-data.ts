@@ -9,9 +9,7 @@ import {
 import { type CsvRecord, readCsv } from './csv.ts';
 import type { CsvPaths } from './find-config-files.ts';
 import { sourceFilesToUniqueKey } from './source-file-to-unique-key.ts';
-
-/** A Git hash: 40 characters, or 64 in repos that use SHA-256. */
-const GIT_HASH = /^([0-9a-f]{40}|[0-9a-f]{64})$/;
+import { recordToSourceFile, sourceFileModel } from './source-file.ts';
 
 /**
  * Check source-files.csv and removed-files.csv for mistakes.
@@ -19,10 +17,10 @@ const GIT_HASH = /^([0-9a-f]{40}|[0-9a-f]{64})$/;
  * Checks that:
  * - each file has the right header and columns, and ends with a line break
  * - each config file is listed once, across both CSVs
- * - each row in source-files.csv has a repo_id, path and last_file_sha
+ * - each row in source-files.csv fits `sourceFileModel`
  *
- * Rows in removed-files.csv can have an empty last_file_sha, because some
- * repos were deleted before we saved it.
+ * Rows in removed-files.csv aren't checked against the model, because some
+ * repos were deleted before we saved their last_file_sha.
  *
  * @param paths - The CSVs to check.
  * @returns One message per problem. Empty when the data is fine.
@@ -53,15 +51,10 @@ export async function checkData(
   }
 
   for (const row of sourceFiles) {
-    const invalid: string[] = [];
-    if (!/^\d+$/.test(row.repo_id)) invalid.push('repo_id');
-    if (row.path === '') invalid.push('path');
-    if (!GIT_HASH.test(row.last_file_sha)) invalid.push('last_file_sha');
-    if (invalid.length > 0) {
-      problems.push(
-        `${describe(row)} has a missing or invalid ${invalid.join(', ')} in ${paths.sourceFiles}`,
-      );
-    }
+    const result = sourceFileModel.safeParse(recordToSourceFile(row));
+    if (result.success) continue;
+    const reasons = result.error.issues.map((issue) => `${issue.path.join('.')} ${issue.message}`);
+    problems.push(`${describe(row)} in ${paths.sourceFiles}: ${reasons.join(', ')}`);
   }
 
   return problems;
