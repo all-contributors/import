@@ -20,8 +20,8 @@ Each step is one pull request, and updates the docs for what it changes.
 
 | Phase | Step | What | Status |
 | ----- | ---- | ---- | ------ |
-| 1. Get Find config files ready to move | 1a | Clean up the code: move the search into its own script, and test a full run | Next |
-| | 1b | Check the CSV files before the workflow commits them | To do |
+| 1. Get Find config files ready to move | 1a | Clean up the code: move the search into its own script, and test a full run | Done ([#70]) |
+| | 1b | Check the CSV files before the workflow commits them | Next |
 | 2. Move Find config files to the dashboard repo | 2a | Copy the workflow and its data to the dashboard repo | To do |
 | | 2b | Turn off the workflow in this repo | To do |
 | 3. Get Update credits running again, then move it | 3a | Remove code we don't need | Later |
@@ -39,17 +39,8 @@ Each step is one pull request, and updates the docs for what it changes.
 
 ### Phase 1: Get Find config files ready to move
 
-The workflow already works. This phase cleans up its code, tests it and checks its data, so that phase 2 is mostly a copy. It's done when both steps are merged and a scheduled Saturday run passes.
+The code is cleaned up, tested and in TypeScript (1a). What's left is checking the data. This phase is done when 1b is merged and a run of the workflow passes. If a run fails, we fix it here before moving anything.
 
-Before starting, check that the other maintainers agree with using TypeScript and moving to the dashboard repo.
-
-- **1a. Clean up the code: move the search into its own script, and test a full run.** The search does the same job as before and writes to the same two CSVs.
-  - **Problem:** one long function in `index.js` runs both Find config files and Update credits, so we can't test or move the search by itself. The helpers it uses in `lib/` are already small, and most have tests.
-  - **Move the search** out of `index.js` into its own TypeScript script, and convert the helpers it uses and their tests.
-  - **Test a full run** with made-up GitHub results: a new file is added, known and removed files are skipped, a copy goes to `removed-files.csv`, and existing rows don't change.
-  - **Stop if either CSV is missing or empty.** Today the run would start a new, empty list and treat every known file as new.
-  - **Handle commas in folder names.** Today a comma would split the path into two columns and break the row.
-  - **Setup:** only update the test command to find `.test.ts` files too. Node runs TypeScript directly, and the dashboard repo already checks types, linting and formatting, so we don't set that up here.
 - **1b. Check the CSV files before the workflow commits them.** The workflow commits straight to `main`, and nothing checks the data first. TypeScript can't help here, because it checks our code and not what's in the files. Add a script that stops the workflow if any of these fail:
   - **Existing rows are unchanged:** new rows are only added at the end.
   - **Header and columns:** the header matches `lib/constants`, and every row has the same number of columns.
@@ -60,8 +51,11 @@ Before starting, check that the other maintainers agree with using TypeScript an
 
 ### Phase 2: Move Find config files to the dashboard repo
 
+Before starting, check that the other maintainers agree with the move.
+
 - **2a. Copy the workflow and its data to the dashboard repo.** Copy the files without their git history, which is over 100 MB because of `endorsements.csv`. Then run the workflow by hand and check the commit.
-  - **Code:** the script, its helpers and tests, the data check and the workflow file. The dashboard repo's CI checks types, linting and formatting, so fix anything it finds. It doesn't run tests yet, so add that.
+  - **Code:** the script, its helpers and tests, the data check and the workflow file. The dashboard repo's CI checks types, linting and formatting, so fix anything it finds.
+  - **Tests:** check that they pass as they are, then switch them from Node's test runner to Vitest, which our other repos use. The dashboard repo has no tests yet, so add Vitest there and run it in CI.
   - **Data:** put the two CSVs in a subfolder, such as `data/config-files/`. The dashboard repo publishes every CSV directly inside `data/` on its website.
   - **Sign-in:** add the import app's ID and private key to the dashboard repo under new names. Its `APP_ID` is for a different app. This needs admin access.
   - **License:** this repo uses ISC and the dashboard repo uses BSD-3-Clause. Keep the ISC copyright notice with the copied code.
@@ -88,7 +82,7 @@ We fix the workflow here, using the frozen copy of the config file list, and mov
   - **Change:** write new credits to `data/contributions/YYYY.csv`, where each file is under 10 MB.
   - **Fix the row numbers (`seq`):** new numbers come from counting rows. The yearly files have gaps, so counting would reuse old numbers.
   - **Delete `endorsements.csv`**, after checking that all its unique credits are in the yearly files. Git history keeps a copy.
-- **3f. Give the workflow its own TypeScript script, with tests.** Convert what's left in `index.js`, `lib/` and `scripts/`.
+- **3f. Give the workflow its own TypeScript script, with tests.** `index.js` now only runs Update credits, but it's still one long JavaScript function. Convert it and what's left in `lib/` and `scripts/`.
   - **Add a `--repo owner/name` option**, so we can test a change on one repo in seconds or minutes. Today it always runs on everything.
   - **Test** the script, and the code that compares versions of a config file to find new credits, because it decides what we record.
 - **3g. Load credits in small daily runs that save as they go.** Today, one run checks all 12,900 or so files and commits only at the end. More than 7,500 files have never been loaded, so the first run would hit GitHub's 6-hour limit and lose everything. Instead, each run should:
@@ -175,6 +169,7 @@ The data is useful, but the workflows had problems. What's left to fix is in the
 - Turned on Renovate, with auto-merge off until CI tests more ([#51]).
 - Split the credits into yearly files, `data/contributions/YYYY.csv` ([#53]).
 - CI runs the unit tests ([#68]).
+- Moved the Find config files search out of `index.js` into its own TypeScript script, `scripts/find-config-files.ts`, with a test of a full run. It now stops if a CSV is missing or empty, and handles commas in folder names ([#70]).
 
 ### Why there are two data repos
 
@@ -220,3 +215,4 @@ In this order:
 [#67]: https://github.com/all-contributors/import/pull/67
 [#68]: https://github.com/all-contributors/import/pull/68
 [#69]: https://github.com/all-contributors/import/pull/69
+[#70]: https://github.com/all-contributors/import/pull/70
