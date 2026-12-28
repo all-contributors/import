@@ -65,8 +65,15 @@ test('a config file in both CSVs is a problem', async (t) => {
 test('missing or invalid values in source-files.csv are a problem', async (t) => {
   const bad = '3,amy,undefined,app,,,,,\n';
   assert.deepEqual(await check(t, SOURCE_HEADER + JANE + bad), [
-    'amy/app  (repo_id undefined) has a missing or invalid repo_id, path, last_file_sha in source-files.csv',
+    "amy/app  (repo_id undefined) in source-files.csv: repoId must be a number, path can't be blank, lastFileSha must be a Git hash",
   ]);
+});
+
+test('a value in the wrong format in an optional column is a problem', async (t) => {
+  const badDate = `3,amy,300,app,.all-contributorsrc,,,${SHA},yesterday\n`;
+  const [problem, ...others] = await check(t, SOURCE_HEADER + JANE + badDate);
+  assert.match(problem, /^amy\/app .*: createdAt must be a date and time/);
+  assert.deepEqual(others, []);
 });
 
 test('a missing line break at the end is a problem', async (t) => {

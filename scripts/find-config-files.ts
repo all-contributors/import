@@ -7,9 +7,19 @@
 //
 //   pnpm find-files
 
+import { appendFile } from 'node:fs/promises';
+
 import pino from 'pino';
 
 import { findConfigFiles } from '../lib/find-config-files.ts';
 import { signIn } from '../lib/sign-in.ts';
 
-await findConfigFiles(await signIn(), pino().child({ name: 'main' }));
+const summary = await findConfigFiles(await signIn(), pino().child({ name: 'main' }));
+
+// the workflow uses this to fail after it pushes the good files
+if (process.env.GITHUB_OUTPUT) {
+  await appendFile(
+    process.env.GITHUB_OUTPUT,
+    `skipped_invalid=${String(summary.skippedInvalid)}\n`,
+  );
+}

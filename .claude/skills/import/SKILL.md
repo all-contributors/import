@@ -27,8 +27,9 @@ Read these at the repo root first:
 | `lib/find-config-files.ts` | Searches for new config files and adds them, and copies of known files, to the end of the CSVs. |
 | `lib/search-source-files.ts` | Code search, split by file size to get past the 1,000-result limit. |
 | `lib/find-duplicate-of.ts` | Spots new files that are copies of a known file. |
+| `lib/source-file.ts` | The `SourceFile` type and its Zod model, `sourceFileModel`: what a valid row of `source-files.csv` looks like. Find config files skips search results that don't fit it, then the workflow fails after it pushes the good ones. In this code, blank values are `null` and IDs are strings. Update credits doesn't use it. |
 | `lib/csv.ts` | Reads and writes CSV rows, for Find config files. Stops if a CSV is missing or empty. |
-| `lib/check-data.ts` | Checks `source-files.csv` and `removed-files.csv` for wrong columns, repeats and missing values (`pnpm check-data`). Runs in CI and before Find config files pushes. |
+| `lib/check-data.ts` | Checks `source-files.csv` and `removed-files.csv` for wrong columns and repeats, and each `source-files.csv` row against `sourceFileModel` (`pnpm check-data`). Runs in CI and before Find config files pushes. |
 | `lib/sign-in.ts` | Signs in to GitHub, for both workflows. |
 | `bin/cli.js` | Entry point for the Update credits workflow. Signs in and calls `index.js`. |
 | `index.js` | Rechecks known files, and saves their new credits. |

@@ -30,7 +30,9 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: $/.github/actions/setup
-      - run: node scripts/find-config-files.ts
+      - name: Find new config files
+        id: find
+        run: node scripts/find-config-files.ts
         env:
           GITHUB_APP_ID: ${{ vars.ALL_CONTRIBUTORS_IMPORT_APP_ID }}
           GITHUB_PRIVATE_KEY:
@@ -62,3 +64,11 @@ jobs:
           # stops here, before the push, if the data has problems
           pnpm check-data
           git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:$GITHUB_REF_NAME"
+      # runs last, so the good files are already pushed
+      - name: Fail if any search results were invalid
+        if: steps.find.outputs.skipped_invalid != '0'
+        env:
+          SKIPPED: ${{ steps.find.outputs.skipped_invalid }}
+        run: |
+          echo "::error::Skipped $SKIPPED invalid search results. Any good files were still saved. To see what was wrong, search the log of the 'Find new config files' step for 'Skipped an invalid search result'."
+          exit 1

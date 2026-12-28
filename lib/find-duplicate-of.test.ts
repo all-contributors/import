@@ -53,15 +53,15 @@ function fakeLogger(): { warn: (obj: object, msg: string) => void; warnings: str
 }
 
 const known = [
-  { repoId: 1, owner: 'jane', repo: 'site', path: '.all-contributorsrc', lastFileSha: 'aaa' },
-  { repoId: 2, owner: 'joe', repo: 'docs', path: 'docs/.all-contributorsrc', lastFileSha: 'aaa' },
-  { repoId: 3, owner: 'kim', repo: 'app', path: '.all-contributorsrc', lastFileSha: '' },
+  { repoId: '1', owner: 'jane', repo: 'site', path: '.all-contributorsrc', lastFileSha: 'aaa' },
+  { repoId: '2', owner: 'joe', repo: 'docs', path: 'docs/.all-contributorsrc', lastFileSha: 'aaa' },
+  { repoId: '3', owner: 'kim', repo: 'app', path: '.all-contributorsrc', lastFileSha: '' },
 ];
-const newFile = { repoId: 9, owner: 'copier', repo: 'clone', path: '.all-contributorsrc' };
+const newFile = { repoId: '9', owner: 'copier', repo: 'clone', path: '.all-contributorsrc' };
 
 test('duplicate_of is repo_id/path', () => {
   assert.equal(
-    duplicateOfValue({ repoId: 123, path: 'a/.all-contributorsrc' }),
+    duplicateOfValue({ repoId: '123', path: 'a/.all-contributorsrc' }),
     '123/a/.all-contributorsrc',
   );
 });
@@ -89,14 +89,14 @@ test("a new file with a new SHA, or no SHA, isn't a copy, and nothing is fetched
 test("a file moved within the same repo isn't a copy", async () => {
   const { calls, octokit } = fakeOctokit(realConfig);
   const finder = createDuplicateFinder(octokit, fakeLogger(), known);
-  const moved = { repoId: 2, owner: 'joe', repo: 'docs', path: '.all-contributorsrc' };
+  const moved = { repoId: '2', owner: 'joe', repo: 'docs', path: '.all-contributorsrc' };
   assert.equal(await finder.findDuplicateOf(moved, 'aaa'), null);
   assert.equal(calls.length, 0);
 });
 
 test("a repo deleted and recreated under the same name isn't a copy of its old self", async () => {
   const finder = createDuplicateFinder(fakeOctokit(realConfig).octokit, fakeLogger(), known);
-  const recreated = { repoId: 42, owner: 'Jane', repo: 'Site', path: '.all-contributorsrc' };
+  const recreated = { repoId: '42', owner: 'Jane', repo: 'Site', path: '.all-contributorsrc' };
   assert.equal(await finder.findDuplicateOf(recreated, 'aaa'), null);
 });
 
@@ -124,7 +124,7 @@ test("each SHA's content is fetched once per run", async () => {
   const { calls, octokit } = fakeOctokit(realConfig);
   const finder = createDuplicateFinder(octokit, fakeLogger(), known);
   await finder.findDuplicateOf(newFile, 'aaa');
-  await finder.findDuplicateOf({ ...newFile, repoId: 10, repo: 'clone2' }, 'aaa');
+  await finder.findDuplicateOf({ ...newFile, repoId: '10', repo: 'clone2' }, 'aaa');
   assert.equal(calls.length, 1);
 });
 
@@ -137,7 +137,7 @@ test("a file whose content can't be fetched isn't a copy, and a warning is logge
 
 test('a file added during the run is the original for later copies', async () => {
   const finder = createDuplicateFinder(fakeOctokit(realConfig).octokit, fakeLogger(), known);
-  const first = { repoId: 20, owner: 'amy', repo: 'new', path: '.all-contributorsrc' };
+  const first = { repoId: '20', owner: 'amy', repo: 'new', path: '.all-contributorsrc' };
   assert.equal(await finder.findDuplicateOf(first, 'ccc'), null);
   finder.add(first, 'ccc');
   assert.equal(await finder.findDuplicateOf(newFile, 'ccc'), '20/.all-contributorsrc');

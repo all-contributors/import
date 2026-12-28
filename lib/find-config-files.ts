@@ -15,7 +15,12 @@ import { BATCH_SIZE as DATES_BATCH_SIZE, getFileDates } from './get-file-dates.t
 import { removedFileKeys } from './removed-file-keys.ts';
 import { searchSourceFiles } from './search-source-files.ts';
 import { sourceFilesToUniqueKey } from './source-file-to-unique-key.ts';
-import { recordToSourceFile, type SourceFile, sourceFileToRow } from './source-file.ts';
+import {
+  recordToSourceFile,
+  type SourceFile,
+  sourceFileModel,
+  sourceFileToRow,
+} from './source-file.ts';
 
 /** Where to read and write the CSVs. Tests use temporary files. */
 export interface CsvPaths {
@@ -29,6 +34,8 @@ export interface FindSummary {
   copies: number;
   /** New files, added to source-files.csv. */
   newFiles: number;
+  /** Search results with a missing or invalid value. Not saved. */
+  skippedInvalid: number;
   skippedKnown: number;
   skippedRemoved: number;
 }
@@ -37,8 +44,9 @@ export interface FindSummary {
  * Search GitHub for `.all-contributorsrc` files and save the new ones.
  *
  * New files go to source-files.csv with their SHA and dates. A new file that
- * copies a known one goes to removed-files.csv instead. Rows are only added
- * at the end; existing rows never change.
+ * copies a known one goes to removed-files.csv instead. A search result that
+ * doesn't fit `sourceFileModel` is logged and skipped. Rows are only added at
+ * the end; existing rows never change.
  *
  * @param octokit - An authenticated client.
  * @param logger - Where to log progress.
@@ -59,7 +67,13 @@ export async function findConfigFiles(
   const removedKeys = removedFileKeys(await readCsv(paths.removedFiles, REMOVED_FILES_COLUMNS));
   const duplicates = createDuplicateFinder(octokit, logger, knownFiles);
 
-  const summary: FindSummary = { copies: 0, newFiles: 0, skippedKnown: 0, skippedRemoved: 0 };
+  const summary: FindSummary = {
+    copies: 0,
+    newFiles: 0,
+    skippedInvalid: 0,
+    skippedKnown: 0,
+    skippedRemoved: 0,
+  };
   /** New files waiting for their dates, which are looked up in batches. */
   let waiting: SourceFile[] = [];
   let numSearchResults = 0;
@@ -77,7 +91,22 @@ export async function findConfigFiles(
       repoId: String(result.repository.id),
       path: result.path,
       lastFileSha: result.sha,
+      lastCommitSha: null,
+      lastUpdatedAt: null,
+      createdAt: null,
     };
+    const fileLogger = logger.child({ owner: file.owner, repo: file.repo, path: file.path });
+
+    // skip a bad search result, so the good ones are still saved. The workflow
+    // fails after it pushes them.
+    const { error } = sourceFileModel.safeParse(file);
+    if (error) {
+      summary.skippedInvalid += 1;
+      const reasons = error.issues.map((issue) => `${issue.path.join('.')} ${issue.message}`);
+      fileLogger.warn(`Skipped an invalid search result: ${reasons.join(', ')}`);
+      continue;
+    }
+
     const key = sourceFilesToUniqueKey(file);
 
     // counted, not logged one by one: most search results are known files
@@ -89,8 +118,6 @@ export async function findConfigFiles(
       summary.skippedRemoved += 1;
       continue;
     }
-
-    const fileLogger = logger.child({ owner: file.owner, repo: file.repo, path: file.path });
 
     // a copy goes straight to removed-files.csv, so it never gets credits
     const duplicateOf = await duplicates.findDuplicateOf(file, result.sha);
@@ -124,7 +151,8 @@ export async function findConfigFiles(
   logger.info(
     summary,
     `Added ${String(summary.newFiles)} new files and ${String(summary.copies)} copies. ` +
-      `Skipped ${String(summary.skippedKnown)} known files and ${String(summary.skippedRemoved)} removed files.`,
+      `Skipped ${String(summary.skippedKnown)} known files, ${String(summary.skippedRemoved)} removed files ` +
+      `and ${String(summary.skippedInvalid)} invalid search results.`,
   );
   return summary;
 }

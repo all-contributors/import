@@ -12,8 +12,8 @@ export interface FileRef {
 
 /** When a file was first and last committed. */
 export interface FileDates {
-  /** Date of the file's oldest commit, or "" if it couldn't be read. */
-  createdAt: string;
+  /** Date of the file's oldest commit. Null if it couldn't be read. */
+  createdAt: string | null;
   /** Date of the file's newest commit. */
   lastUpdatedAt: string;
 }
@@ -141,7 +141,7 @@ export async function getFileDates<File extends FileRef>(
 
       // with one commit, the newest commit is also the oldest
       const oneCommit = commit.history.totalCount === 1;
-      const dates = { createdAt: oneCommit ? lastUpdatedAt : '', lastUpdatedAt };
+      const dates: FileDates = { createdAt: oneCommit ? lastUpdatedAt : null, lastUpdatedAt };
       result.set(file, dates);
       if (!oneCommit) {
         needOldest.push({ count: commit.history.totalCount, dates, file, oid: commit.oid });
