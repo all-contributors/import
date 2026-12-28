@@ -1,5 +1,8 @@
 import { Endpoints } from "@octokit/types";
 import { Octokit } from "octokit";
+import type { SourceFile } from "./lib/source-file.ts";
+
+export type { SourceFile };
 
 export default function main(octokit: Octokit): Promise<void>;
 
@@ -14,19 +17,6 @@ export type SourceFilesColumnKeys = [
   "last_file_sha",
   "created_at"
 ];
-
-export type SourceFile = {
-  owner: string;
-  ownerId: number;
-  repo: string;
-  repoId: number;
-  path: string;
-  lastCommitSha?: string;
-  lastUpdatedAt?: string;
-  lastFileSha?: string;
-  /** When the file was first committed, from its oldest commit. */
-  createdAt?: string;
-};
 
 export type DatabaseColumnKeys = [
   "seq",

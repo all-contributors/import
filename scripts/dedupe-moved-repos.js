@@ -41,7 +41,7 @@ import {
   ENDORSEMENTS_COLUMNS,
   SOURCE_FILES_COLUMNS,
   SOURCE_FILES_PATH,
-} from "../lib/constants.js";
+} from "../lib/constants.ts";
 
 const CONTRIBUTIONS_DIR = "data/contributions";
 

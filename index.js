@@ -13,49 +13,32 @@ import {
   REMOVED_FILES_PATH,
   ENDORSEMENTS_COLUMNS,
   ENDORSEMENTS_PATH,
-} from "./lib/constants.js";
+} from "./lib/constants.ts";
 import { endorsementToUniqueKey } from "./lib/endorsement-to-unique-key.js";
 import { keepNewEndorsements } from "./lib/keep-new-endorsements.js";
-import { sourceFilesToUniqueKey } from "./lib/source-file-to-unique-key.js";
-import { MAX_RETRY_COUNT } from "./lib/octokit.js";
-import { searchSourceFiles } from "./lib/search-source-files.js";
+import { sourceFilesToUniqueKey } from "./lib/source-file-to-unique-key.ts";
+import { MAX_RETRY_COUNT } from "./lib/octokit.ts";
 import { getRemovedReason } from "./lib/get-removed-reason.js";
-import { removedFileKeys } from "./lib/removed-file-keys.js";
-import { createDuplicateFinder } from "./lib/find-duplicate-of.js";
-import {
-  getFileDates,
-  BATCH_SIZE as DATES_BATCH_SIZE,
-} from "./lib/get-file-dates.js";
 
 /**
- * Recheck known .all-contributorsrc files and search for new ones.
+ * Recheck known .all-contributorsrc files and save their new credits.
  *
- * @param {InstanceType<typeof import('./lib/octokit.js').default>} app - The import GitHub App.
+ * To search for new files, see scripts/find-config-files.ts.
+ *
+ * @param {import("octokit").Octokit} octokit - An authenticated client.
  * @param {import("pino").Logger} [logger] - Where to log progress.
- * @param {object} [options] - Run options.
- * @param {boolean} [options.searchOnly] - Only search for new files and add them with their SHA and dates, without credits.
- * @param {boolean} [options.creditsOnly] - Only recheck known files for new credits; skip the search.
  * @returns {Promise<void>}
  */
-export default async function run(
-  app,
-  logger = pino(),
-  { searchOnly = false, creditsOnly = false } = {}
-) {
+export default async function run(octokit, logger = pino()) {
   const mainLogger = logger.child({ name: "main" });
-
-  const octokit = await app.getInstallationOctokit(39496318);
 
   const {
     data: {
-      resources: { core, search },
+      resources: { core },
     },
   } = await octokit.request("GET /rate_limit");
   mainLogger.info(
-    {
-      searchRateRemaining: search.remaining,
-      rateLimitRemaining: core.remaining,
-    },
+    { rateLimitRemaining: core.remaining },
     `Current rate limit`
   );
 
@@ -157,9 +140,7 @@ export default async function run(
   }
 
   // iterate through all known source files and load only new changes
-  // (skipped in search-only mode)
-  if (searchOnly) mainLogger.info("Search-only mode: skipping known source files");
-  for (const sourceFile of searchOnly ? [] : Object.values(knownSourceFiles)) {
+  for (const sourceFile of Object.values(knownSourceFiles)) {
     const sourceFileLogger = mainLogger.child({
       owner: sourceFile.owner,
       repo: sourceFile.repo,
@@ -299,172 +280,6 @@ export default async function run(
     );
   }
 
-  // search for ".all-contributorsrc" files, split by size past the 1,000-result cap
-  // (skipped in credits-only mode)
-  if (creditsOnly) mainLogger.info("Credits-only mode: skipping search");
-  // https://docs.github.com/rest/search#search-code
-  let numSearchResults = 0;
-  // files moved to removed-files.csv (deleted repos, copies) stay out of source-files.csv
-  const removedKeys = removedFileKeys(initialRemovedFilesData);
-  let numSkippedRemoved = 0;
-  let numSkippedKnown = 0;
-  // a new file with the same content as a known file is a copy
-  const duplicates = createDuplicateFinder(
-    octokit,
-    mainLogger,
-    Object.values(state.knownSourceFiles)
-  );
-  let numDuplicates = 0;
-  /** @type {import(".").SourceFile[]} new files waiting for their dates (search-only mode) */
-  const newSourceFiles = [];
-  const searchResults = creditsOnly
-    ? []
-    : searchSourceFiles(octokit, mainLogger);
-  for await (const searchResult of searchResults) {
-    numSearchResults += 1;
-    if (numSearchResults % 100 === 0) {
-      mainLogger.info({ numSearchResults }, "Handling search results");
-    }
-
-    const sourceFileLogger = mainLogger.child({
-      owner: searchResult.repository.owner.login,
-      repo: searchResult.repository.name,
-      path: searchResult.path,
-    });
-    /** @type {import(".").SourceFile} */
-    const sourceFile = {
-      owner: searchResult.repository.owner.login,
-      ownerId: searchResult.repository.owner.id,
-      repo: searchResult.repository.name,
-      repoId: searchResult.repository.id,
-      path: searchResult.path,
-    };
-
-    const key = sourceFilesToUniqueKey(sourceFile);
-
-    // counted, not logged one by one: most search results are known files
-    if (state.knownSourceFiles[key]) {
-      numSkippedKnown += 1;
-      continue;
-    }
-
-    if (removedKeys.has(key)) {
-      numSkippedRemoved += 1;
-      continue;
-    }
-
-    // a copy goes straight to removed-files.csv, so it never gets credits
-    const duplicateOf = await duplicates.findDuplicateOf(
-      sourceFile,
-      searchResult.sha
-    );
-    if (duplicateOf) {
-      // never loaded, so last_commit_sha and the dates stay empty
-      const columns = sourceFileColumns({
-        ...sourceFile,
-        lastFileSha: searchResult.sha,
-      });
-      const removedAt = new Date().toISOString();
-      await appendFile(
-        REMOVED_FILES_PATH,
-        [...columns, removedAt, "duplicate", duplicateOf].join(",") + "\n"
-      );
-      removedKeys.add(key);
-      numDuplicates += 1;
-      sourceFileLogger.info(
-        `Copy of ${duplicateOf}, added to ${REMOVED_FILES_PATH}`
-      );
-      continue;
-    }
-
-    if (searchOnly) {
-      // hold new files until there are enough to look up their dates together
-      sourceFile.lastFileSha = searchResult.sha;
-      // later copies of this file in the same run point to it
-      duplicates.add(sourceFile, searchResult.sha);
-      newSourceFiles.push(sourceFile);
-      state.knownSourceFiles[key] = sourceFile;
-      sourceFileLogger.info(`New source file found`);
-      if (newSourceFiles.length >= DATES_BATCH_SIZE) {
-        await addNewSourceFiles(octokit, newSourceFiles.splice(0));
-      }
-      continue;
-    }
-
-    const result = await findRepositoryFileEndorsements(
-      octokit,
-      mainLogger,
-      state,
-      sourceFile
-    );
-
-    if (!result) continue;
-
-    const {
-      endorsements,
-      lastCommitSha,
-      lastUpdatedAt,
-      lastFileSha,
-      createdAt,
-    } = result;
-
-    await appendFile(
-      SOURCE_FILES_PATH,
-      [
-        searchResult.repository.owner.id,
-        searchResult.repository.owner.login,
-        searchResult.repository.id,
-        searchResult.repository.name,
-        searchResult.path,
-        lastCommitSha,
-        lastUpdatedAt,
-        lastFileSha,
-        createdAt ?? "",
-      ].join(",") + "\n"
-    );
-    // later copies of this file in the same run point to it
-    duplicates.add(sourceFile, lastFileSha);
-
-    const uniqueEndorsements = keepNewEndorsements(
-      endorsements,
-      state.knownEndorsements
-    ).map((endorsement) =>
-      [
-        ++seq,
-        ...ENDORSEMENTS_COLUMNS.slice(1).map((column) => endorsement[column]),
-      ].join(",")
-    );
-
-    if (uniqueEndorsements.length > 0) {
-      await appendFile(
-        ENDORSEMENTS_PATH,
-        uniqueEndorsements.join("\n") + "\n"
-      );
-    }
-
-    sourceFileLogger.info(
-      `${endorsements.length} endorsements (${uniqueEndorsements.length} new) found`
-    );
-  }
-
-  if (!creditsOnly) {
-    mainLogger.info(
-      { numSkippedKnown },
-      `Skipped ${numSkippedKnown} search results already in ${SOURCE_FILES_PATH}`
-    );
-    mainLogger.info(
-      { numSkippedRemoved },
-      `Skipped ${numSkippedRemoved} search results listed in ${REMOVED_FILES_PATH}`
-    );
-    mainLogger.info(
-      { numDuplicates },
-      `Added ${numDuplicates} copies of known files to ${REMOVED_FILES_PATH}`
-    );
-  }
-
-  // add the last new files that didn't fill a whole batch
-  await addNewSourceFiles(octokit, newSourceFiles.splice(0));
-
   // commit when any CSV changed, not only when there are new credits
   const sourceFilesChanged =
     (await readFile(SOURCE_FILES_PATH, "utf8")) !== initialSourceFilesData;
@@ -490,56 +305,4 @@ export default async function run(
   }
 
   mainLogger.info({ startSeq, endSeq: seq }, "done");
-}
-
-/**
- * Look up the dates of new source files and add them to source-files.csv.
- *
- * Used by the Find workflow (search-only mode). It fills in last_updated_at,
- * last_file_sha and created_at, but leaves last_commit_sha empty: that tells
- * the credits run the file's history was never loaded.
- *
- * @param {any} octokit - An authenticated client.
- * @param {import(".").SourceFile[]} sourceFiles - New files, each with lastFileSha set.
- * @returns {Promise<void>}
- */
-async function addNewSourceFiles(octokit, sourceFiles) {
-  if (sourceFiles.length === 0) return;
-
-  const dates = await getFileDates(octokit, sourceFiles);
-
-  const lines = sourceFiles.map((sourceFile) => {
-    const fileDates = dates.get(sourceFile);
-    // last_commit_sha stays empty: the credits run fills it in
-    return sourceFileColumns({
-      ...sourceFile,
-      lastCommitSha: "",
-      lastUpdatedAt: fileDates?.lastUpdatedAt,
-      createdAt: fileDates?.createdAt,
-    }).join(",");
-  });
-
-  await appendFile(SOURCE_FILES_PATH, lines.join("\n") + "\n");
-}
-
-/**
- * Make a file's source-files.csv columns, in SOURCE_FILES_COLUMNS order.
- *
- * Fields that aren't set become empty columns.
- *
- * @param {import(".").SourceFile} sourceFile - The file.
- * @returns {string[]} The 9 column values.
- */
-function sourceFileColumns(sourceFile) {
-  return [
-    sourceFile.ownerId,
-    sourceFile.owner,
-    sourceFile.repoId,
-    sourceFile.repo,
-    sourceFile.path,
-    sourceFile.lastCommitSha,
-    sourceFile.lastUpdatedAt,
-    sourceFile.lastFileSha, // the file's Git blob hash
-    sourceFile.createdAt,
-  ].map((value) => (value === undefined || value === null ? "" : String(value)));
 }

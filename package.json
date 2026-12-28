@@ -23,10 +23,10 @@
   "repository": "github:all-contributors/import",
   "scripts": {
     "import": "node ./import.js | pino-pretty",
-    "find-files": "node bin/cli.js --search-only | pino-pretty",
-    "update-credits": "node bin/cli.js --credits-only | pino-pretty",
+    "find-files": "node scripts/find-config-files.ts | pino-pretty",
+    "update-credits": "node bin/cli.js | pino-pretty",
     "test": "node test.js",
-    "test:run": "node --test 'lib/**/*.test.js'"
+    "test:run": "node --test 'lib/**/*.test.{js,ts}'"
   },
   "release": {
     "branches": [

@@ -29,7 +29,7 @@ import { mkdir } from "node:fs/promises";
 import { once } from "node:events";
 import { createInterface } from "node:readline";
 
-import { ENDORSEMENTS_COLUMNS, ENDORSEMENTS_PATH } from "../lib/constants.js";
+import { ENDORSEMENTS_COLUMNS, ENDORSEMENTS_PATH } from "../lib/constants.ts";
 
 const OUTPUT_DIR = "data/contributions";
 const CREATED_AT_INDEX = ENDORSEMENTS_COLUMNS.indexOf("created_at");
