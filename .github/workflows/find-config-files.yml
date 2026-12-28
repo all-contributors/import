@@ -30,7 +30,7 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: $/.github/actions/setup
-      - run: node bin/cli.js --search-only
+      - run: node scripts/find-config-files.ts
         env:
           GITHUB_APP_ID: ${{ vars.ALL_CONTRIBUTORS_IMPORT_APP_ID }}
           GITHUB_PRIVATE_KEY:
@@ -51,7 +51,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # removed-files.csv gets the copies Find skips (see lib/find-duplicate-of.js)
+          # removed-files.csv gets the copies Find skips (see lib/find-duplicate-of.ts)
           git add data/source-files.csv data/removed-files.csv
           if git diff --staged --quiet; then
             echo "No data changes to commit."

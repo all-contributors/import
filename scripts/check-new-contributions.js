@@ -35,7 +35,7 @@ import { dirname } from "node:path";
 
 import pino from "pino";
 
-import App from "../lib/octokit.js";
+import App from "../lib/octokit.ts";
 import { findRepositoryFileEndorsements } from "../lib/find-repository-file-endorsements.js";
 import { keepNewEndorsements } from "../lib/keep-new-endorsements.js";
 import { endorsementToUniqueKey } from "../lib/endorsement-to-unique-key.js";
@@ -43,7 +43,7 @@ import {
   ENDORSEMENTS_COLUMNS,
   SOURCE_FILES_COLUMNS,
   SOURCE_FILES_PATH,
-} from "../lib/constants.js";
+} from "../lib/constants.ts";
 
 const CONTRIBUTIONS_DIR = "data/contributions";
 const INSTALLATION_ID = 39496318;

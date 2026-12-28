@@ -25,7 +25,7 @@ jobs:
       hasNewCredits: ${{ steps.update.outputs.hasNewCredits }}
     steps:
       - uses: $/.github/actions/setup
-      - run: node bin/cli.js --credits-only
+      - run: node bin/cli.js
         id: update
         env:
           GITHUB_APP_ID: ${{ vars.ALL_CONTRIBUTORS_IMPORT_APP_ID }}
