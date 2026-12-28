@@ -41,8 +41,9 @@ Searches GitHub for `.all-contributorsrc` files we don't know about yet. It take
 while, because GitHub limits how often you can search.
 
 **Output:** new files are added to `data/source-files.csv`, and copies of files we
-already know to `data/removed-files.csv`. The last log lines say how many results
-were skipped and how many were copies.
+already know to `data/removed-files.csv`. A search result with a missing or invalid value
+is logged as a warning and skipped. The last log line says how many files were added,
+copied and skipped.
 
 ### Load new credits
 
@@ -80,9 +81,12 @@ pnpm test       # checks the rows in data/endorsements.csv
 pnpm check-data
 ```
 
-Checks `data/source-files.csv` and `data/removed-files.csv` for wrong columns, config files
-listed twice and missing values. Run it after you edit either file by hand. CI runs it
-too, and so does the Find config files workflow before it pushes new data.
+Checks `data/source-files.csv` and `data/removed-files.csv` for wrong columns and config
+files listed twice. It also checks that every value in `data/source-files.csv` is valid,
+using the model in `lib/source-file.ts`. To change what counts as valid, edit the model.
+
+Run it after you edit either file by hand. CI runs it too, and so does the Find config
+files workflow before it pushes new data.
 
 **Output:** a list of problems, or a message that there are none. It doesn't change any
 files. A row with the wrong number of columns hides other problems in the same file, so
