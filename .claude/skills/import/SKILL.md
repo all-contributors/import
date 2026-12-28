@@ -37,7 +37,6 @@ Read these at the repo root first:
 | `lib/find-repository-file-endorsements.js` | Compares each version to the one before and builds the rows. |
 | `lib/*.test.{js,ts}` | Unit tests (`pnpm test:run`). `lib/find-config-files.test.ts` tests a full run with made-up GitHub results. |
 | `test.js` | Older check of the credits (`pnpm test`): column count and no gaps in `seq` in `endorsements.csv`. |
-| `scripts/notify.js` | Sends a dispatch event to every repo with the app installed. Planned for removal. |
 | `.github/workflows/find-config-files.yml` | Finds new config files. Saturdays, plus `workflow_dispatch`. |
 | `.github/workflows/update-credits.yml` | Loads new credits. Turned off in GitHub for now. |
 | `.github/workflows/actions.lock` | Pinned Action SHAs. Check with `gh actions-lock --verify`. |
@@ -51,7 +50,6 @@ pnpm update-credits   # check every known file; takes hours
 ```
 
 - Both change `data/*.csv`, and `pnpm update-credits` also deletes and recreates `.results/`. Don't commit data from a local run. Restore it with `git checkout data/`.
-- Never run `scripts/notify.js` locally. It sends real events to every repo with the app installed.
 - To test a change on one owner's repos, use `scripts/check-new-contributions.js`. It needs the app's private key.
 - Keep the private key outside the repo, and don't print it.
 
