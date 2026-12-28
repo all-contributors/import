@@ -3,8 +3,7 @@
 # Rechecks every file in data/source-files.csv (it never changes them),
 # including new ones added by the Find config files workflow, and loads
 # their history and credits. Commits data/source-files.csv,
-# data/endorsements.csv and data/removed-files.csv when any change, and
-# notifies subscribed repos when there are new credits.
+# data/endorsements.csv and data/removed-files.csv when any change.
 "on":
   schedule:
     - cron: "0 12 * * 0" # Sunday
@@ -20,9 +19,6 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       hasUpdate: ${{ steps.update.outputs.hasUpdate }}
-      startSeq: ${{ steps.update.outputs.startSeq }}
-      endSeq: ${{ steps.update.outputs.endSeq }}
-      hasNewCredits: ${{ steps.update.outputs.hasNewCredits }}
     steps:
       - uses: $/.github/actions/setup
       - run: node bin/cli.js
@@ -94,12 +90,3 @@ jobs:
           git commit -m "chore(data): update credits for $(date -u +%F)"
           git pull --rebase origin "$GITHUB_REF_NAME"
           git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:$GITHUB_REF_NAME"
-      # tell subscribed repos about new credits
-      - if: needs.update.outputs.hasNewCredits
-        run: node scripts/notify.js
-        env:
-          GITHUB_APP_ID: ${{ vars.ALL_CONTRIBUTORS_IMPORT_APP_ID }}
-          GITHUB_APP_PRIVATE_KEY:
-            ${{ secrets.ALL_CONTRIBUTORS_IMPORT_APP_PRIVATE_KEY }}
-          START_SEQ: ${{ needs.update.outputs.startSeq }}
-          END_SEQ: ${{ needs.update.outputs.endSeq }}

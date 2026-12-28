@@ -292,17 +292,8 @@ export default async function run(octokit, logger = pino()) {
     return;
   }
 
-  // set outputs
+  // tell the workflow there are changes to commit
   await appendFile(String(process.env.GITHUB_OUTPUT), `hasUpdate=1${EOL}`);
-  if (hasNewCredits) {
-    // notify.js only runs when there are new credits to send
-    await appendFile(String(process.env.GITHUB_OUTPUT), `hasNewCredits=1${EOL}`);
-    await appendFile(
-      String(process.env.GITHUB_OUTPUT),
-      `startSeq=${startSeq}${EOL}`
-    );
-    await appendFile(String(process.env.GITHUB_OUTPUT), `endSeq=${seq}${EOL}`);
-  }
 
   mainLogger.info({ startSeq, endSeq: seq }, "done");
 }
