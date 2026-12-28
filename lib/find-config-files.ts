@@ -97,11 +97,13 @@ export async function findConfigFiles(
     };
     const fileLogger = logger.child({ owner: file.owner, repo: file.repo, path: file.path });
 
-    // one bad search result shouldn't stop the run, or reach the CSVs
+    // skip a bad search result, so the good ones are still saved. The workflow
+    // fails after it pushes them.
     const { error } = sourceFileModel.safeParse(file);
     if (error) {
       summary.skippedInvalid += 1;
-      fileLogger.warn({ issues: error.issues }, 'Skipped an invalid search result');
+      const reasons = error.issues.map((issue) => `${issue.path.join('.')} ${issue.message}`);
+      fileLogger.warn(`Skipped an invalid search result: ${reasons.join(', ')}`);
       continue;
     }
 

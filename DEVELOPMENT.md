@@ -43,7 +43,8 @@ while, because GitHub limits how often you can search.
 **Output:** new files are added to `data/source-files.csv`, and copies of files we
 already know to `data/removed-files.csv`. A search result with a missing or invalid value
 is logged as a warning and skipped. The last log line says how many files were added,
-copied and skipped.
+copied and skipped. If any were invalid, the GitHub workflow still pushes the good files,
+then fails so we notice.
 
 ### Load new credits
 

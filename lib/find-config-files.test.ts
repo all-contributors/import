@@ -162,11 +162,16 @@ test('an invalid search result is skipped, and the good ones are still added', a
     found(500, 'eve/no-path', sha('no-path'), ''),
     found(600, 'kim/also-new', sha('also-new')),
   ]);
+  const warnings: string[] = [];
+  const logger = pino({ level: 'warn' }, { write: (line: string) => warnings.push(line) });
 
-  const summary = await findConfigFiles(octokit, silent, paths);
+  const summary = await findConfigFiles(octokit, logger, paths);
 
   assert.equal(summary.newFiles, 2);
   assert.equal(summary.skippedInvalid, 2);
+  assert.equal(warnings.length, 2);
+  assert.match(warnings[0], /"repo":"no-sha".*lastFileSha must be a Git hash/);
+  assert.match(warnings[1], /"repo":"no-path".*path can't be blank/);
   const added = await addedLines(paths.sourceFiles, SOURCE_FILES);
   assert.deepEqual(
     added.map((line) => line.split(',')[3]),
