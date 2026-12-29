@@ -1,15 +1,16 @@
 // @ts-check
 
 /**
- * Read-only check: what would the collector record for one owner's
+ * Manual integration test: what would the collector record for one owner's
  * `.all-contributorsrc` files today? Writes nothing to data/.
  *
- *     GITHUB_APP_ID=355864 GITHUB_PRIVATE_KEY="$(cat ~/.keys/import.pem)" \
- *       node scripts/check-new-contributions.js <owner> [output.csv]
+ *     node scripts/check-new-contributions.js <owner> [output.csv]
+ *
+ * Signs in with your `gh` login. For other ways, see lib/sign-in.ts.
  *
  * Example:
  *
- *     ... node scripts/check-new-contributions.js pyOpenSci
+ *     node scripts/check-new-contributions.js pyOpenSci
  *
  * For each of the owner's files in data/source-files.csv, it reads the
  * commits since the date our data ends and prints two numbers:
@@ -35,7 +36,7 @@ import { dirname } from "node:path";
 
 import pino from "pino";
 
-import App from "../lib/octokit.ts";
+import { signIn } from "../lib/sign-in.ts";
 import { findRepositoryFileEndorsements } from "../lib/find-repository-file-endorsements.js";
 import { keepNewEndorsements } from "../lib/keep-new-endorsements.js";
 import { endorsementToUniqueKey } from "../lib/endorsement-to-unique-key.js";
@@ -46,7 +47,6 @@ import {
 } from "../lib/constants.ts";
 
 const CONTRIBUTIONS_DIR = "data/contributions";
-const INSTALLATION_ID = 39496318;
 
 const [owner, outputPath = `.results/new-contributions-${owner}.csv`] =
   process.argv.slice(2);
@@ -70,12 +70,16 @@ const readRows = async (path) =>
 
 // 1. Contributions already in the data, for this owner's repos only
 const known = new Set();
+let latestCreditAt = "";
+
 const yearFiles = (await readdir(CONTRIBUTIONS_DIR)).filter((f) => f.endsWith(".csv"));
 for (const name of yearFiles) {
   for (const line of await readRows(`${CONTRIBUTIONS_DIR}/${name}`)) {
     const row = toObject(ENDORSEMENTS_COLUMNS, line);
+    if (row.owner_login !== owner) continue;
     // @ts-expect-error CSV values are strings
-    if (row.owner_login === owner) known.add(endorsementToUniqueKey(row));
+    known.add(endorsementToUniqueKey(row));
+    if (row.created_at > latestCreditAt) latestCreditAt = row.created_at;
   }
 }
 
@@ -99,12 +103,8 @@ if (sourceFiles.length === 0) {
   process.exit(1);
 }
 
-// 3. Ask GitHub for commits since our data ends, then filter
-const app = new App({
-  appId: process.env.GITHUB_APP_ID,
-  privateKey: process.env.GITHUB_PRIVATE_KEY,
-});
-const octokit = await app.getInstallationOctokit(INSTALLATION_ID);
+// 3. Ask GitHub for commits since last fetch, then filter
+const octokit = await signIn();
 
 // findRepositoryFileEndorsements writes debug files here
 await mkdir(".results", { recursive: true });
@@ -117,7 +117,8 @@ const state = {
   knownEndorsements: known,
 };
 
-console.log(`${owner}: ${known.size} contributions already in ${CONTRIBUTIONS_DIR}\n`);
+const latest = latestCreditAt ? `, the last update was ${latestCreditAt.slice(0, 10)}` : "";
+console.log(`${owner}: ${known.size} contributions already in ${CONTRIBUTIONS_DIR}${latest}\n`);
 
 const allNew = [];
 for (const sourceFile of sourceFiles) {

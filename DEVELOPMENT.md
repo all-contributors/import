@@ -69,6 +69,19 @@ Actions workflows do that for us. To undo them:
 git restore data/
 ```
 
+### Preview one owner's new credits
+
+```sh
+node scripts/check-new-contributions.js pyOpenSci
+```
+
+Shows the credits we'd add for one owner, without changing `data/`. Use it to test a
+change on real repos. The owner must match `owner_login` in `data/source-files.csv`,
+including capital letters.
+
+**Output:** the new credits for each repo, also saved to
+`.results/new-contributions-<owner>.csv`.
+
 ## Run the tests
 
 ```sh

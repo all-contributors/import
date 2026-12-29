@@ -1,6 +1,6 @@
-# `import`
+# All Contributors Usage Data
 
-Tracking usage data from `.all-contributorsrc` files across public GitHub repositories.
+This repository tracks usage data based on commits to `.all-contributorsrc` files across public GitHub repositories.
 
 This repository keeps a record of how widely and how deeply All Contributors
 tools are used in public GitHub repositories. We track both the repositories
