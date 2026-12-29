@@ -5,7 +5,7 @@ import { appendFile, writeFile, mkdir, rm, readFile } from "node:fs/promises";
 
 import pino from "pino";
 
-import { findRepositoryFileEndorsements } from "./src/find-repository-file-endorsements.js";
+import { checkFile } from "./src/check-file.ts";
 import {
   SOURCE_FILES_COLUMNS,
   SOURCE_FILES_PATH,
@@ -17,8 +17,6 @@ import {
 import { endorsementToUniqueKey } from "./src/endorsement-to-unique-key.js";
 import { keepNewEndorsements } from "./src/keep-new-endorsements.js";
 import { sourceFilesToUniqueKey } from "./src/source-file-to-unique-key.ts";
-import { MAX_RETRY_COUNT } from "./src/octokit.ts";
-import { getRemovedReason } from "./src/get-removed-reason.js";
 
 /**
  * Recheck known .all-contributorsrc files and save their new credits.
@@ -152,37 +150,13 @@ export default async function run(octokit, logger = pino()) {
 
     const uniqueLineMatchString = `${sourceFile.repoId},${sourceFile.repo},${sourceFile.path},${sourceFile.lastCommitSha}`;
 
-    // GET (not HEAD) so the response body has the file's blob `sha`
-    const checkResponse = await octokit
-      .request("GET /repos/{owner}/{repo}/contents/{path}", {
-        owner: sourceFile.owner,
-        repo: sourceFile.repo,
-        path: sourceFile.path,
-      })
-      .catch((error) => {
-        if (error.status === 404) {
-          return;
-        }
+    const result = await checkFile(octokit, sourceFileLogger, state, sourceFile);
 
-        // https://github.com/all-contributors/import/issues/25
-        if (
-          error.status === 403 &&
-          error.request.request.retryCount !== MAX_RETRY_COUNT
-        ) {
-          sourceFileLogger.warn(
-            `403 error that is not rate limiting. See https://github.com/all-contributors/import/issues/25. Ignoring.`
-          );
-          return;
-        }
-
-        throw error;
-      });
-
-    if (!checkResponse) {
-      // Move the line from source-files.csv to removed-files.csv. Look up the
-      // reason and write removed-files.csv first: if anything fails, the line
-      // is in both files rather than lost from both.
-      const removedReason = await getRemovedReason(octokit, sourceFile);
+    if (result.status === "removed") {
+      // Move the line from source-files.csv to removed-files.csv. Write
+      // removed-files.csv first: if anything fails, the line is in both files
+      // rather than lost from both.
+      const removedReason = result.reason;
       const removedAt = new Date().toISOString();
       const removedLineRegex = new RegExp(`.*${uniqueLineMatchString}.*\\n`, "gm");
       const removedLines = knownSourceFilesData.match(removedLineRegex) ?? [];
@@ -200,32 +174,13 @@ export default async function run(octokit, logger = pino()) {
       continue;
     }
 
-    // A file with no last_commit_sha was added by the Find workflow and its
-    // history was never loaded. Otherwise compare its Git blob hash with the
-    // one saved last time.
-    const hasChanges =
-      !sourceFile.lastCommitSha ||
-      // @ts-expect-error - a file path returns one object, not a directory list
-      checkResponse.data.sha !== sourceFile.lastFileSha;
-
-    if (!hasChanges) {
-      sourceFileLogger.info(`No new changes found`);
+    if (result.status !== "changed") {
       continue;
     }
 
-    const result = await findRepositoryFileEndorsements(
-      octokit,
-      mainLogger,
-      state,
-      sourceFile
-    );
-
-    if (!result) {
-      continue;
-    }
-
-    const { endorsements, lastCommitSha, lastUpdatedAt, lastFileSha, createdAt } =
-      result;
+    const { credits: endorsements } = result;
+    const { lastCommitSha, lastUpdatedAt, lastFileSha, createdAt } =
+      result.sourceFile;
 
     const updateFileShaRegex = new RegExp(`${uniqueLineMatchString}[^\\n]+`);
 

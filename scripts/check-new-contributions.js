@@ -37,7 +37,7 @@ import { dirname } from "node:path";
 import pino from "pino";
 
 import { signIn } from "../src/sign-in.ts";
-import { findRepositoryFileEndorsements } from "../src/find-repository-file-endorsements.js";
+import { checkFile } from "../src/check-file.ts";
 import { keepNewEndorsements } from "../src/keep-new-endorsements.js";
 import { endorsementToUniqueKey } from "../src/endorsement-to-unique-key.js";
 import {
@@ -122,13 +122,14 @@ console.log(`${owner}: ${known.size} contributions already in ${CONTRIBUTIONS_DI
 
 const allNew = [];
 for (const sourceFile of sourceFiles) {
-  const result = await findRepositoryFileEndorsements(
-    octokit,
-    pino({ level: "warn" }),
-    state,
-    sourceFile
-  );
-  const found = result?.endorsements ?? [];
+  const result = await checkFile(octokit, pino({ level: "warn" }), state, sourceFile);
+
+  if (result.status !== "changed") {
+    console.log(`${sourceFile.repo}: ${result.status}`);
+    continue;
+  }
+
+  const found = result.credits;
   const kept = keepNewEndorsements(found, known);
   allNew.push(...kept);
 

@@ -85,7 +85,8 @@ including capital letters. These are good ones to try:
 | `pyOpenSci`    | Many repos, each with its config file in the top folder |
 
 **Output:** the new credits for each repo, also saved to
-`.results/new-contributions-<owner>.csv`.
+`.results/new-contributions-<owner>.csv`. If there's nothing to load for a repo, it shows
+`unchanged`, `skipped` or `removed` instead.
 
 ## Run the tests
 
