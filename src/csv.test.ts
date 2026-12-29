@@ -1,8 +1,8 @@
-import assert from 'node:assert/strict';
 import { mkdtemp, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { test, type TestContext } from 'node:test';
+
+import { describe, expect, it, onTestFinished } from 'vitest';
 
 import { formatCsvRow, parseCsv, readCsv } from './csv.ts';
 
@@ -11,53 +11,61 @@ const COLUMNS = ['repo_id', 'path'];
 /**
  * Write a temporary CSV file, deleted after the test.
  *
- * @param t - The test's context.
  * @param text - The file's contents.
  * @returns The file's path.
  */
-async function csvFile(t: TestContext, text: string): Promise<string> {
+async function createCsvFile(text: string): Promise<string> {
   const dir = await mkdtemp(join(tmpdir(), 'csv-test-'));
-  t.after(() => rm(dir, { recursive: true }));
+  onTestFinished(() => rm(dir, { recursive: true }));
   const path = join(dir, 'files.csv');
   await writeFile(path, text);
   return path;
 }
 
-test('values with commas, quotes and line breaks are read back the same', () => {
-  const values = ['1', 'a,b/.all-contributorsrc', 'say "hi"', 'two\nlines', ''];
-  assert.deepEqual(parseCsv(formatCsvRow(values)), [values]);
+describe(formatCsvRow, () => {
+  it('writes commas, quotes and line breaks so they are read back the same', () => {
+    const values = ['1', 'a,b/.all-contributorsrc', 'say "hi"', 'two\nlines', ''];
+    expect(parseCsv(formatCsvRow(values))).toEqual([values]);
+  });
+
+  it("doesn't quote values that don't need it", () => {
+    expect(formatCsvRow(['1', 'docs/a b.json', ''])).toBe('1,docs/a b.json,\n');
+  });
 });
 
-test("values that don't need quotes are written as they are", () => {
-  assert.equal(formatCsvRow(['1', 'docs/a b.json', '']), '1,docs/a b.json,\n');
+describe(parseCsv, () => {
+  it('ignores Windows line endings and blank lines', () => {
+    expect(parseCsv('a,b\r\n\r\n1,2\r\n')).toEqual([
+      ['a', 'b'],
+      ['1', '2'],
+    ]);
+  });
 });
 
-test('Windows line endings and blank lines are ignored', () => {
-  assert.deepEqual(parseCsv('a,b\r\n\r\n1,2\r\n'), [
-    ['a', 'b'],
-    ['1', '2'],
-  ]);
-});
+describe(readCsv, () => {
+  it('returns rows by column name', async () => {
+    const path = await createCsvFile('repo_id,path\n1,"a,b/file"\n');
+    expect(await readCsv(path, COLUMNS)).toEqual([{ path: 'a,b/file', repo_id: '1' }]);
+  });
 
-test('rows are read by column name', async (t) => {
-  const path = await csvFile(t, 'repo_id,path\n1,"a,b/file"\n');
-  assert.deepEqual(await readCsv(path, COLUMNS), [{ path: 'a,b/file', repo_id: '1' }]);
-});
+  it('throws when the file is missing', async () => {
+    await expect(readCsv('does-not-exist.csv', COLUMNS)).rejects.toMatchObject({ code: 'ENOENT' });
+  });
 
-test('a missing file is an error', async () => {
-  await assert.rejects(readCsv('does-not-exist.csv', COLUMNS), { code: 'ENOENT' });
-});
+  it('throws when the file is empty or has only a header', async () => {
+    await expect(readCsv(await createCsvFile(''), COLUMNS)).rejects.toThrow(/is empty/);
+    await expect(readCsv(await createCsvFile('repo_id,path\n'), COLUMNS)).rejects.toThrow(
+      /is empty/,
+    );
+  });
 
-test('a file that is empty, or has only a header, is an error', async (t) => {
-  await assert.rejects(readCsv(await csvFile(t, ''), COLUMNS), /is empty/);
-  await assert.rejects(readCsv(await csvFile(t, 'repo_id,path\n'), COLUMNS), /is empty/);
-});
+  it('throws when the header is wrong', async () => {
+    const path = await createCsvFile('path,repo_id\nx,1\n');
+    await expect(readCsv(path, COLUMNS)).rejects.toThrow(/wrong columns/);
+  });
 
-test('the wrong header is an error', async (t) => {
-  await assert.rejects(readCsv(await csvFile(t, 'path,repo_id\nx,1\n'), COLUMNS), /wrong columns/);
-});
-
-test('a row with too many columns is an error that names the row', async (t) => {
-  const path = await csvFile(t, 'repo_id,path\n1,ok\n2,a,b/file\n');
-  await assert.rejects(readCsv(path, COLUMNS), /data row 2 has 3 columns, not 2/);
+  it('names the row that has too many columns', async () => {
+    const path = await createCsvFile('repo_id,path\n1,ok\n2,a,b/file\n');
+    await expect(readCsv(path, COLUMNS)).rejects.toThrow(/data row 2 has 3 columns, not 2/);
+  });
 });

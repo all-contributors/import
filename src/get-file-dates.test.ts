@@ -1,7 +1,5 @@
-import assert from 'node:assert/strict';
-import { test } from 'node:test';
-
 import type { Octokit } from 'octokit';
+import { describe, expect, it } from 'vitest';
 
 import { BATCH_SIZE, getFileDates } from './get-file-dates.ts';
 
@@ -60,50 +58,55 @@ function fakeOctokit(
   return { calls, octokit: octokit as unknown as Octokit };
 }
 
-test('gets the newest and oldest commit dates', async () => {
-  const file = { owner: 'a', repo: 'r', path: '.all-contributorsrc' };
-  const { octokit } = fakeOctokit({
-    'a/r/.all-contributorsrc': ['2024-03-01', '2023-02-01', '2022-01-01'],
+describe(getFileDates, () => {
+  it('gets the newest and oldest commit dates', async () => {
+    const file = { owner: 'a', repo: 'r', path: '.all-contributorsrc' };
+    const { octokit } = fakeOctokit({
+      'a/r/.all-contributorsrc': ['2024-03-01', '2023-02-01', '2022-01-01'],
+    });
+    const dates = await getFileDates(octokit, [file]);
+    expect(dates.get(file)).toEqual({
+      createdAt: '2022-01-01',
+      lastUpdatedAt: '2024-03-01',
+    });
   });
-  const dates = await getFileDates(octokit, [file]);
-  assert.deepEqual(dates.get(file), {
-    createdAt: '2022-01-01',
-    lastUpdatedAt: '2024-03-01',
+
+  it('needs only one call for a file with one commit', async () => {
+    const file = { owner: 'a', repo: 'r', path: 'x' };
+    const { octokit, calls } = fakeOctokit({ 'a/r/x': ['2024-01-01'] });
+    const dates = await getFileDates(octokit, [file]);
+    expect(dates.get(file)).toEqual({
+      createdAt: '2024-01-01',
+      lastUpdatedAt: '2024-01-01',
+    });
+    expect(calls).toEqual([1]);
   });
-});
 
-test('a file with one commit needs only one call', async () => {
-  const file = { owner: 'a', repo: 'r', path: 'x' };
-  const { octokit, calls } = fakeOctokit({ 'a/r/x': ['2024-01-01'] });
-  const dates = await getFileDates(octokit, [file]);
-  assert.deepEqual(dates.get(file), {
-    createdAt: '2024-01-01',
-    lastUpdatedAt: '2024-01-01',
+  it(`asks about ${String(BATCH_SIZE)} files per call`, async () => {
+    const files = Array.from({ length: BATCH_SIZE + 10 }, (_, i) => ({
+      owner: 'a',
+      repo: 'r',
+      path: `f${String(i)}`,
+    }));
+    const histories = Object.fromEntries(
+      files.map((f) => [`a/r/${f.path}`, ['2024-01-02', '2024-01-01']]),
+    );
+    const { octokit, calls } = fakeOctokit(histories);
+    const dates = await getFileDates(octokit, files);
+    expect(dates.size).toBe(files.length);
+    // two rounds per batch
+    expect(calls).toEqual([BATCH_SIZE, BATCH_SIZE, 10, 10]);
   });
-  assert.deepEqual(calls, [1]);
-});
 
-test(`asks about ${String(BATCH_SIZE)} files per call`, async () => {
-  const files = Array.from({ length: BATCH_SIZE + 10 }, (_, i) => ({
-    owner: 'a',
-    repo: 'r',
-    path: `f${String(i)}`,
-  }));
-  const histories = Object.fromEntries(
-    files.map((f) => [`a/r/${f.path}`, ['2024-01-02', '2024-01-01']]),
-  );
-  const { octokit, calls } = fakeOctokit(histories);
-  const dates = await getFileDates(octokit, files);
-  assert.equal(dates.size, files.length);
-  // two rounds per batch
-  assert.deepEqual(calls, [BATCH_SIZE, BATCH_SIZE, 10, 10]);
-});
-
-test('skips missing repos and keeps the others', async () => {
-  const good = { owner: 'a', repo: 'r', path: 'x' };
-  const gone = { owner: 'a', repo: 'gone', path: 'x' };
-  const { octokit } = fakeOctokit({ 'a/r/x': ['2024-02-01', '2024-01-01'] }, { failRepo: 'gone' });
-  const dates = await getFileDates(octokit, [good, gone]);
-  assert.equal(dates.has(gone), false);
-  assert.equal(dates.get(good)?.createdAt, '2024-01-01');
+  it('skips missing repos and keeps the others', async () => {
+    const good = { owner: 'a', repo: 'r', path: 'x' };
+    const gone = { owner: 'a', repo: 'gone', path: 'x' };
+    const { octokit } = fakeOctokit(
+      { 'a/r/x': ['2024-02-01', '2024-01-01'] },
+      { failRepo: 'gone' },
+    );
+    const dates = await getFileDates(octokit, [good, gone]);
+    expect(dates.has(gone)).toBe(false);
+    expect(dates.get(good)?.createdAt).toBe('2024-01-01');
+  });
 });

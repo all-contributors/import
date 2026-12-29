@@ -1,7 +1,6 @@
 // @ts-check
 
-import { test } from "node:test";
-import assert from "node:assert/strict";
+import { describe, expect, it } from "vitest";
 
 import { getRemovedReason } from "./get-removed-reason.js";
 
@@ -23,20 +22,26 @@ function fakeOctokit(status, data = {}) {
 
 const file = { owner: "jane", repo: "site" };
 
-test("a missing repo is deleted", async () => {
-  assert.equal(await getRemovedReason(fakeOctokit(404), file), "deleted");
-});
+describe(getRemovedReason, () => {
+  it("returns deleted for a missing repo", async () => {
+    expect(await getRemovedReason(fakeOctokit(404), file)).toBe("deleted");
+  });
 
-test("a repo that exists means only the file was removed", async () => {
-  assert.equal(await getRemovedReason(fakeOctokit(200), file), "file-removed");
-});
+  it("returns file-removed when the repo still exists", async () => {
+    expect(await getRemovedReason(fakeOctokit(200), file)).toBe("file-removed");
+  });
 
-test("a repo GitHub blocked is blocked", async () => {
-  const octokit = fakeOctokit(403, { block: { reason: "private_information" } });
-  assert.equal(await getRemovedReason(octokit, file), "blocked");
-});
+  it("returns blocked for a repo GitHub blocked", async () => {
+    const octokit = fakeOctokit(403, { block: { reason: "private_information" } });
+    expect(await getRemovedReason(octokit, file)).toBe("blocked");
+  });
 
-test("other errors are thrown, including a 403 that isn't a block", async () => {
-  await assert.rejects(getRemovedReason(fakeOctokit(500), file), { status: 500 });
-  await assert.rejects(getRemovedReason(fakeOctokit(403), file), { status: 403 });
+  it("throws other errors, including a 403 that isn't a block", async () => {
+    await expect(getRemovedReason(fakeOctokit(500), file)).rejects.toMatchObject({
+      status: 500,
+    });
+    await expect(getRemovedReason(fakeOctokit(403), file)).rejects.toMatchObject({
+      status: 403,
+    });
+  });
 });

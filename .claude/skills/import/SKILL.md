@@ -35,8 +35,8 @@ Read these at the repo root first:
 | `index.js` | Rechecks known files, and saves their new credits. |
 | `src/get-all-commits-for-file.js` | GraphQL history for one file. Picks the creator and follows renames. |
 | `src/find-repository-file-endorsements.js` | Compares each version to the one before and builds the rows. |
-| `src/*.test.{js,ts}` | Unit tests (`pnpm test:run`). `src/find-config-files.test.ts` tests a full run with made-up GitHub results. |
-| `test.js` | Older check of the credits (`pnpm test`): column count and no gaps in `seq` in `endorsements.csv`. |
+| `src/*.test.{js,ts}` | Unit tests, run with Vitest (`pnpm test run`). `src/find-config-files.test.ts` tests a full run with made-up GitHub results. |
+| `test.js` | Older check of the credits (`pnpm check-endorsements`): column count and no gaps in `seq` in `endorsements.csv`. |
 | `.github/workflows/find-config-files.yml` | Finds new config files. Saturdays, plus `workflow_dispatch`. |
 | `.github/workflows/update-credits.yml` | Loads new credits. Turned off in GitHub for now. |
 | `.github/workflows/actions.lock` | Pinned Action SHAs. Check with `gh actions-lock --verify`. |

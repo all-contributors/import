@@ -33,7 +33,7 @@ jobs:
       contents: read
     steps:
       - uses: $/.github/actions/setup
-      - run: pnpm test:run
+      - run: pnpm test run
 
   check_data:
     name: Check data

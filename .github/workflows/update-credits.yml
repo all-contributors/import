@@ -65,7 +65,7 @@ jobs:
           name: removed-files.csv
           path: data
       # test data integrity
-      - run: pnpm test
+      - run: pnpm check-endorsements
       # Branch protection blocks direct pushes to main. The a-c-slater app
       # is on the ruleset's bypass list, so push with its token.
       - name: Create a token for a-c-slater

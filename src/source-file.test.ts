@@ -1,5 +1,4 @@
-import assert from 'node:assert/strict';
-import { test } from 'node:test';
+import { describe, expect, it } from 'vitest';
 
 import { SOURCE_FILES_COLUMNS } from './constants.ts';
 import {
@@ -32,47 +31,58 @@ function invalidFields(changes: Record<string, unknown>): string[] {
   return result.success ? [] : result.error.issues.map((issue) => issue.path.join('.'));
 }
 
-test('a full row is valid', () => {
-  assert.deepEqual(invalidFields({}), []);
-});
+describe('sourceFileModel', () => {
+  it('accepts a full row', () => {
+    expect(invalidFields({})).toEqual([]);
+  });
 
-test('a new file is valid before its commit and dates are known', () => {
-  assert.deepEqual(
-    invalidFields({ lastCommitSha: null, lastUpdatedAt: null, createdAt: null }),
-    [],
-  );
-});
+  it('accepts a new file before its commit and dates are known', () => {
+    expect(invalidFields({ lastCommitSha: null, lastUpdatedAt: null, createdAt: null })).toEqual(
+      [],
+    );
+  });
 
-test('a 64-character Git hash is valid', () => {
-  assert.deepEqual(invalidFields({ lastFileSha: 'a'.repeat(64) }), []);
-});
+  it('accepts a 64-character Git hash', () => {
+    expect(invalidFields({ lastFileSha: 'a'.repeat(64) })).toEqual([]);
+  });
 
-test('the other fields must have a value', () => {
-  for (const field of ['owner', 'ownerId', 'repo', 'repoId', 'path', 'lastFileSha']) {
-    for (const value of ['', null, undefined]) {
-      assert.deepEqual(invalidFields({ [field]: value }), [field]);
+  it('rejects a missing value in the other fields', () => {
+    for (const field of ['owner', 'ownerId', 'repo', 'repoId', 'path', 'lastFileSha']) {
+      for (const value of ['', null, undefined]) {
+        expect(invalidFields({ [field]: value })).toEqual([field]);
+      }
     }
-  }
+  });
+
+  it('rejects a value in the wrong format', () => {
+    for (const changes of [
+      { ownerId: 'jane' },
+      { repoId: 'undefined' },
+      { lastFileSha: 'abc' },
+      { lastCommitSha: 'undefined' },
+      { lastUpdatedAt: 'yesterday' },
+      { createdAt: '2024-13-45T00:00:00Z' },
+    ]) {
+      expect(invalidFields(changes)).toEqual(Object.keys(changes));
+    }
+  });
 });
 
-test('a value in the wrong format is invalid', () => {
-  for (const changes of [
-    { ownerId: 'jane' },
-    { repoId: 'undefined' },
-    { lastFileSha: 'abc' },
-    { lastCommitSha: 'undefined' },
-    { lastUpdatedAt: 'yesterday' },
-    { createdAt: '2024-13-45T00:00:00Z' },
-  ]) {
-    assert.deepEqual(invalidFields(changes), Object.keys(changes));
-  }
+/** A CSV row for a new file, whose commit and dates are blank. */
+const NEW_ROW = ['1', 'jane', '100', 'site', '.all-contributorsrc', '', '', FILE.lastFileSha, ''];
+const NEW_FILE: SourceFile = { ...FILE, lastCommitSha: null, lastUpdatedAt: null, createdAt: null };
+
+describe(recordToSourceFile, () => {
+  it('reads blank CSV values as null', () => {
+    const record = Object.fromEntries(
+      SOURCE_FILES_COLUMNS.map((column, i) => [column, NEW_ROW[i]]),
+    );
+    expect(recordToSourceFile(record)).toEqual(NEW_FILE);
+  });
 });
 
-test('blank CSV values are read as null, and written back as blanks', () => {
-  const row = ['1', 'jane', '100', 'site', '.all-contributorsrc', '', '', FILE.lastFileSha, ''];
-  const record = Object.fromEntries(SOURCE_FILES_COLUMNS.map((column, i) => [column, row[i]]));
-  const file = recordToSourceFile(record);
-
-  assert.deepEqual(file, { ...FILE, lastCommitSha: null, lastUpdatedAt: null, createdAt: null });
-  assert.deepEqual(sourceFileToRow(file), row);
+describe(sourceFileToRow, () => {
+  it('writes null values as blanks', () => {
+    expect(sourceFileToRow(NEW_FILE)).toEqual(NEW_ROW);
+  });
 });
