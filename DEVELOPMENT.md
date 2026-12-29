@@ -1,7 +1,6 @@
 # Development
 
-How to set up the import, run it on your computer, and what each script outputs. For
-how it works and what the data means, see the [README](README.md).
+How to set up the import, run it on your computer, and what each script outputs. To better understand the data that we collect and why, check out our [README](README.md) file.
 
 ## Set up
 
@@ -72,12 +71,18 @@ git restore data/
 ### Preview one owner's new credits
 
 ```sh
-node scripts/check-new-contributions.js pyOpenSci
+pnpm preview-credits storyblok
 ```
 
 Shows the credits we'd add for one owner, without changing `data/`. Use it to test a
 change on real repos. The owner must match `owner_login` in `data/source-files.csv`,
-including capital letters.
+including capital letters. These are good ones to try:
+
+| Owner          | What it checks                                          |
+| -------------- | ------------------------------------------------------- |
+| `storyblok`    | One config file, in a subfolder                         |
+| `ourjapanlife` | A repo with two packages, each with its own config file |
+| `pyOpenSci`    | Many repos, each with its config file in the top folder |
 
 **Output:** the new credits for each repo, also saved to
 `.results/new-contributions-<owner>.csv`.

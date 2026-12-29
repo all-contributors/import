@@ -50,7 +50,7 @@ pnpm update-credits   # check every known file; takes hours
 ```
 
 - Both change `data/*.csv`, and `pnpm update-credits` also deletes and recreates `.results/`. Don't commit data from a local run. Restore it with `git checkout data/`.
-- To test a change on one owner's repos, use `scripts/check-new-contributions.js`. It signs in with your `gh` login.
+- To test a change on one owner's repos, run `pnpm preview-credits <owner>`. It signs in with your `gh` login.
 - Keep the private key outside the repo, and don't print it.
 
 ## Changing code

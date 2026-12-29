@@ -4,13 +4,13 @@
  * Manual integration test: what would the collector record for one owner's
  * `.all-contributorsrc` files today? Writes nothing to data/.
  *
- *     node scripts/check-new-contributions.js <owner> [output.csv]
+ *     pnpm preview-credits <owner> [output.csv]
  *
  * Signs in with your `gh` login. For other ways, see lib/sign-in.ts.
  *
  * Example:
  *
- *     node scripts/check-new-contributions.js pyOpenSci
+ *     pnpm preview-credits pyOpenSci
  *
  * For each of the owner's files in data/source-files.csv, it reads the
  * commits since the date our data ends and prints two numbers:
@@ -52,7 +52,7 @@ const [owner, outputPath = `.results/new-contributions-${owner}.csv`] =
   process.argv.slice(2);
 
 if (!owner) {
-  console.error("Usage: node scripts/check-new-contributions.js <owner> [output.csv]");
+  console.error("Usage: pnpm preview-credits <owner> [output.csv]");
   process.exit(1);
 }
 
