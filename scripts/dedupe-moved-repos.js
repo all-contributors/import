@@ -6,7 +6,7 @@
  *
  *     GITHUB_TOKEN=$(gh auth token) node scripts/dedupe-moved-repos.js
  *
- * Why: until the keys in lib/ were fixed, the collector identified a repo
+ * Why: until the keys in src/ were fixed, the collector identified a repo
  * by its owner and name. When a repo moved (for example
  * alan-turing-institute/the-turing-way to the-turing-way/the-turing-way),
  * search found it under the new name, treated it as a new file, and read its
@@ -41,7 +41,7 @@ import {
   ENDORSEMENTS_COLUMNS,
   SOURCE_FILES_COLUMNS,
   SOURCE_FILES_PATH,
-} from "../lib/constants.ts";
+} from "../src/constants.ts";
 
 const CONTRIBUTIONS_DIR = "data/contributions";
 

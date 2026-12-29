@@ -5,7 +5,7 @@ import { appendFile, writeFile, mkdir, rm, readFile } from "node:fs/promises";
 
 import pino from "pino";
 
-import { findRepositoryFileEndorsements } from "./lib/find-repository-file-endorsements.js";
+import { findRepositoryFileEndorsements } from "./src/find-repository-file-endorsements.js";
 import {
   SOURCE_FILES_COLUMNS,
   SOURCE_FILES_PATH,
@@ -13,12 +13,12 @@ import {
   REMOVED_FILES_PATH,
   ENDORSEMENTS_COLUMNS,
   ENDORSEMENTS_PATH,
-} from "./lib/constants.ts";
-import { endorsementToUniqueKey } from "./lib/endorsement-to-unique-key.js";
-import { keepNewEndorsements } from "./lib/keep-new-endorsements.js";
-import { sourceFilesToUniqueKey } from "./lib/source-file-to-unique-key.ts";
-import { MAX_RETRY_COUNT } from "./lib/octokit.ts";
-import { getRemovedReason } from "./lib/get-removed-reason.js";
+} from "./src/constants.ts";
+import { endorsementToUniqueKey } from "./src/endorsement-to-unique-key.js";
+import { keepNewEndorsements } from "./src/keep-new-endorsements.js";
+import { sourceFilesToUniqueKey } from "./src/source-file-to-unique-key.ts";
+import { MAX_RETRY_COUNT } from "./src/octokit.ts";
+import { getRemovedReason } from "./src/get-removed-reason.js";
 
 /**
  * Recheck known .all-contributorsrc files and save their new credits.

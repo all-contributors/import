@@ -19,8 +19,8 @@
 
 import { readFile, readdir, writeFile } from "node:fs/promises";
 
-import { ENDORSEMENTS_COLUMNS } from "../lib/constants.ts";
-import { endorsementToUniqueKey } from "../lib/endorsement-to-unique-key.js";
+import { ENDORSEMENTS_COLUMNS } from "../src/constants.ts";
+import { endorsementToUniqueKey } from "../src/endorsement-to-unique-key.js";
 
 const CONTRIBUTIONS_DIR = "data/contributions";
 

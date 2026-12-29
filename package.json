@@ -28,7 +28,7 @@
     "preview-credits": "node scripts/check-new-contributions.js",
     "check-data": "node scripts/check-data.ts",
     "test": "node test.js",
-    "test:run": "node --test 'lib/**/*.test.{js,ts}'"
+    "test:run": "node --test 'src/**/*.test.{js,ts}'"
   },
   "release": {
     "branches": [

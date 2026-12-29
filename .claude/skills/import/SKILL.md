@@ -16,26 +16,26 @@ Read these at the repo root first:
 - The repo collects credits by reading the history of `.all-contributorsrc` files in public repos. It is not connected to the bot and cannot tell bot, CLI, and hand edits apart.
 - "Endorsement" in the code means a credit: one row per person + contribution type + repo.
 - `creator_user_login` is whoever merged the PR, or the committer if there was no PR. It is not necessarily the person who asked for the credit.
-- Locally, the collector signs in with your `gh` login, or `GITHUB_TOKEN` if set. The workflows sign in as the all-contributors-import GitHub App with `GITHUB_APP_ID` and `GITHUB_PRIVATE_KEY`. Installation `39496318` is hard-coded in `lib/sign-in.ts`.
+- Locally, the collector signs in with your `gh` login, or `GITHUB_TOKEN` if set. The workflows sign in as the all-contributors-import GitHub App with `GITHUB_APP_ID` and `GITHUB_PRIVATE_KEY`. Installation `39496318` is hard-coded in `src/sign-in.ts`.
 - The Update credits workflow is turned off in GitHub for now. See `DEV-PLAN.md`.
 
 ## Layout
 
 | Path | What it is |
 | ---- | ---------- |
-| `scripts/find-config-files.ts` | Entry point for the Find config files workflow. Signs in and calls `lib/find-config-files.ts`. |
-| `lib/find-config-files.ts` | Searches for new config files and adds them, and copies of known files, to the end of the CSVs. |
-| `lib/search-source-files.ts` | Code search, split by file size to get past the 1,000-result limit. |
-| `lib/find-duplicate-of.ts` | Spots new files that are copies of a known file. |
-| `lib/source-file.ts` | The `SourceFile` type and its Zod model, `sourceFileModel`: what a valid row of `source-files.csv` looks like. Find config files skips search results that don't fit it, then the workflow fails after it pushes the good ones. In this code, blank values are `null` and IDs are strings. Update credits doesn't use it. |
-| `lib/csv.ts` | Reads and writes CSV rows, for Find config files. Stops if a CSV is missing or empty. |
-| `lib/check-data.ts` | Checks `source-files.csv` and `removed-files.csv` for wrong columns and repeats, and each `source-files.csv` row against `sourceFileModel` (`pnpm check-data`). Runs in CI and before Find config files pushes. |
-| `lib/sign-in.ts` | Signs in to GitHub, for both workflows. |
+| `scripts/find-config-files.ts` | Entry point for the Find config files workflow. Signs in and calls `src/find-config-files.ts`. |
+| `src/find-config-files.ts` | Searches for new config files and adds them, and copies of known files, to the end of the CSVs. |
+| `src/search-source-files.ts` | Code search, split by file size to get past the 1,000-result limit. |
+| `src/find-duplicate-of.ts` | Spots new files that are copies of a known file. |
+| `src/source-file.ts` | The `SourceFile` type and its Zod model, `sourceFileModel`: what a valid row of `source-files.csv` looks like. Find config files skips search results that don't fit it, then the workflow fails after it pushes the good ones. In this code, blank values are `null` and IDs are strings. Update credits doesn't use it. |
+| `src/csv.ts` | Reads and writes CSV rows, for Find config files. Stops if a CSV is missing or empty. |
+| `src/check-data.ts` | Checks `source-files.csv` and `removed-files.csv` for wrong columns and repeats, and each `source-files.csv` row against `sourceFileModel` (`pnpm check-data`). Runs in CI and before Find config files pushes. |
+| `src/sign-in.ts` | Signs in to GitHub, for both workflows. |
 | `bin/cli.js` | Entry point for the Update credits workflow. Signs in and calls `index.js`. |
 | `index.js` | Rechecks known files, and saves their new credits. |
-| `lib/get-all-commits-for-file.js` | GraphQL history for one file. Picks the creator and follows renames. |
-| `lib/find-repository-file-endorsements.js` | Compares each version to the one before and builds the rows. |
-| `lib/*.test.{js,ts}` | Unit tests (`pnpm test:run`). `lib/find-config-files.test.ts` tests a full run with made-up GitHub results. |
+| `src/get-all-commits-for-file.js` | GraphQL history for one file. Picks the creator and follows renames. |
+| `src/find-repository-file-endorsements.js` | Compares each version to the one before and builds the rows. |
+| `src/*.test.{js,ts}` | Unit tests (`pnpm test:run`). `src/find-config-files.test.ts` tests a full run with made-up GitHub results. |
 | `test.js` | Older check of the credits (`pnpm test`): column count and no gaps in `seq` in `endorsements.csv`. |
 | `.github/workflows/find-config-files.yml` | Finds new config files. Saturdays, plus `workflow_dispatch`. |
 | `.github/workflows/update-credits.yml` | Loads new credits. Turned off in GitHub for now. |
