@@ -51,6 +51,7 @@ jobs:
       - run: pnpm check-data
       # test data integrity
       - run: pnpm check-contributions
+      - name: Create token
         id: slater-token
         uses: actions/create-github-app-token@v3.4.0
         with:
