@@ -1,8 +1,6 @@
-import assert from 'node:assert/strict';
-import { describe, it } from 'node:test';
-
 import type { Octokit } from 'octokit';
 import pino from 'pino';
+import { describe, expect, it } from 'vitest';
 
 import { findRepositoryFileEndorsements } from './find-repository-file-endorsements.js';
 import type { SourceFile } from './source-file.ts';
@@ -74,14 +72,14 @@ async function findLogins(octokit: Octokit, path: string): Promise<string[]> {
   return result?.endorsements.map((credit) => credit.recipient_user_login) ?? [];
 }
 
-describe('findRepositoryFileEndorsements', () => {
+describe(findRepositoryFileEndorsements, () => {
   it('reads a config file in a subfolder, not the one in the top folder', async () => {
     const octokit = fakeOctokit({
       '.all-contributorsrc': 'top-folder-person',
       'docs/.all-contributorsrc': 'docs-person',
     });
 
-    assert.deepEqual(await findLogins(octokit, 'docs/.all-contributorsrc'), ['docs-person']);
+    expect(await findLogins(octokit, 'docs/.all-contributorsrc')).toEqual(['docs-person']);
   });
 
   it('reads a config file in a folder with special characters in its name', async () => {
@@ -89,7 +87,7 @@ describe('findRepositoryFileEndorsements', () => {
       '%7B%7Bproject%7D%7D/.all-contributorsrc': 'template-person',
     });
 
-    assert.deepEqual(await findLogins(octokit, '{{project}}/.all-contributorsrc'), [
+    expect(await findLogins(octokit, '{{project}}/.all-contributorsrc')).toEqual([
       'template-person',
     ]);
   });

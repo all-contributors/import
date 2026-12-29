@@ -1,43 +1,41 @@
-import assert from 'node:assert/strict';
-import { test } from 'node:test';
+import { describe, expect, it } from 'vitest';
 
 import { checkConfigContent } from './check-config-content.ts';
 
-test('a config with a projectName and contributors is a real config', () => {
-  const text = JSON.stringify({ projectName: 'site', contributors: [{ login: 'jane' }] });
-  assert.equal(checkConfigContent(text), null);
-});
+describe(checkConfigContent, () => {
+  it('returns null for a config with a projectName and contributors', () => {
+    const text = JSON.stringify({ projectName: 'site', contributors: [{ login: 'jane' }] });
+    expect(checkConfigContent(text)).toBeNull();
+  });
 
-test("a file that couldn't be read is unreadable", () => {
-  assert.equal(checkConfigContent(null), 'unreadable');
-  assert.equal(checkConfigContent(undefined), 'unreadable');
-});
+  it("returns unreadable when the file couldn't be read", () => {
+    expect(checkConfigContent(null)).toBe('unreadable');
+    expect(checkConfigContent(undefined)).toBe('unreadable');
+  });
 
-test('broken JSON, such as a trailing comma, is invalid-json', () => {
-  assert.equal(checkConfigContent('{"projectName": "site", "contributors": [],}'), 'invalid-json');
-  assert.equal(checkConfigContent('undefined'), 'invalid-json');
-});
+  it('returns invalid-json for broken JSON, such as a trailing comma', () => {
+    expect(checkConfigContent('{"projectName": "site", "contributors": [],}')).toBe('invalid-json');
+    expect(checkConfigContent('undefined')).toBe('invalid-json');
+  });
 
-test("JSON that isn't an object is invalid-json", () => {
-  assert.equal(checkConfigContent('[]'), 'invalid-json');
-  assert.equal(checkConfigContent('null'), 'invalid-json');
-});
+  it("returns invalid-json for JSON that isn't an object", () => {
+    expect(checkConfigContent('[]')).toBe('invalid-json');
+    expect(checkConfigContent('null')).toBe('invalid-json');
+  });
 
-test('a blank template with no projectName is no-project-name', () => {
-  assert.equal(
-    checkConfigContent(JSON.stringify({ contributors: [{ login: 'jane' }] })),
-    'no-project-name',
-  );
-  assert.equal(
-    checkConfigContent(JSON.stringify({ projectName: ' ', contributors: [{ login: 'jane' }] })),
-    'no-project-name',
-  );
-});
+  it('returns no-project-name for a blank template', () => {
+    expect(checkConfigContent(JSON.stringify({ contributors: [{ login: 'jane' }] }))).toBe(
+      'no-project-name',
+    );
+    expect(
+      checkConfigContent(JSON.stringify({ projectName: ' ', contributors: [{ login: 'jane' }] })),
+    ).toBe('no-project-name');
+  });
 
-test('a config with no contributors is empty-contributors', () => {
-  assert.equal(
-    checkConfigContent(JSON.stringify({ projectName: 'site', contributors: [] })),
-    'empty-contributors',
-  );
-  assert.equal(checkConfigContent(JSON.stringify({ projectName: 'site' })), 'empty-contributors');
+  it('returns empty-contributors for a config with no contributors', () => {
+    expect(checkConfigContent(JSON.stringify({ projectName: 'site', contributors: [] }))).toBe(
+      'empty-contributors',
+    );
+    expect(checkConfigContent(JSON.stringify({ projectName: 'site' }))).toBe('empty-contributors');
+  });
 });

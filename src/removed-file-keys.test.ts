@@ -1,5 +1,4 @@
-import assert from 'node:assert/strict';
-import { test } from 'node:test';
+import { describe, expect, it } from 'vitest';
 
 import type { CsvRecord } from './csv.ts';
 import { removedFileKeys } from './removed-file-keys.ts';
@@ -16,22 +15,21 @@ function removedRow(repoId: string, path: string): CsvRecord {
   return { path, repo_id: repoId };
 }
 
-test('a search result listed in removed-files.csv is skipped', () => {
-  const keys = removedFileKeys([removedRow('42', '.all-contributorsrc')]);
-  assert.equal(
-    keys.has(sourceFilesToUniqueKey({ repoId: '42', path: '.all-contributorsrc' })),
-    true,
-  );
-});
+describe(removedFileKeys, () => {
+  it('includes a search result listed in removed-files.csv', () => {
+    const keys = removedFileKeys([removedRow('42', '.all-contributorsrc')]);
+    expect(keys.has(sourceFilesToUniqueKey({ repoId: '42', path: '.all-contributorsrc' }))).toBe(
+      true,
+    );
+  });
 
-test('a new file is still added', () => {
-  const keys = removedFileKeys([removedRow('42', '.all-contributorsrc')]);
-  assert.equal(
-    keys.has(sourceFilesToUniqueKey({ repoId: '43', path: '.all-contributorsrc' })),
-    false,
-  );
-  assert.equal(
-    keys.has(sourceFilesToUniqueKey({ repoId: '42', path: 'docs/.all-contributorsrc' })),
-    false,
-  );
+  it("doesn't include a new file", () => {
+    const keys = removedFileKeys([removedRow('42', '.all-contributorsrc')]);
+    expect(keys.has(sourceFilesToUniqueKey({ repoId: '43', path: '.all-contributorsrc' }))).toBe(
+      false,
+    );
+    expect(
+      keys.has(sourceFilesToUniqueKey({ repoId: '42', path: 'docs/.all-contributorsrc' })),
+    ).toBe(false);
+  });
 });

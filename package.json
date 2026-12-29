@@ -18,7 +18,8 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "pino-pretty": "^10.0.0"
+    "pino-pretty": "^10.0.0",
+    "vitest": "^5.1.2"
   },
   "repository": "github:all-contributors/import",
   "scripts": {
@@ -27,8 +28,8 @@
     "update-credits": "node bin/cli.js | pino-pretty",
     "preview-credits": "node scripts/check-new-contributions.js",
     "check-data": "node scripts/check-data.ts",
-    "test": "node test.js",
-    "test:run": "node --test 'src/**/*.test.{js,ts}'"
+    "check-endorsements": "node test.js",
+    "test": "vitest"
   },
   "release": {
     "branches": [

@@ -1,7 +1,5 @@
-import assert from 'node:assert/strict';
-import { test } from 'node:test';
-
 import type { Octokit } from 'octokit';
+import { describe, expect, it } from 'vitest';
 
 import { createDuplicateFinder, duplicateOfValue } from './find-duplicate-of.ts';
 
@@ -59,86 +57,93 @@ const known = [
 ];
 const newFile = { repoId: '9', owner: 'copier', repo: 'clone', path: '.all-contributorsrc' };
 
-test('duplicate_of is repo_id/path', () => {
-  assert.equal(
-    duplicateOfValue({ repoId: '123', path: 'a/.all-contributorsrc' }),
-    '123/a/.all-contributorsrc',
-  );
+describe(duplicateOfValue, () => {
+  it('returns repo_id/path', () => {
+    expect(duplicateOfValue({ repoId: '123', path: 'a/.all-contributorsrc' })).toBe(
+      '123/a/.all-contributorsrc',
+    );
+  });
 });
 
-test('a new file in another repo with a known SHA and a real config is a copy of the first known file', async () => {
-  const { calls, octokit } = fakeOctokit(realConfig);
-  const finder = createDuplicateFinder(octokit, fakeLogger(), known);
-  assert.equal(await finder.findDuplicateOf(newFile, 'aaa'), '1/.all-contributorsrc');
-  assert.deepEqual(calls, [
-    {
-      route: 'GET /repos/{owner}/{repo}/git/blobs/{file_sha}',
-      params: { owner: 'copier', repo: 'clone', file_sha: 'aaa' },
-    },
-  ]);
-});
+describe(createDuplicateFinder, () => {
+  it('finds that a new file in another repo with a known SHA and a real config is a copy of the first known file', async () => {
+    const { calls, octokit } = fakeOctokit(realConfig);
+    const finder = createDuplicateFinder(octokit, fakeLogger(), known);
+    expect(await finder.findDuplicateOf(newFile, 'aaa')).toBe('1/.all-contributorsrc');
+    expect(calls).toEqual([
+      {
+        route: 'GET /repos/{owner}/{repo}/git/blobs/{file_sha}',
+        params: { owner: 'copier', repo: 'clone', file_sha: 'aaa' },
+      },
+    ]);
+  });
 
-test("a new file with a new SHA, or no SHA, isn't a copy, and nothing is fetched", async () => {
-  const { calls, octokit } = fakeOctokit(realConfig);
-  const finder = createDuplicateFinder(octokit, fakeLogger(), known);
-  assert.equal(await finder.findDuplicateOf(newFile, 'bbb'), null);
-  assert.equal(await finder.findDuplicateOf(newFile, undefined), null);
-  assert.equal(calls.length, 0);
-});
+  it("doesn't count a new file with a new SHA, or no SHA, as a copy, and fetches nothing", async () => {
+    const { calls, octokit } = fakeOctokit(realConfig);
+    const finder = createDuplicateFinder(octokit, fakeLogger(), known);
+    expect(await finder.findDuplicateOf(newFile, 'bbb')).toBeNull();
+    expect(await finder.findDuplicateOf(newFile, undefined)).toBeNull();
+    expect(calls).toHaveLength(0);
+  });
 
-test("a file moved within the same repo isn't a copy", async () => {
-  const { calls, octokit } = fakeOctokit(realConfig);
-  const finder = createDuplicateFinder(octokit, fakeLogger(), known);
-  const moved = { repoId: '2', owner: 'joe', repo: 'docs', path: '.all-contributorsrc' };
-  assert.equal(await finder.findDuplicateOf(moved, 'aaa'), null);
-  assert.equal(calls.length, 0);
-});
+  it("doesn't count a file moved within the same repo as a copy", async () => {
+    const { calls, octokit } = fakeOctokit(realConfig);
+    const finder = createDuplicateFinder(octokit, fakeLogger(), known);
+    const moved = { repoId: '2', owner: 'joe', repo: 'docs', path: '.all-contributorsrc' };
+    expect(await finder.findDuplicateOf(moved, 'aaa')).toBeNull();
+    expect(calls).toHaveLength(0);
+  });
 
-test("a repo deleted and recreated under the same name isn't a copy of its old self", async () => {
-  const finder = createDuplicateFinder(fakeOctokit(realConfig).octokit, fakeLogger(), known);
-  const recreated = { repoId: '42', owner: 'Jane', repo: 'Site', path: '.all-contributorsrc' };
-  assert.equal(await finder.findDuplicateOf(recreated, 'aaa'), null);
-});
+  it("doesn't count a repo deleted and recreated under the same name as a copy of its old self", async () => {
+    const finder = createDuplicateFinder(fakeOctokit(realConfig).octokit, fakeLogger(), known);
+    const recreated = { repoId: '42', owner: 'Jane', repo: 'Site', path: '.all-contributorsrc' };
+    expect(await finder.findDuplicateOf(recreated, 'aaa')).toBeNull();
+  });
 
-test("a blank template or invalid JSON with a known SHA isn't a copy", async () => {
-  const blank = createDuplicateFinder(fakeOctokit(blankTemplate).octokit, fakeLogger(), known);
-  assert.equal(await blank.findDuplicateOf(newFile, 'aaa'), null);
-  const broken = createDuplicateFinder(
-    fakeOctokit('{"projectName": "site",}').octokit,
-    fakeLogger(),
-    known,
-  );
-  assert.equal(await broken.findDuplicateOf(newFile, 'aaa'), null);
-});
+  it("doesn't count a blank template or invalid JSON with a known SHA as a copy", async () => {
+    const blank = createDuplicateFinder(fakeOctokit(blankTemplate).octokit, fakeLogger(), known);
+    expect(await blank.findDuplicateOf(newFile, 'aaa')).toBeNull();
+    const broken = createDuplicateFinder(
+      fakeOctokit('{"projectName": "site",}').octokit,
+      fakeLogger(),
+      known,
+    );
+    expect(await broken.findDuplicateOf(newFile, 'aaa')).toBeNull();
+  });
 
-test("content that isn't base64-encoded is read as text", async () => {
-  const finder = createDuplicateFinder(
-    fakeOctokit(realConfig, 'utf-8').octokit,
-    fakeLogger(),
-    known,
-  );
-  assert.equal(await finder.findDuplicateOf(newFile, 'aaa'), '1/.all-contributorsrc');
-});
+  it("reads content that isn't base64-encoded as text", async () => {
+    const finder = createDuplicateFinder(
+      fakeOctokit(realConfig, 'utf-8').octokit,
+      fakeLogger(),
+      known,
+    );
+    expect(await finder.findDuplicateOf(newFile, 'aaa')).toBe('1/.all-contributorsrc');
+  });
 
-test("each SHA's content is fetched once per run", async () => {
-  const { calls, octokit } = fakeOctokit(realConfig);
-  const finder = createDuplicateFinder(octokit, fakeLogger(), known);
-  await finder.findDuplicateOf(newFile, 'aaa');
-  await finder.findDuplicateOf({ ...newFile, repoId: '10', repo: 'clone2' }, 'aaa');
-  assert.equal(calls.length, 1);
-});
+  it("fetches each SHA's content once per run", async () => {
+    const { calls, octokit } = fakeOctokit(realConfig);
+    const finder = createDuplicateFinder(octokit, fakeLogger(), known);
+    await finder.findDuplicateOf(newFile, 'aaa');
+    await finder.findDuplicateOf({ ...newFile, repoId: '10', repo: 'clone2' }, 'aaa');
+    expect(calls).toHaveLength(1);
+  });
 
-test("a file whose content can't be fetched isn't a copy, and a warning is logged", async () => {
-  const logger = fakeLogger();
-  const finder = createDuplicateFinder(fakeOctokit(new Error('Not Found')).octokit, logger, known);
-  assert.equal(await finder.findDuplicateOf(newFile, 'aaa'), null);
-  assert.equal(logger.warnings.length, 1);
-});
+  it("doesn't count a file whose content can't be fetched as a copy, and logs a warning", async () => {
+    const logger = fakeLogger();
+    const finder = createDuplicateFinder(
+      fakeOctokit(new Error('Not Found')).octokit,
+      logger,
+      known,
+    );
+    expect(await finder.findDuplicateOf(newFile, 'aaa')).toBeNull();
+    expect(logger.warnings).toHaveLength(1);
+  });
 
-test('a file added during the run is the original for later copies', async () => {
-  const finder = createDuplicateFinder(fakeOctokit(realConfig).octokit, fakeLogger(), known);
-  const first = { repoId: '20', owner: 'amy', repo: 'new', path: '.all-contributorsrc' };
-  assert.equal(await finder.findDuplicateOf(first, 'ccc'), null);
-  finder.add(first, 'ccc');
-  assert.equal(await finder.findDuplicateOf(newFile, 'ccc'), '20/.all-contributorsrc');
+  it('uses a file added during the run as the original for later copies', async () => {
+    const finder = createDuplicateFinder(fakeOctokit(realConfig).octokit, fakeLogger(), known);
+    const first = { repoId: '20', owner: 'amy', repo: 'new', path: '.all-contributorsrc' };
+    expect(await finder.findDuplicateOf(first, 'ccc')).toBeNull();
+    finder.add(first, 'ccc');
+    expect(await finder.findDuplicateOf(newFile, 'ccc')).toBe('20/.all-contributorsrc');
+  });
 });

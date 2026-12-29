@@ -1,8 +1,6 @@
-import assert from 'node:assert/strict';
-import { test } from 'node:test';
-
 import type { Octokit } from 'octokit';
 import pino from 'pino';
+import { describe, expect, it } from 'vitest';
 
 import { type CodeSearchResult, searchSourceFiles } from './search-source-files.ts';
 
@@ -52,22 +50,24 @@ async function collect(octokit: Octokit): Promise<CodeSearchResult[]> {
   return results;
 }
 
-test('returns every file once when there are more than 1,000', async () => {
-  const sizes = Array.from({ length: 2500 }, (_, i) => 200 + (i % 3000));
-  const { octokit, queries } = fakeOctokit(sizes);
+describe(searchSourceFiles, () => {
+  it('returns every file once when there are more than 1,000', async () => {
+    const sizes = Array.from({ length: 2500 }, (_, i) => 200 + (i % 3000));
+    const { octokit, queries } = fakeOctokit(sizes);
 
-  const results = await collect(octokit);
+    const results = await collect(octokit);
 
-  assert.equal(results.length, 2500);
-  assert.equal(new Set(results.map((r) => r.path)).size, 2500);
-  assert.ok(queries.length > 1, 'the range was split');
-});
+    expect(results).toHaveLength(2500);
+    expect(new Set(results.map((r) => r.path)).size).toBe(2500);
+    expect(queries.length, 'the range was split').toBeGreaterThan(1);
+  });
 
-test('makes a single query when everything fits', async () => {
-  const { octokit, queries } = fakeOctokit([100, 200, 300]);
+  it('makes a single query when everything fits', async () => {
+    const { octokit, queries } = fakeOctokit([100, 200, 300]);
 
-  const results = await collect(octokit);
+    const results = await collect(octokit);
 
-  assert.equal(results.length, 3);
-  assert.equal(queries.length, 1);
+    expect(results).toHaveLength(3);
+    expect(queries).toHaveLength(1);
+  });
 });

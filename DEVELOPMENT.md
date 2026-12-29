@@ -90,9 +90,12 @@ including capital letters. These are good ones to try:
 ## Run the tests
 
 ```sh
-pnpm test:run   # unit tests, also run in CI
-pnpm test       # checks the rows in data/endorsements.csv
+pnpm test       # runs the unit tests again each time you save; press q to stop
+pnpm test run   # runs them once, like CI
 ```
+
+The tests use [Vitest](https://vitest.dev) and sit next to the code they test:
+`src/csv.test.ts` tests `src/csv.ts`.
 
 ## Check the data
 
@@ -110,6 +113,13 @@ files workflow before it pushes new data.
 **Output:** a list of problems, or a message that there are none. It doesn't change any
 files. A row with the wrong number of columns hides other problems in the same file, so
 run it again after you fix one.
+
+```sh
+pnpm check-endorsements
+```
+
+Checks the rows in `data/endorsements.csv`. The Update credits workflow runs it before it
+commits.
 
 ## For maintainers
 
