@@ -12,10 +12,10 @@ to add contributors and contribution types.
 - Config files we've set aside (copies, deleted repos): [data/removed-files.csv](data/removed-files.csv)
 
 > [!IMPORTANT]
-> **Work in progress:** the Update credits workflow is turned off while we fix
-> the import script, so the credits data stops at 2024-02-05. The script still
-> reads and writes the older `data/endorsements.csv`, which is being replaced by
-> the yearly files. See [DEV-PLAN.md](DEV-PLAN.md) for the plan and history.
+> **Work in progress:** the Update credits CI workflow is paused while we fix
+> the import script. Currently the credit data stops at 2024-02-05 when the last successful workflow ran. The script still
+> reads and writes the older `data/endorsements.csv`, which will be replaced by
+> the yearly files.
 
 ## Get started
 
@@ -152,15 +152,13 @@ This file has the same columns as `source-files.csv`, plus:
 
 - [DEVELOPMENT.md](DEVELOPMENT.md): how to set up, run and test the import on your
   computer
-- [DEV-PLAN.md](DEV-PLAN.md): what we're working on next, the decisions we've
-  made, and the history of the project
 
 ## Related repositories
 
 The [`dashboard`](https://github.com/all-contributors/dashboard) repo collects
 usage of the All Contributors app (installations, stars, and the pull requests
 the bot opens). We plan to move this repo's workflows into it, one
-at a time; see [DEV-PLAN.md](DEV-PLAN.md).
+at a time.
 
 ## License
 
