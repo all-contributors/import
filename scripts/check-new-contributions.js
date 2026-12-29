@@ -1,15 +1,16 @@
 // @ts-check
 
 /**
- * Read-only check: what would the collector record for one owner's
+ * Manual integration test: what would the collector record for one owner's
  * `.all-contributorsrc` files today? Writes nothing to data/.
  *
- *     GITHUB_APP_ID=355864 GITHUB_PRIVATE_KEY="$(cat ~/.keys/import.pem)" \
- *       node scripts/check-new-contributions.js <owner> [output.csv]
+ *     node scripts/check-new-contributions.js <owner> [output.csv]
+ *
+ * Signs in with your `gh` login. For other ways, see lib/sign-in.ts.
  *
  * Example:
  *
- *     ... node scripts/check-new-contributions.js pyOpenSci
+ *     node scripts/check-new-contributions.js pyOpenSci
  *
  * For each of the owner's files in data/source-files.csv, it reads the
  * commits since the date our data ends and prints two numbers:
