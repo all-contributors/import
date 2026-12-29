@@ -5,14 +5,14 @@ import { appendFile, writeFile, mkdir, rm, readFile } from "node:fs/promises";
 
 import pino from "pino";
 
+import { appendContributions, readContributions } from "./src/contributions.ts";
 import { checkFile } from "./src/check-file.ts";
 import {
   SOURCE_FILES_COLUMNS,
   SOURCE_FILES_PATH,
   REMOVED_FILES_COLUMNS,
   REMOVED_FILES_PATH,
-  ENDORSEMENTS_COLUMNS,
-  ENDORSEMENTS_PATH,
+  CONTRIBUTIONS_DIR,
 } from "./src/constants.ts";
 import { endorsementToUniqueKey } from "./src/endorsement-to-unique-key.js";
 import { keepNewEndorsements } from "./src/keep-new-endorsements.js";
@@ -47,10 +47,6 @@ export default async function run(octokit, logger = pino()) {
   let knownSourceFilesData = await readFile(SOURCE_FILES_PATH, "utf8").catch(
     () => ""
   );
-  const currentEndorsementsData = await readFile(
-    ENDORSEMENTS_PATH,
-    "utf8"
-  ).catch(() => "");
 
   if (!knownSourceFilesData) {
     await writeFile(SOURCE_FILES_PATH, SOURCE_FILES_COLUMNS.join(",") + "\n");
@@ -63,9 +59,6 @@ export default async function run(octokit, logger = pino()) {
   }
   const initialSourceFilesData = await readFile(SOURCE_FILES_PATH, "utf8");
   const initialRemovedFilesData = await readFile(REMOVED_FILES_PATH, "utf8");
-  if (!currentEndorsementsData) {
-    await writeFile(ENDORSEMENTS_PATH, ENDORSEMENTS_COLUMNS.join(",") + "\n");
-  }
 
   /**
    * @type {Record<string, Required<import(".").SourceFile>>}
@@ -101,31 +94,23 @@ export default async function run(octokit, logger = pino()) {
     }, {});
 
   const knownEndorsements = new Set();
-  const userIdByLogin = {};
+  let seq = 0;
 
-  const endorsementLines = currentEndorsementsData.trim().split("\n").slice(1);
-
-  for (const line of endorsementLines) {
-    const lineObject = ENDORSEMENTS_COLUMNS.reduce((result, column, i) => {
-      result[column] = line.split(",")[i];
-      return result;
-    }, {});
-
-    userIdByLogin[lineObject["login"]] = lineObject["user_id"];
-
+  const contributions = await readContributions(CONTRIBUTIONS_DIR);
+  for (const contribution of contributions) {
     // @ts-expect-error
-    knownEndorsements.add(endorsementToUniqueKey(lineObject));
+    knownEndorsements.add(endorsementToUniqueKey(contribution));
+    seq = Math.max(seq, Number(contribution.seq));
   }
 
   /** @type {import("./index.js").State} */
   const state = {
     userIdByLogin: {},
-    numEndorsements: endorsementLines.length,
+    numEndorsements: contributions.length,
     knownSourceFiles,
     knownEndorsements,
   };
 
-  let seq = endorsementLines.length;
   const startSeq = seq + 1;
 
   const numKnownSourceFiles = Object.keys(knownSourceFiles).length;
@@ -137,7 +122,7 @@ export default async function run(octokit, logger = pino()) {
     mainLogger.info(`No known source files found in ${SOURCE_FILES_PATH}`);
   }
 
-  // iterate through all known source files and load only new changes
+  // Iterate through all known source files and load only new changes
   for (const sourceFile of Object.values(knownSourceFiles)) {
     const sourceFileLogger = mainLogger.child({
       owner: sourceFile.owner,
@@ -215,20 +200,8 @@ export default async function run(octokit, logger = pino()) {
       continue;
     }
 
-    // add endorsement
-    await appendFile(
-      ENDORSEMENTS_PATH,
-      newEndorsements
-        .map((endorsement) =>
-          [
-            ++seq,
-            ...ENDORSEMENTS_COLUMNS.slice(1).map(
-              (column) => endorsement[column]
-            ),
-          ].join(",")
-        )
-        .join("\n") + "\n"
-    );
+    // save each credit to the file for its year
+    seq = await appendContributions(CONTRIBUTIONS_DIR, newEndorsements, seq);
 
     sourceFileLogger.info(
       `${endorsements.length} endorsements (${newEndorsements.length} new) found`

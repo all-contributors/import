@@ -13,9 +13,8 @@ to add contributors and contribution types.
 
 > [!IMPORTANT]
 > **Work in progress:** the Update credits CI workflow is paused while we fix
-> the import script. Currently the credit data stops at 2024-02-05 when the last successful workflow ran. The script still
-> reads and writes the older `data/endorsements.csv`, which will be replaced by
-> the yearly files.
+> the import script. The credit data stops at 2024-02-05, when the workflow last
+> ran successfully.
 
 ## Get started
 
@@ -81,7 +80,7 @@ flowchart TD
         F --> I["Compare each version with the one before<br/>and record each added contribution"]
         H --> I
         I --> J["Drop credits already in the data"]
-        J --> K[("data/endorsements.csv")]
+        J --> K[("data/contributions/YYYY.csv")]
     end
 ```
 
@@ -121,8 +120,8 @@ two rows. The code calls a credit an "endorsement".
 | `created_at` | When the pull request was merged, or the commit date if there was no pull request |
 | `source_context_url` | The pull request's URL, or the commit's URL if there was no pull request |
 
-The older `data/endorsements.csv` has the same columns, but it also includes
-repeat credits that inflate the counts. Use the yearly files instead.
+The older `data/endorsements.csv` isn't updated anymore, and includes repeat
+credits that inflate the counts. Use the yearly files instead.
 
 ### Config files: `data/source-files.csv`
 

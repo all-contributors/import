@@ -46,3 +46,5 @@ export const ENDORSEMENTS_COLUMNS: readonly string[] = [
 ];
 
 export const ENDORSEMENTS_PATH = 'data/endorsements.csv';
+/** Folder with the credits, one file per year. */
+export const CONTRIBUTIONS_DIR = 'data/contributions';
