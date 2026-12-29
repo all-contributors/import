@@ -6,7 +6,7 @@
  *
  *     pnpm preview-credits <owner> [output.csv]
  *
- * Signs in with your `gh` login. For other ways, see lib/sign-in.ts.
+ * Signs in with your `gh` login. For other ways, see src/sign-in.ts.
  *
  * Example:
  *
@@ -19,7 +19,7 @@
  *   The first commit is compared with an empty contributor list, so this
  *   includes everyone already in the file.
  * - new: what is left after dropping contributions already in
- *   data/contributions/*.csv (lib/keep-new-endorsements.js). This is what
+ *   data/contributions/*.csv (src/keep-new-endorsements.js). This is what
  *   the collector would add.
  *
  * The new contributions are written to a CSV (default:
@@ -36,15 +36,15 @@ import { dirname } from "node:path";
 
 import pino from "pino";
 
-import { signIn } from "../lib/sign-in.ts";
-import { findRepositoryFileEndorsements } from "../lib/find-repository-file-endorsements.js";
-import { keepNewEndorsements } from "../lib/keep-new-endorsements.js";
-import { endorsementToUniqueKey } from "../lib/endorsement-to-unique-key.js";
+import { signIn } from "../src/sign-in.ts";
+import { findRepositoryFileEndorsements } from "../src/find-repository-file-endorsements.js";
+import { keepNewEndorsements } from "../src/keep-new-endorsements.js";
+import { endorsementToUniqueKey } from "../src/endorsement-to-unique-key.js";
 import {
   ENDORSEMENTS_COLUMNS,
   SOURCE_FILES_COLUMNS,
   SOURCE_FILES_PATH,
-} from "../lib/constants.ts";
+} from "../src/constants.ts";
 
 const CONTRIBUTIONS_DIR = "data/contributions";
 

@@ -1,6 +1,6 @@
 import { Endpoints } from "@octokit/types";
 import { Octokit } from "octokit";
-import type { SourceFile } from "./lib/source-file.ts";
+import type { SourceFile } from "./src/source-file.ts";
 
 export type { SourceFile };
 

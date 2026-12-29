@@ -11,8 +11,8 @@ import { appendFile } from 'node:fs/promises';
 
 import pino from 'pino';
 
-import { findConfigFiles } from '../lib/find-config-files.ts';
-import { signIn } from '../lib/sign-in.ts';
+import { findConfigFiles } from '../src/find-config-files.ts';
+import { signIn } from '../src/sign-in.ts';
 
 const summary = await findConfigFiles(await signIn(), pino().child({ name: 'main' }));
 

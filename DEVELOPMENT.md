@@ -102,7 +102,7 @@ pnpm check-data
 
 Checks `data/source-files.csv` and `data/removed-files.csv` for wrong columns and config
 files listed twice. It also checks that every value in `data/source-files.csv` is valid,
-using the model in `lib/source-file.ts`. To change what counts as valid, edit the model.
+using the model in `src/source-file.ts`. To change what counts as valid, edit the model.
 
 Run it after you edit either file by hand. CI runs it too, and so does the Find config
 files workflow before it pushes new data.

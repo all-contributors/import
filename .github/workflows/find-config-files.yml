@@ -53,7 +53,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # removed-files.csv gets the copies Find skips (see lib/find-duplicate-of.ts)
+          # removed-files.csv gets the copies Find skips (see src/find-duplicate-of.ts)
           git add data/source-files.csv data/removed-files.csv
           if git diff --staged --quiet; then
             echo "No data changes to commit."

@@ -3,7 +3,7 @@
 import readline from "node:readline";
 import { createReadStream } from "node:fs";
 
-import { ENDORSEMENTS_COLUMNS, ENDORSEMENTS_PATH } from "./lib/constants.ts";
+import { ENDORSEMENTS_COLUMNS, ENDORSEMENTS_PATH } from "./src/constants.ts";
 
 const rl = readline.createInterface({
   input: createReadStream(ENDORSEMENTS_PATH),

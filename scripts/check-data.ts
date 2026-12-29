@@ -6,7 +6,7 @@
 //
 //   pnpm check-data
 
-import { checkData } from '../lib/check-data.ts';
+import { checkData } from '../src/check-data.ts';
 
 const problems = await checkData();
 
