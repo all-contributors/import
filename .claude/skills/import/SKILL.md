@@ -29,7 +29,7 @@ Read these at the repo root first:
 | `src/find-duplicate-of.ts` | Spots new files that are copies of a known file. |
 | `src/source-file.ts` | The `SourceFile` type and its Zod model, `sourceFileModel`: what a valid row of `source-files.csv` looks like. Find config files skips search results that don't fit it, then the workflow fails after it pushes the good ones. In this code, blank values are `null` and IDs are strings. Update credits doesn't use it. |
 | `src/csv.ts` | Reads and writes CSV rows, for Find config files. Stops if a CSV is missing or empty. |
-| `src/check-data.ts` | Checks `source-files.csv` and `removed-files.csv` for wrong columns and repeats, and each `source-files.csv` row against `sourceFileModel` (`pnpm check-data`). Runs in CI and before Find config files pushes. |
+| `src/check-data.ts` | Checks `source-files.csv` and `removed-files.csv` for wrong columns and repeats, and each `source-files.csv` row against `sourceFileModel` (`pnpm check-data`). Runs in CI and before both workflows push. |
 | `src/sign-in.ts` | Signs in to GitHub, for both workflows. |
 | `bin/cli.js` | Entry point for the Update credits workflow. Signs in and calls `index.js`. |
 | `index.js` | Rechecks known files, and saves their new credits. |
@@ -37,7 +37,8 @@ Read these at the repo root first:
 | `src/get-all-commits-for-file.js` | GraphQL history for one file. Picks the creator and follows renames. |
 | `src/find-repository-file-endorsements.js` | Compares each version to the one before and builds the rows. |
 | `src/*.test.{js,ts}` | Unit tests, run with Vitest (`pnpm test run`). `src/find-config-files.test.ts` tests a full run with made-up GitHub results. |
-| `test.js` | Older check of the credits (`pnpm check-endorsements`): column count and no gaps in `seq` in `endorsements.csv`. |
+| `src/contributions.ts` | Reads the yearly files in `data/contributions/`, and adds new credits to them. Used by `index.js`. |
+| `src/check-contributions.ts` | Checks the yearly files in `data/contributions/` for repeated row numbers, repeated credits, and credits in the wrong year's file (`pnpm check-contributions`). Update credits runs it before it pushes. |
 | `.github/workflows/find-config-files.yml` | Finds new config files. Saturdays, plus `workflow_dispatch`. |
 | `.github/workflows/update-credits.yml` | Loads new credits. Turned off in GitHub for now. |
 | `.github/workflows/actions.lock` | Pinned Action SHAs. Check with `gh actions-lock --verify`. |
@@ -50,7 +51,7 @@ pnpm find-files       # search for new config files
 pnpm update-credits   # check every known file; takes hours
 ```
 
-- Both change `data/*.csv`, and `pnpm update-credits` also deletes and recreates `.results/`. Don't commit data from a local run. Restore it with `git checkout data/`.
+- Both change `data/*.csv`, and `pnpm update-credits` also deletes and recreates `.results/`. Don't commit data from a local run. Undo it with `git restore data/` and `git clean -f data/contributions/`.
 - To test a change on one owner's repos, run `pnpm preview-credits <owner>`. It signs in with your `gh` login.
 - Keep the private key outside the repo, and don't print it.
 

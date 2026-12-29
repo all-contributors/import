@@ -28,7 +28,7 @@
     "update-credits": "node bin/cli.js | pino-pretty",
     "preview-credits": "node scripts/check-new-contributions.js",
     "check-data": "node scripts/check-data.ts",
-    "check-endorsements": "node test.js",
+    "check-contributions": "node scripts/check-contributions.ts",
     "test": "vitest"
   },
   "release": {

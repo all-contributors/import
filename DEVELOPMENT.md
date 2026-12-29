@@ -54,10 +54,9 @@ pnpm update-credits
 Checks every file in `data/source-files.csv` for new credits. It takes many hours to run
 and is a work in progress. We suggest that you don't test this out yet.
 
-**Output:** new credits are added to `data/endorsements.csv`, and each changed file's
-row is updated in `data/source-files.csv`. Files that no longer exist move to
-`data/removed-files.csv`. We're moving to one data file per year, so this will change
-soon.
+**Output:** each new credit is added to the file for its year in `data/contributions/`,
+and each changed file's row is updated in `data/source-files.csv`. Files that no longer
+exist move to `data/removed-files.csv`.
 
 ### Don't commit the data
 
@@ -66,6 +65,7 @@ Actions workflows do that for us. To undo them:
 
 ```sh
 git restore data/
+git clean -f data/contributions/   # deletes files for new years, such as 2026.csv
 ```
 
 ### Preview one owner's new credits
@@ -108,19 +108,20 @@ Checks `data/source-files.csv` and `data/removed-files.csv` for wrong columns an
 files listed twice. It also checks that every value in `data/source-files.csv` is valid,
 using the model in `src/source-file.ts`. To change what counts as valid, edit the model.
 
-Run it after you edit either file by hand. CI runs it too, and so does the Find config
-files workflow before it pushes new data.
+Run it after you edit either file by hand. CI runs it too, and so do both data workflows
+before they push new data.
 
 **Output:** a list of problems, or a message that there are none. It doesn't change any
 files. A row with the wrong number of columns hides other problems in the same file, so
 run it again after you fix one.
 
 ```sh
-pnpm check-endorsements
+pnpm check-contributions
 ```
 
-Checks the rows in `data/endorsements.csv`. The Update credits workflow runs it before it
-commits.
+Checks that each row number and each credit appears only once in the yearly files in
+`data/contributions/`, and that each credit is in the file for its year. The Update
+credits workflow runs it before it commits.
 
 ## For maintainers
 

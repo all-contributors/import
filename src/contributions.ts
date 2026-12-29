@@ -7,9 +7,26 @@ import { formatCsvRow, readCsv } from './csv.ts';
 import type { CsvRecord } from './csv.ts';
 
 /**
- * Read every credit from the yearly files, oldest year first.
+ * List the yearly files, oldest year first.
  *
  * Each file is named `YYYY.csv`. Files with other names are ignored.
+ *
+ * @param dir - The folder with the yearly files, such as "data/contributions".
+ * @returns The file names, such as "2016.csv".
+ * @throws When there are no yearly files.
+ */
+export async function listYearFiles(dir: string): Promise<string[]> {
+  const yearFiles = (await readdir(dir)).filter((name) => /^\d{4}\.csv$/.test(name)).sort();
+
+  // no files means something is wrong: carrying on would add every credit again
+  if (yearFiles.length === 0) {
+    throw new Error(`${dir} has no yearly files. Restore them from git before running again.`);
+  }
+  return yearFiles;
+}
+
+/**
+ * Read every credit from the yearly files, oldest year first.
  *
  * @param dir - The folder with the yearly files, such as "data/contributions".
  * @returns One record per credit, by column name.
@@ -18,15 +35,8 @@ import type { CsvRecord } from './csv.ts';
  * const contributions = await readContributions('data/contributions');
  */
 export async function readContributions(dir: string): Promise<CsvRecord[]> {
-  const yearFiles = (await readdir(dir)).filter((name) => /^\d{4}\.csv$/.test(name)).sort();
-
-  // no files means something is wrong: carrying on would add every credit again
-  if (yearFiles.length === 0) {
-    throw new Error(`${dir} has no yearly files. Restore them from git before running again.`);
-  }
-
   const contributions: CsvRecord[][] = [];
-  for (const name of yearFiles) {
+  for (const name of await listYearFiles(dir)) {
     contributions.push(await readCsv(join(dir, name), ENDORSEMENTS_COLUMNS));
   }
   return contributions.flat();
